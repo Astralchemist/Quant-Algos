@@ -80,3 +80,6 @@ trade_logs/
 
 # OS
 Thumbs.db
+
+# failed-edges charts (one per edge)
+!failed_edges/*/chart.png
