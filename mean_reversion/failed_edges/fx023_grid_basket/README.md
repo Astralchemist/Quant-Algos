@@ -1,5 +1,11 @@
 # FX-023 RSI-triggered grid basket
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-023 RSI-triggered grid basket: cumulative R over time. 7,570 trades, Jan 2007 to Dec 2025 (19.0 y).  Net -165.0 R, gross +9.0 R, costs 174.0 R.  Max drawdown -165.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -71,10 +77,10 @@ Nothing; closed. With good power, "no effect" here is a real negative.
 
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/families.py, families_grid_fixed.log, score_any.out; protocol_2026-11-08/audit.out, breakeven2.out
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-023](chart.png)
 
 `surface_cost.png` from the 3D model of this study.

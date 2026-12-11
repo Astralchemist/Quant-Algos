@@ -1,5 +1,11 @@
 # FX-010 Index weekly mean reversion
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-010 Index weekly mean reversion: cumulative R over time. 276 trades, May 2006 to Nov 2025 (19.5 y).  Net -46.6 R, gross -41.3 R, costs 5.2 R.  Max drawdown -53.6 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -71,7 +77,7 @@ Nothing; closed. The opposite (index trend) was tested separately in FX-034.
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-010](chart.png)
 
 `cost_x_entryz_meanR.png` from the 3D model of this study.

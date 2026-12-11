@@ -1,5 +1,11 @@
 # DK-001 Night fade "A shared" / "B" books, multi-year Dukascopy test
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-001 Night fade 'A shared' / 'B' books, multi-year Dukascopy test: DEAD; failure mode COST (+ DECAY)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -57,7 +63,7 @@ A clearly lower all-in cost (commission + swap well under 1 pip) on a venue with
 - copies: evidence/DK-001/full_test.out, evidence/DK-001/diagnosis.csv, evidence/DK-001/candle_results.csv
 
 
-## Chart
+## 3D view
 ![DK-001](chart.png)
 
 `cost_x_tp_meanR.png` from the 3D model of this study.

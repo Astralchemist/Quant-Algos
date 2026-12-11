@@ -1,5 +1,11 @@
 # FX-032 Open search round 2: no candidate in 1,000,000 configs
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-032 Open search round 2: no candidate in 1,000,000 configs: DEAD; failure mode NOSIG (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

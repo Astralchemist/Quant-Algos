@@ -1,5 +1,11 @@
 # FX-034 Index and commodity trend
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-034 Index and commodity trend: a $10,000 account over time. Jan 2008 to Nov 2026, portfolio daily returns.  $10,000 became $12,855 net ($13,330 gross).  Max drawdown -16.0%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -66,7 +72,7 @@ Not stated. Futures data with roll and financing would be a fairer test (inferen
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-034](chart.png)
 
 `cost_x_lookback_meanret.png` from the 3D model of this study.

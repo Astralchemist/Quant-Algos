@@ -1,5 +1,11 @@
 # FX-002 Session range breakout (H1)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-002 Session range breakout (H1): DEAD; failure mode NOSIG (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -44,7 +50,7 @@ Nothing on H1 FX at retail cost; closed.
 
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_brk.csv` (1.99 MB, not copied), `results/rest.log`
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 ## Engine cross-check (LEAN)
 LEAN agrees on the sign, small positive: +0.019 R/trade vs our replay +0.057 R (h7 L24 fade, hold 72, 567 trades); still below any significance bar. Main cause of differences: LEAN fills a triggered stop at the worse of the stop price and the bar close. Details: [lean/session-breakout/COMPARE.md](../../../failed_edges/_engines/lean/session-breakout/COMPARE.md).

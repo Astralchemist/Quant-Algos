@@ -1,5 +1,11 @@
 # LR-008 Bybit leading Binance and OKX (lead-lag)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="LR-008 Bybit leading Binance and OKX (lead-lag): DEAD; failure mode DECAY (+ STRUCT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

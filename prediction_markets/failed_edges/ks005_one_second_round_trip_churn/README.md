@@ -1,5 +1,11 @@
 # KS-005 One-second round-trip churn
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-005 One-second round-trip churn: DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

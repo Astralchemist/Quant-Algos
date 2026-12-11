@@ -1,5 +1,11 @@
 # LN-001 Vendor-F1-EURAUD prior-range fade, QuantConnect LEAN port
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="LN-001 Vendor-F1-EURAUD prior-range fade, QuantConnect LEAN port: SHELVED (power); failure mode SELECT (+ BUG, POWER)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | SHELVED (power) |

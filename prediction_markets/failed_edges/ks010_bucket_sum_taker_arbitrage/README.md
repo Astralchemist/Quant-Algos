@@ -1,5 +1,11 @@
 # KS-010 Bucket-sum taker arbitrage (buy-all / sell-all)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-010 Bucket-sum taker arbitrage (buy-all / sell-all): DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

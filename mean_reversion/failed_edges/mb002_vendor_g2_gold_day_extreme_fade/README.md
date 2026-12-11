@@ -1,5 +1,11 @@
 # MB-002 Vendor-G2 gold day-extreme fade reconstruction
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-002 Vendor-G2 gold day-extreme fade reconstruction: DEAD; failure mode NOSIG (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

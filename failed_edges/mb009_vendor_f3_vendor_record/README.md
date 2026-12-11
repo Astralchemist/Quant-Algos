@@ -1,5 +1,11 @@
 # MB-009 Vendor-F3 vendor track record
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-009 Vendor-F3 vendor track record: cumulative R over time. 2,628 trades, Dec 2021 to Nov 2026 (4.9 y).  Net +2,494.3 R as traded (vendor record).  Max drawdown -344.6 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD (screen reject) |
@@ -70,7 +76,7 @@ A verified record with profit visible and an average trade of 10+ pips net. Othe
 - copies: see evidence/MB-003/
 
 
-## Chart
+## 3D view
 ![MB-009](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

@@ -1,5 +1,11 @@
 # MB-006 Vendor-G1-M30 vendor track record
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-006 Vendor-G1-M30 vendor track record: cumulative R over time. 746 trades, Feb 2023 to Nov 2026 (3.7 y).  Net +555.9 R as traded (vendor record).  Max drawdown -17.7 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD (screen reject) |
@@ -72,7 +78,7 @@ A verified record with steady profit across thirds and a worst loss under 3x ave
 - copies: see evidence/MB-003/
 
 
-## Chart
+## 3D view
 ![MB-006](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

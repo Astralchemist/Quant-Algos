@@ -1,5 +1,11 @@
 # KS-012 YES/NO taker asymmetry (24 h run, under event clustering)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-012 YES/NO taker asymmetry (24 h run, under event clustering): SHELVED (power) on the 24 h data; the fresh pre-registered test (Study 2) is PENDING and not in this file; failure mode POWER (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | SHELVED (power) on the 24 h data; the fresh pre-registered test (Study 2) is PENDING and not in this file |
@@ -78,7 +84,7 @@ Study 2: the pre-registered 7-day capture with a sealed holdout ending 2026-11-1
 Full code, data manifest and raw outputs: <https://github.com/Astralchemist/kalshi>.
 
 
-## Chart
+## 3D view
 ![KS-012](chart.png)
 
 `fee_x_horizon_maker_cents.png` from the 3D model of this study.

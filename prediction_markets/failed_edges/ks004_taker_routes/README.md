@@ -1,5 +1,11 @@
 # KS-004 Taker routes on Kalshi daily-high buckets
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-004 Taker routes on Kalshi daily-high buckets: DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

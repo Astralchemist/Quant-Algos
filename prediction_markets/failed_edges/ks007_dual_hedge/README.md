@@ -1,5 +1,11 @@
 # KS-007 Dual hedge (rest 6 maker bids, take the stragglers)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-007 Dual hedge (rest 6 maker bids, take the stragglers): DEAD; failure mode STRUCT (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

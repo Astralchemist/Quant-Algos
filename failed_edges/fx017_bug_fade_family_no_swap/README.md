@@ -1,5 +1,11 @@
 # FX-017 BUG: fade family never charged swap
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-017 BUG: fade family never charged swap: DEAD; failure mode BUG (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

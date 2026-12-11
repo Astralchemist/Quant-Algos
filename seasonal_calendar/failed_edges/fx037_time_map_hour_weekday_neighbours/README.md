@@ -1,5 +1,11 @@
 # FX-037 Time map: hour x weekday (A), hourly momentum (B), neighbour-pair lead (C)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-037 Time map: hour x weekday (A), hourly momentum (B), neighbour-pair lead (C): cumulative R over time. 780 trades, Jan 2011 to Dec 2025 (15.0 y).  Net +201.3 R, gross +285.3 R, costs 84.0 R.  Max drawdown -12.4 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -78,7 +84,7 @@ Nothing for C. For A, a much larger sample would be needed; not available (infer
 Long side only, base cost, robustness verdict FAIL on every pair. Tuesday 10:00 long on 21 pairs: -18.58% median (0/21); EURCAD +8.13% gross at zero cost, negative net. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-037](chart.png)
 
 `cost_x_hour_netchk.png` from the 3D model of this study.

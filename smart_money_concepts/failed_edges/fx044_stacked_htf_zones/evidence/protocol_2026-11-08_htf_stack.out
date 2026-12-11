@@ -1,0 +1,19 @@
+
+=== Stacked higher-timeframe zones (D/W/M; FVG/SR/SD/OB) vs random twins ===
+
+-- by zones stacked at the touch price --
+  1  : n  14198  held real 0.353 vs twin 0.346  d +0.006 (t +2.27)  halves +0.009 / +0.001
+  2  : n  11796  held real 0.345 vs twin 0.346  d -0.001 (t -0.40)  halves -0.008 / +0.005
+  3+ : n  12179  held real 0.339 vs twin 0.346  d -0.007 (t -2.17)  halves -0.018 / -0.003
+  TEST d(3+) - d(1) = -0.014  t -3.11  halves -0.027 / -0.004  => FAIL
+
+-- by distinct timeframes in the stack --
+  1  : n  23021  held real 0.344 vs twin 0.335  d +0.008 (t +3.65)  halves +0.010 / +0.006
+  2  : n  12984  held real 0.347 vs twin 0.361  d -0.014 (t -4.05)  halves -0.026 / -0.005
+  3+ : n   2168  held real 0.362 vs twin 0.375  d -0.014 (t -1.53)  halves -0.028 / -0.007
+  TEST d(3+) - d(1) = -0.022  t -2.37  halves -0.038 / -0.013  => FAIL
+
+by asset class (stack 3+ vs 1, d):
+Traceback (most recent call last):
+  File "~/Development/algo-scan/protocol_2026-11-08/htf_stack.py", line 122, in <module>
+TypeError: '>=' not supported between instances of 'method' and 'int'

@@ -84,3 +84,6 @@ Thumbs.db
 # failed-edges charts (one per edge)
 !failed_edges/*/chart.png
 !*/failed_edges/*/chart.png
+!failed_edges/*/visual*.png
+!*/failed_edges/*/visual*.png
+!docs/img/*.png

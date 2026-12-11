@@ -1,5 +1,11 @@
 # FX-013 London false-break fade
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-013 London false-break fade: DEAD; failure mode COST (+ POWER, SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -44,4 +50,4 @@ Nothing; closed by FX-040.
 
 ## Evidence
 - ~/Development/algo-scan/`results/intraday_brk.log`, `results/intraday_brk.csv`, AGENT_NOTES.md
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)

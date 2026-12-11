@@ -1,5 +1,11 @@
 # FX-039 Minute fade with passive limit-order entry
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-039 Minute fade with passive limit-order entry: DEAD; failure mode STRUCT (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -43,10 +49,10 @@ Entering the minute fade with a limit order, instead of crossing the spread, rem
 
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/passive_fade.py, passive_fade.sha256, passive_fade.out, passive_fade_cells.csv
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-039](chart.png)
 
 `signal_x_horizon_net1725_mid_market_F0.png` from the 3D model of this study.

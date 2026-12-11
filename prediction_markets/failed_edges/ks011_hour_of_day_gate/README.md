@@ -1,5 +1,11 @@
 # KS-011 Hour-of-day gate ("avoid 13–15 UTC")
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-011 Hour-of-day gate ('avoid 13–15 UTC'): DEAD; failure mode SELECT (+ DECAY)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -73,7 +79,7 @@ An hour effect registered before a multi-day capture, holding in most days with 
 Full code, data manifest and raw outputs: <https://github.com/Astralchemist/kalshi>.
 
 
-## Chart
+## 3D view
 ![KS-011](chart.png)
 
 `hour_x_horizon_maker_cents.png` from the 3D model of this study.

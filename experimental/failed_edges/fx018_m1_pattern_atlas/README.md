@@ -1,5 +1,11 @@
 # FX-018 M1 pattern atlas (SEASON, MOVE, BREAK, VOLX, GAP, TRI)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-018 M1 pattern atlas (SEASON, MOVE, BREAK, VOLX, GAP, TRI): DEAD; failure mode COST (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -81,7 +87,7 @@ All-in cost below ~0.5 pip per round trip (AGENT_NOTES_CLAUDE.md: section 6). FX
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-018](chart.png)
 
 `move_lookback_x_horizon_testnet_fade.png` from the 3D model of this study.

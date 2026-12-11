@@ -1,5 +1,11 @@
 # FX-047 Month-end USD hedge-rebalancing flow (London 16:00 fix)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-047 Month-end USD hedge-rebalancing flow (London 16:00 fix): SHELVED (power); failure mode POWER." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | SHELVED (power) |

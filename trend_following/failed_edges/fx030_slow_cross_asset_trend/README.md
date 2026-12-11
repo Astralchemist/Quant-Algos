@@ -1,5 +1,11 @@
 # FX-030 Slow cross-asset trend (FX + gold + crypto, weekly)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-030 Slow cross-asset trend (FX + gold + crypto, weekly): a $10,000 account over time. Jan 2008 to Nov 2026, portfolio daily returns.  $10,000 became $13,924 net ($14,358 gross).  Max drawdown -20.9%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -73,7 +79,7 @@ Time-series momentum, the core of CTA trend-following and of Moskowitz, Ooi and 
 Long side only, base cost, robustness verdict FAIL on every pair. 21-day time-series momentum on 21 pairs: -30.13% median (2/21), DSR max 0.010. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-030](chart.png)
 
 `cost_x_lookback_meanret.png` from the 3D model of this study.

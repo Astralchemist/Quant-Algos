@@ -1,5 +1,11 @@
 # FX-046 Intraday confluence: weekly/daily break as bias, 15-minute entries (C1-C4)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-046 Intraday confluence: weekly/daily break as bias, 15-minute entries (C1-C4): cumulative R over time. 9,716 trades, Jan 2011 to Dec 2025 (14.9 y).  Net -94.0 R, gross +488.5 R, costs 582.5 R.  Max drawdown -212.1 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -74,7 +80,7 @@ A venue with crypto fees well under 0.05% per side, shown on the unused 2026 cry
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-046](chart.png)
 
 `cost_x_cell_meanR.png` from the 3D model of this study.

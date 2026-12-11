@@ -1,0 +1,24 @@
+== A. Calendar and sample (labels counted, returns NOT split by label)
+usable JP business days 4648  first 2007-01-04  last 2025-12-30
+gotobi days 1362 (0.293)  control days 3286
+gotobi per year: min 71  max 72
+gotobi days by weekday (Mon=0): {0: np.int64(176), 1: np.int64(194), 2: np.int64(199), 3: np.int64(207), 4: np.int64(586)}
+
+== B. Control-day noise and cost (control days only)
+control days used as the simulation pool: 3286; pseudo-event days per sim: 963
+r sd 17.06 bp; cost median 0.579 bp (all days), p95 1.818
+analytic MDE80 (pool sizes): 1.94 bp = 3.36x median cost
+
+== C. Planted-difference simulation (random pseudo-labels on control days)
+        G   G bp net vs ctrl   pass     c1     c2     c3  med t
+    0.0xc   0.00       -0.58  0.006  0.010  0.044  0.008  -0.01
+    1.0xc   0.58       +0.00  0.063  0.089  0.209  0.106   0.87
+    1.5xc   0.87       +0.29  0.167  0.209  0.353  0.241   1.29
+    2.0xc   1.16       +0.58  0.310  0.362  0.541  0.462   1.75
+    3.0xc   1.74       +1.16  0.683  0.716  0.841  0.824   2.73
+    4.0xc   2.31       +1.74  0.921  0.937  0.976  0.957   3.59
+
+== D. Gate (section 7)
+power at G = 2x median cost = 0.310 (need >= 0.50): FAIL
+false-pass at G = 0 = 0.006 (need <= 0.03): OK
+GATE: FAIL - shelve as untestable with this data

@@ -1,5 +1,11 @@
 # MB-007 Vendor-G3 vendor track record
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-007 Vendor-G3 vendor track record: cumulative R over time. 634 trades, Jun 2022 to Nov 2026 (4.4 y).  Net +40,731.6 R as traded (vendor record).  Max drawdown -64.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD (screen reject) |
@@ -72,7 +78,7 @@ Nothing; closed. A grid needs a hard basket stop, and then this record no longer
 - copies: see evidence/MB-003/
 
 
-## Chart
+## 3D view
 ![MB-007](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

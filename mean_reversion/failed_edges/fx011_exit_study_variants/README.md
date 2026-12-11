@@ -1,5 +1,11 @@
 # FX-011 Exit study: partial TP, breakeven, trailing, fixed TP on the weekly MR
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-011 Exit study: partial TP, breakeven, trailing, fixed TP on the weekly MR: cumulative R over time. 2,297 trades, Jan 2011 to Dec 2025 (15.0 y).  Net +142.3 R, gross +228.7 R, costs 86.4 R.  Max drawdown -31.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -70,10 +76,10 @@ Nothing; closed. "Breakeven, take-profit, trailing stops and overlays change the
 
 ## Evidence
 - ~/Development/algo-scan/`code/exit_study.py`, `results/exit_study.log`, `results/exit_study.csv`, AGENT_NOTES.md
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-011](chart.png)
 
 `cost_x_entryz_meanR.png` from the 3D model of this study.

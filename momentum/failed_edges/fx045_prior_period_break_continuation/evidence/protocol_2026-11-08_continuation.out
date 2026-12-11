@@ -1,0 +1,19 @@
+=== PRE-REGISTERED prior-period break continuation (PREREGISTERED_continuation.md) ===
+
+D time: FX n 28791/27319  R/trade 07-16 -0.044  17-25 -0.067  t -7.16  win 0.43  | twin 17-25 -0.052  => FAIL
+     GOLD   (reported) n 1711  R/trade +0.034  t +1.10  twin -0.021
+     CRYPTO (reported) n 17962  R/trade -0.035  t -2.23  twin -0.040
+
+D 2R: FX n 29371/27802  R/trade 07-16 -0.045  17-25 -0.065  t -7.51  win 0.44  | twin 17-25 -0.057  => FAIL
+     GOLD   (reported) n 1856  R/trade +0.006  t +0.24  twin -0.025
+     CRYPTO (reported) n 18468  R/trade -0.044  t -3.23  twin -0.059
+
+W time: FX n 6290/5996  R/trade 07-16 -0.059  17-25 -0.104  t -5.65  win 0.42  | twin 17-25 -0.092  => FAIL
+     GOLD   (reported) n 386  R/trade +0.106  t +1.43  twin -0.027
+     CRYPTO (reported) n 3124  R/trade +0.088  t +2.50  twin +0.049
+
+W 2R: FX n 6412/6117  R/trade 07-16 -0.056  17-25 -0.092  t -5.30  win 0.42  | twin 17-25 -0.061  => FAIL
+     GOLD   (reported) n 460  R/trade +0.065  t +1.21  twin -0.015
+     CRYPTO (reported) n 3165  R/trade +0.034  t +1.24  twin -0.026
+
+FX survivors: none

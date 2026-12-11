@@ -1,0 +1,10 @@
+== 1. Month-end window: single pair vs 6-pair basket (from me_lib, unpaired)
+single-pair sd bp: {'EURUSD': np.float64(42.5), 'GBPUSD': np.float64(44.0), 'AUDUSD': np.float64(49.7), 'NZDUSD': np.float64(51.6), 'USDJPY': np.float64(37.8), 'USDCHF': np.float64(46.9)}
+basket sd 36.0 bp; mean pairwise corr 0.54
+
+== 2. Asia-fix window 23:00 -> 01:00 UTC, all weekdays 2007-2025
+days with all 9 pairs: 4927; USDJPY raw sd 17.46 bp; median RT cost 0.582 bp
+hedge EURJPY+GBPJPY+AUDJPY                          resid sd  10.45 bp (2017-25, out of fit)  betas [0.22 0.43 0.03]  RT cost incl. hedge 1.548 bp
+hedge EURUSD+GBPUSD+AUDUSD+NZDUSD+USDCHF            resid sd  14.12 bp (2017-25, out of fit)  betas [0.25 0.22 0.08 0.11 0.93]  RT cost incl. hedge 2.896 bp
+hedge EURJPY+GBPJPY+AUDJPY+EURUSD+GBPUSD+AUDUSD+NZDUSD+USDCHF resid sd   0.50 bp (2017-25, out of fit)  betas [ 0.13  0.86  0.   -0.13 -0.86 -0.   -0.    0.01]  RT cost incl. hedge 3.106 bp
+MDE80 event-vs-other difference, raw: 1.75 bp (n1~1137, n0~3790)

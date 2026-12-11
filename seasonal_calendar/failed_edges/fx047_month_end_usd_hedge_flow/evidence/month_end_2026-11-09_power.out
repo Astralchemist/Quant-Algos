@@ -1,0 +1,37 @@
+== A. Events (built by me_lib.build_events; no signal/return pairing computed)
+months with an event date: 228  first 2007-01-31  last 2025-12-31
+usable events (signal nonzero, >=1 pair): 228
+pairs per event: min 5  median 6  events with all 6: 225
+  EURUSD: present in 228 events
+  GBPUSD: present in 228 events
+  AUDUSD: present in 225 events
+  NZDUSD: present in 228 events
+  USDJPY: present in 228 events
+  USDCHF: present in 228 events
+server hour of the 10:00-London entry bar on event days: {12: np.int64(208), 13: np.int64(20)}
+
+== B. Noise and cost (unpaired; no signal involved)
+signal: positive in 0.675 of events; events 2007-16: 120, 2017-25: 108
+USD basket 10:00-16:00 return U, bp: mean -1.82  sd 36.01  p5 -56.74  p95 +52.03
+basket round-trip cost C, bp: median 0.944  mean 1.144  p95 2.191
+analytic MDE (80% power, t bar 2.128, NW ignored): 7.08 bp net = 7.50x median cost
+
+== C. Planted-edge simulation (random shift k!=0, event bootstrap, full pass rule)
+N=228, sims 1000 per level, shift-null draws 200 per sim, seed 20261109
+    net edge      bp  gross bp  pass rate   c1 t  c2 null c3 halves  median t
+     0.00x c    0.00      0.94      0.080  0.087    0.203     0.313      0.27
+     0.25x c    0.24      1.18      0.082  0.087    0.202     0.321      0.30
+     0.50x c    0.47      1.42      0.114  0.119    0.260     0.362      0.46
+     1.00x c    0.94      1.89      0.141  0.147    0.294     0.420      0.66
+     1.50x c    1.42      2.36      0.162  0.183    0.352     0.461      0.91
+     2.00x c    1.89      2.83      0.203  0.217    0.375     0.487      0.99
+     3.00x c    2.83      3.78      0.315  0.333    0.514     0.632      1.52
+
+== D. Data validation: Yahoo idx_SPX vs FRED SP500 (2016-2026 overlap)
+common days 2513; max |rel diff| 1.19e-03 on 2021-08-11; days with |diff| > 1e-4: 2
+daily return correlation 0.999995
+
+== E. Gate (section 7)
+power at 1x median cost = 0.141 (need >= 0.50): FAIL
+pass rate at E=0 = 0.080 (need <= 0.03): FAIL
+GATE: FAIL - shelve as untestable with this data

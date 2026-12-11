@@ -1,5 +1,11 @@
 # FX-029 "Pockets": run each algo only while its own last 12 months were positive
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-029 'Pockets': run each algo only while its own last 12 months were positive: DEAD; failure mode NOSIG (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -65,7 +71,7 @@ Equity-curve trading: "turn the system off when it is losing". It is common reta
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-029](chart.png)
 
 `surface_portfolio_cost.png` from the 3D model of this study.

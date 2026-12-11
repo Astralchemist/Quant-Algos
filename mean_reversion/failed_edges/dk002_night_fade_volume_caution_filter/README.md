@@ -1,5 +1,11 @@
 # DK-002 Volume caution filter on the night fade
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-002 Volume caution filter on the night fade: cumulative R over time. 3,756 trades, Jan 2011 to Jan 2020 (9.0 y).  Net +7.0 R, gross +115.5 R, costs 108.5 R.  Max drawdown -11.8 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -81,7 +87,7 @@ Nothing on this rule; closed. A volume filter would need a base rule with a real
 - copies: evidence/DK-002/ (preregs, prereg.sha256, holdout.out, holdout_spread.out)
 
 
-## Chart
+## 3D view
 ![DK-002](chart.png)
 
 `cost_x_on_meanR.png` from the 3D model of this study.

@@ -1,5 +1,11 @@
 # FX-042 "Liquidity grab reverses" at prior highs/lows and equal highs/lows
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-042 'Liquidity grab reverses' at prior highs/lows and equal highs/lows: DEAD; failure mode REVERSED." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

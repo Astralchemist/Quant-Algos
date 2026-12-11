@@ -1,5 +1,11 @@
 # FX-025 Mega-combo of top picks with risk overlays
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-025 Mega-combo of top picks with risk overlays: cumulative R over time. 4,488 trades, Jan 2011 to Dec 2025 (15.0 y).  Net -35.4 R as traded (vendor record).  Max drawdown -87.7 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -64,10 +70,10 @@ Components with positive out-of-sample net means; closed for these.
 
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/score_any.out, mega_combo.py, combo_base.csv, combo_stress.csv
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-025](chart.png)
 
 `surface_cost.png` from the 3D model of this study.

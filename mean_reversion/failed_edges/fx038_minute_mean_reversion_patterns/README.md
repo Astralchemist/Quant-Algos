@@ -1,5 +1,11 @@
 # FX-038 Minute patterns: fading breakouts, spikes, z-stretches, round numbers
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-038 Minute patterns: fading breakouts, spikes, z-stretches, round numbers: cumulative R over time. 780 trades, Jan 2011 to Dec 2025 (15.0 y).  Net +201.3 R, gross +285.3 R, costs 84.0 R.  Max drawdown -12.4 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -71,7 +77,7 @@ Cost floor. The reversal is real but worth +0.2 to +0.6 pips, against ~1.1 pips 
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-038](chart.png)
 
 `hour_x_weekday_netchk.png` from the 3D model of this study.

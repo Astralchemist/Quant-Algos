@@ -1,5 +1,11 @@
 # FX-012 Confluence add-ons to the weekly MR (trend filter, candles, S/R, weekday, side)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-012 Confluence add-ons to the weekly MR (trend filter, candles, S/R, weekday, side): cumulative R over time. 2,297 trades, Jan 2011 to Dec 2025 (15.0 y).  Net +142.3 R, gross +228.7 R, costs 86.4 R.  Max drawdown -31.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -77,7 +83,7 @@ Nothing; closed. A filter needs a base rule that works out of sample first.
 Long side only, base cost, robustness verdict FAIL on every pair. Trend filter (SMA 1000) and Thursday add-ons: -0.06% / +4.31%, DSR max 0.101 / 0.060. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-012](chart.png)
 
 `year_x_lookback_netR.png` from the 3D model of this study.

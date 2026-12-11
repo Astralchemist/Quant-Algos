@@ -1,5 +1,11 @@
 # FX-022 Night range fade on M1 (CAD/AUD pairs)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-022 Night range fade on M1 (CAD/AUD pairs): DEAD; failure mode COST (+ POWER)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

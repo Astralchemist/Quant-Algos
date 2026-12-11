@@ -1,5 +1,11 @@
 # LR-006 BTC funding-rate carry between venues
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="LR-006 BTC funding-rate carry between venues: DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

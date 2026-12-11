@@ -1,5 +1,11 @@
 # FX-044 Stacked higher-timeframe zones reinforce each other
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-044 Stacked higher-timeframe zones reinforce each other: DEAD; failure mode REVERSED." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -42,10 +48,10 @@ Nothing; closed.
 
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/htf_stack.py, htf_stack.sha256, htf_stack.out
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-044](chart.png)
 
 `surface_tf_x_zone_heldminus_twin.png` from the 3D model of this study.

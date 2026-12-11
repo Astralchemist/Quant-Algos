@@ -1,0 +1,19 @@
+=== PRE-REGISTERED pockets test (PREREGISTERED_pockets.md) ===
+
+--- cost = gross: 163206 real configs ---
+  REAL : switched check-positive S 0.3822 (always-on 0.4344) | median switched monthly R M -0.0557 | median improvement D -0.0015 R/month | time switched on 0.46
+  NULL : S 0.3513 (always-on 0.4026) | M -0.0681 | D +0.0023
+  SCRAMBLED dates (20): S median 0.4000, 95th pct 0.5353
+  P1 M>0 FAIL | P2 S>scrambled95 FAIL | P3 S>null PASS  => reported only
+
+--- cost = data: 163206 real configs ---
+  REAL : switched check-positive S 0.1392 (always-on 0.1161) | median switched monthly R M -0.1933 | median improvement D +0.9414 R/month | time switched on 0.25
+  NULL : S 0.1219 (always-on 0.0867) | M -0.1176 | D +1.0480
+  SCRAMBLED dates (20): S median 0.1416, 95th pct 0.1954
+  P1 M>0 FAIL | P2 S>scrambled95 FAIL | P3 S>null PASS  => FAIL
+
+--- cost = prior: 163206 real configs ---
+  REAL : switched check-positive S 0.0355 (always-on 0.0208) | median switched monthly R M +0.0000 | median improvement D +6.3623 R/month | time switched on 0.06
+  NULL : S 0.0307 (always-on 0.0250) | M +0.0000 | D +6.3714
+  SCRAMBLED dates (20): S median 0.0364, 95th pct 0.0547
+  P1 M>0 FAIL | P2 S>scrambled95 FAIL | P3 S>null PASS  => FAIL

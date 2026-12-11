@@ -1,5 +1,11 @@
 # FX-045 Prior-day / prior-week break continuation trades (FX)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-045 Prior-day / prior-week break continuation trades (FX): cumulative R over time. 57,174 trades, Oct 2006 to Dec 2025 (19.2 y).  Net -4,033.2 R, gross -445.4 R, costs 3,587.8 R.  Max drawdown -4,046.9 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -81,7 +87,7 @@ LEAN agrees on the sign: -0.115 R/trade vs our replay -0.071 R. Main cause of di
 Long side only, base cost, robustness verdict FAIL on every pair. Prior-day break, 2R target, 21 pairs: -50.55% median (2/21), DSR max 0.004. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-045](chart.png)
 
 `CRYPTO_cost_x_cell_meanR.png` from the 3D model of this study.

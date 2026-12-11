@@ -1,5 +1,11 @@
 # KS-006 Complete-set minting (all six buckets as maker)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-006 Complete-set minting (all six buckets as maker): DEAD; failure mode STRUCT." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

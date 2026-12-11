@@ -1,5 +1,11 @@
 # FX-005 Day-of-week and hour seasonality
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-005 Day-of-week and hour seasonality: DEAD; failure mode NOSIG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -43,7 +49,7 @@ Nothing; closed. FX-037 covers the full hour x weekday grid.
 
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `code/scan_daily.py`, `results/scan_season.csv`, `results/daily/daily_dseason.csv`
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 ## Engine cross-check (LEAN-V (custom-made model))
 Long side only, base cost, robustness verdict FAIL on every pair. Day-of-week longs: -11.06% to -5.85% on 5 pairs; DSR max 0.055. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).

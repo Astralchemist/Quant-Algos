@@ -1,5 +1,11 @@
 # MB-003 MyFxBook pull #2 screen: copy a long, real, verified vendor system
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-003 MyFxBook pull #2 screen: copy a long, real, verified vendor system: DEAD for the 24 rejected systems; 29 INCOMPLETE remain untested; failure mode SELECT (+ STRUCT, POWER)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD for the 24 rejected systems; 29 INCOMPLETE remain untested |

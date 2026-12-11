@@ -1,0 +1,3 @@
+da7627334a80a989bb9b6ac16a5a6be5aa6b288c7958bc22f8924073591d90d7  PREREGISTERED_level_map.md
+048696e4fd1f9015178176321878c2c04d8b20e21fadb1a96218ffbe664b3ba7  level_map.py
+# 2026-11-08: re-hashed after a crash fix (read-only array, no results produced before)

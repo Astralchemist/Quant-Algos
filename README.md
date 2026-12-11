@@ -24,7 +24,21 @@ This repo publishes every one of them: the claim, the test, the numbers, why it 
 | Trades scored | **336,300** across 31 batteries, median 15 years of data (up to 20) |
 | Engines | our Python simulators, QuantConnect LEAN (181 backtests) and LEAN-V (custom-made model), our Rust variant of LEAN (3,087 backtests, 1,008 robustness reports) |
 
+## Every multi-pair algo at a glance
+
+Each panel is one algo traded on several FX pairs, run on a **$10,000 account at 1% risk per trade**, compounding. Same axes everywhere, so you can compare them at a glance. Orange is net of real costs, blue is gross. Click through to any edge for its full profile.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/algos_10k-dark.png">
+  <img alt="Small multiples: each multi-pair FX algo on a $10,000 account at 1% risk per trade, net and gross equity over time on a shared log scale, sorted by final balance." src="docs/img/algos_10k.png" width="100%">
+</picture>
+
 ## Why they died
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/failure_modes-dark.png">
+  <img alt="Bar chart of primary failure modes across the 92 edges: NOSIG 33, COST 27, STRUCT 9, SELECT 8, REVERSED 5, BUG 4, POWER 4, DECAY 1." src="docs/img/failure_modes.png" width="100%">
+</picture>
 
 | Failure mode | Edges | What it means |
 |---|---:|---|
@@ -40,6 +54,11 @@ This repo publishes every one of them: the claim, the test, the numbers, why it 
 Definitions and examples: [docs/FAILURE_MODES.md](docs/FAILURE_MODES.md).
 
 ## What the metric battery says
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/sharpe_dsr-dark.png">
+  <img alt="Scatter of Sharpe ratio against deflated Sharpe for each metric battery. Only four vendor track records and one in-sample search candidate clear 0.95, and all five died." src="docs/img/sharpe_dsr.png" width="100%">
+</picture>
 
 Each edge with enough trades gets the same 101-metric battery: LEAN's own statistics plus the checks LEAN doesn't compute. Across the 40 full batteries:
 

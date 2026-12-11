@@ -1,5 +1,11 @@
 # DK-007 Silver burst fade
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-007 Silver burst fade: DEAD; failure mode COST (+ NOSIG)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -51,7 +57,7 @@ A venue with silver round-trip cost well under $5/lot, then a new pre-registrati
 - copies: evidence/DK-007/PREREGISTERED_silver_fade.md, evidence/DK-007/prereg_silver.sha256, evidence/DK-007/silver.out, evidence/DK-007/ic_xag_spread.csv, evidence/DK-007/ic_xag_spec.csv
 
 
-## Chart
+## 3D view
 ![DK-007](chart.png)
 
 `cost_x_hold_usd_per_trade.png` from the 3D model of this study.

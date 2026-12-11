@@ -1,0 +1,19 @@
+=== PRE-REGISTERED ICT rulebook (PREREGISTERED_ict.md) ===
+
+=== TRACK 1 CONFIRMATORY: H1, 19 pairs (bar t 2.39) ===
+  FVG        n  36599/ 36026  R/trade 07-16 -0.061  17-25 -0.103  t -12.02  win 0.34 | twin 17-25 -0.099  => fail
+  FVG_KZ     n  15524/ 16211  R/trade 07-16 -0.066  17-25 -0.094  t -7.21  win 0.34 | twin 17-25 -0.093  => fail
+  IFVG       n  37579/ 37109  R/trade 07-16 -0.126  17-25 -0.171  t -20.12  win 0.33 | twin 17-25 -0.158  => fail
+  IFVG_KZ    n  13246/ 13613  R/trade 07-16 -0.077  17-25 -0.139  t -10.66  win 0.34 | twin 17-25 -0.123  => fail
+  SWEEP      n  34436/ 32122  R/trade 07-16 -0.123  17-25 -0.155  t -16.58  win 0.33 | twin 17-25 -0.154  => fail
+  SWEEP_FVG  n   8570/  8512  R/trade 07-16 -0.050  17-25 -0.056  t -3.66  win 0.37 | twin 17-25 -0.069  => fail
+
+Track 1 survivors: none
+
+=== TRACK 2 EXPLORATORY: M5 from Dukascopy M1, 5 pairs ===
+  FVG        n 114958/132729  R/trade 07-16 -0.203  17-25 -0.237  t -52.86  win 0.34 | twin 17-25 -0.239  => fail
+  FVG_KZ     n  37075/ 44345  R/trade 07-16 -0.146  17-25 -0.185  t -24.87  win 0.34 | twin 17-25 -0.184  => fail
+  IFVG       n 125469/145439  R/trade 07-16 -0.327  17-25 -0.393  t -86.81  win 0.32 | twin 17-25 -0.369  => fail
+  IFVG_KZ    n  39066/ 47155  R/trade 07-16 -0.238  17-25 -0.294  t -41.69  win 0.33 | twin 17-25 -0.286  => fail
+  SWEEP      n  11690/ 13123  R/trade 07-16 -0.293  17-25 -0.354  t -28.14  win 0.32 | twin 17-25 -0.340  => fail
+  SWEEP_FVG  n   3095/  3569  R/trade 07-16 -0.091  17-25 -0.121  t -5.51  win 0.36 | twin 17-25 -0.139  => fail

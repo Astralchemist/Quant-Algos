@@ -1,0 +1,13 @@
+== 1. Calibration with nothing planted (gross 0), 2000 sims
+pass 0.035  c1 0.038  c2 0.110  c3 0.210
+
+== 2. Drift x imbalance (unpaired means)
+mean sign(signal) +0.351; mean long-USD window return -1.82 bp
+expected gross of 'short USD if signal>0' with NO effect ~ -mean(s)*mean(U) = +0.64 bp
+(the t-test in c1 does not remove this; the shift null in c2 does)
+
+== 3. Noise by window ending at the 16:00 London fix (unpaired, all 6 pairs)
+10:00-16:00  n 228  sd  36.01 bp  MDE80  7.08 bp =  7.5x median cost
+13:00-16:00  n 228  sd  29.39 bp  MDE80  5.78 bp =  6.1x median cost
+14:00-16:00  n 228  sd  23.89 bp  MDE80  4.70 bp =  5.0x median cost
+15:00-16:00  n 228  sd  19.66 bp  MDE80  3.87 bp =  4.1x median cost

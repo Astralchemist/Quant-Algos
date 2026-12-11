@@ -1,0 +1,38 @@
+worst-case costs, 19 pairs, 2007-2025; discovery 2007-16, check 2017-25
+
+REAL: configs 61236  S1 12  S1+S2 0  S1-3 0  ALL 0   configs positive overall 524  check-positive 786
+NULL (random direction): configs 61236  S1 192  S1+S2 0  S1-3 0  ALL 0   configs positive overall 408  check-positive 904
+
+TOP 20 REAL survivors ranked by DISCOVERY steadiness (R2), then their CHECK results:
+Empty DataFrame
+Columns: [L, ez, xz, sl, hold, be, tp, gate, dir, disc_n, disc_meanR, chk_n, chk_meanR, chk_R_yr, pos_years, chk_pos_years, worst_year, r2_disc, r2_chk, GFC, SNB/CNY15, COVID, Rates22, vol_months_R]
+Index: []
+
+TOP 10 NULL survivors (pure luck benchmark):
+Empty DataFrame
+Columns: [L, ez, xz, sl, hold, be, tp, gate, dir, disc_n, disc_meanR, chk_n, chk_meanR, chk_R_yr, pos_years, chk_pos_years, worst_year, r2_disc, r2_chk, GFC, SNB/CNY15, COVID, Rates22, vol_months_R]
+Index: []
+
+Best 10 REAL by whole-period R2 (hindsight, no rules) vs best NULL:
+    L  ez  xz  sl  hold  be  tp  gate  dir  disc_n  disc_meanR  chk_n  chk_meanR  chk_R_yr  pos_years  chk_pos_years  worst_year  r2_disc  r2_chk    GFC  SNB/CNY15  COVID  Rates22  vol_months_R  r2_all  all_R_yr
+504.0 3.5 0.0 5.0  24.0 0.0 1.0   1.0  1.0    16.0       0.101   11.0      0.254     0.310      0.579          0.556      -0.446    0.739   0.842  0.836      0.242  0.185   -0.083         1.997   0.885     0.232
+504.0 3.5 0.5 5.0  24.0 0.0 1.0   1.0  1.0    16.0       0.101   11.0      0.254     0.310      0.579          0.556      -0.446    0.739   0.842  0.836      0.242  0.185   -0.083         1.997   0.885     0.232
+504.0 3.5 0.0 5.0  24.0 1.0 1.0   1.0  1.0    16.0       0.101   11.0      0.254     0.310      0.579          0.556      -0.446    0.739   0.842  0.836      0.242  0.185   -0.083         1.997   0.885     0.232
+504.0 3.5 0.5 5.0  24.0 1.0 1.0   1.0  1.0    16.0       0.101   11.0      0.254     0.310      0.579          0.556      -0.446    0.739   0.842  0.836      0.242  0.185   -0.083         1.997   0.885     0.232
+504.0 3.5 1.0 5.0  24.0 0.0 1.0   1.0  1.0    16.0       0.098   11.0      0.254     0.310      0.579          0.556      -0.446    0.745   0.842  0.782      0.242  0.185   -0.083         1.943   0.884     0.229
+504.0 3.5 1.0 5.0  24.0 1.0 1.0   1.0  1.0    16.0       0.098   11.0      0.254     0.310      0.579          0.556      -0.446    0.745   0.842  0.782      0.242  0.185   -0.083         1.943   0.884     0.229
+720.0 3.0 0.0 3.5  72.0 1.0 2.0   1.0  1.0    29.0       0.215   40.0      0.110     0.488      0.579          0.444      -4.267    0.703   0.795 -2.653     -4.140 -1.085   -2.113         0.487   0.877     0.559
+504.0 3.5 1.0 5.0  24.0 1.0 2.0   1.0  1.0    16.0       0.098   11.0      0.277     0.339      0.579          0.556      -0.446    0.745   0.831  0.782      0.242  0.185   -0.083         1.943   0.875     0.243
+504.0 3.5 1.0 5.0  24.0 1.0 0.0   1.0  1.0    16.0       0.098   11.0      0.277     0.339      0.579          0.556      -0.446    0.745   0.831  0.782      0.242  0.185   -0.083         1.943   0.875     0.243
+504.0 3.5 1.0 5.0  24.0 0.0 2.0   1.0  1.0    16.0       0.098   11.0      0.277     0.339      0.579          0.556      -0.446    0.745   0.831  0.782      0.242  0.185   -0.083         1.943   0.875     0.243
+null best r2_all: 0.834  null 99th pct all_R_yr: -0.06  real 99th pct all_R_yr: -0.03
+
+by family (real): share of configs positive overall
+             pos   best      med
+dir  gate                       
+-1.0 0.0   0.000 -4.968 -152.377
+     1.0   0.002  0.169  -58.742
+     2.0   0.000 -3.182 -133.496
+ 1.0 0.0   0.000 -1.186 -158.760
+     1.0   0.049  1.282  -62.933
+     2.0   0.000 -0.452 -148.717

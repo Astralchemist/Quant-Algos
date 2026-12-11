@@ -1,5 +1,11 @@
 # MB-008 Vendor-C1 vendor track record
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-008 Vendor-C1 vendor track record: cumulative R over time. 17,047 trades, Sep 2023 to Nov 2026 (3.2 y).  Net +3,262.4 R as traded (vendor record).  Max drawdown -427.8 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD (screen reject) |
@@ -72,7 +78,7 @@ Nothing; closed.
 - copies: see evidence/MB-003/
 
 
-## Chart
+## 3D view
 ![MB-008](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

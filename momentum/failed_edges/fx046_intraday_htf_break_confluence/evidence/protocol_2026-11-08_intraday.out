@@ -1,0 +1,28 @@
+=== PRE-REGISTERED intraday confluence (PREREGISTERED_intraday.md) ===
+instruments: XAUUSD(GOLD) 2011-01-02..2026-01-01, ADAUSDT(CRYPTO) 2018-04-17..2026-11-07, AVAXUSDT(CRYPTO) 2020-09-22..2026-11-07, BNBUSDT(CRYPTO) 2017-11-06..2026-11-07, BTCUSDT(CRYPTO) 2017-08-17..2026-11-07, DOGEUSDT(CRYPTO) 2019-07-05..2026-11-07, DOTUSDT(CRYPTO) 2020-08-18..2026-11-07, ETHUSDT(CRYPTO) 2017-08-17..2026-11-07, LINKUSDT(CRYPTO) 2019-01-16..2026-11-07, LTCUSDT(CRYPTO) 2017-12-13..2026-11-07, SOLUSDT(CRYPTO) 2020-08-11..2026-11-07, XRPUSDT(CRYPTO) 2018-05-04..2026-11-07, USDCAD(FX) 2006-01-02..2025-12-31, GBPCAD(FX) 2006-01-09..2025-12-31, EURAUD(FX) 2006-01-03..2025-12-31, AUDCAD(FX) 2011-01-03..2025-12-31, EURCAD(FX) 2011-01-03..2025-12-31
+
+C1 W-bias+PWH retest: JUDGED (gold+crypto) n 7006/2710  R/trade disc -0.008  val -0.014  t -0.80  win 0.41 | random-dir -0.066  pseudo-level -0.044  => FAIL
+     GOLD         n   1504  R/trade -0.043  (disc -0.056 / val +0.031)  t -1.34  random-dir -0.101  pseudo-level -0.061
+     CRYPTO       n   8212  R/trade -0.004  (disc +0.003 / val -0.018)  t -0.27  random-dir -0.059  pseudo-level -0.041
+     CRYPTO_fee10 n   8212  R/trade -0.055  (disc -0.047 / val -0.074)  t -4.25  random-dir -0.111  pseudo-level -0.094
+     FX           n   9649  R/trade -0.162  (disc -0.153 / val -0.229)  t -13.69  random-dir -0.146  pseudo-level -0.146
+
+C2 W-bias+PDH break: JUDGED (gold+crypto) n 7856/2944  R/trade disc -0.034  val +0.001  t -2.26  win 0.40 | random-dir -0.041  pseudo-level -0.030  => FAIL
+     GOLD         n   1692  R/trade -0.044  (disc -0.053 / val +0.008)  t -1.60  random-dir -0.052  pseudo-level -0.093
+     CRYPTO       n   9108  R/trade -0.021  (disc -0.030 / val +0.001)  t -1.77  random-dir -0.039  pseudo-level -0.018
+     CRYPTO_fee10 n   9108  R/trade -0.067  (disc -0.074 / val -0.051)  t -5.67  random-dir -0.085  pseudo-level -0.045
+     FX           n   9772  R/trade -0.151  (disc -0.151 / val -0.154)  t -13.64  random-dir -0.104  pseudo-level -0.135
+
+C3 D-bias+PDH retest: JUDGED (gold+crypto) n 17147/6575  R/trade disc -0.071  val -0.021  t -7.73  win 0.39 | random-dir -0.048  pseudo-level -0.068  => FAIL
+     GOLD         n   3507  R/trade -0.095  (disc -0.113 / val +0.025)  t -4.50  random-dir -0.076  pseudo-level -0.102
+     CRYPTO       n  20215  R/trade -0.051  (disc -0.062 / val -0.025)  t -6.44  random-dir -0.043  pseudo-level -0.062
+     CRYPTO_fee10 n  20215  R/trade -0.102  (disc -0.111 / val -0.081)  t -12.89  random-dir -0.095  pseudo-level -0.112
+     FX           n  18470  R/trade -0.158  (disc -0.152 / val -0.203)  t -18.49  random-dir -0.116  pseudo-level -0.121
+
+C4 PDH break (no HTF): JUDGED (gold+crypto) n 19384/7231  R/trade disc -0.052  val -0.001  t -5.27  win 0.39 | random-dir -0.043  pseudo-level -0.040  => FAIL
+     GOLD         n   4042  R/trade -0.090  (disc -0.101 / val -0.013)  t -4.59  random-dir -0.058  pseudo-level -0.094
+     CRYPTO       n  22573  R/trade -0.029  (disc -0.041 / val +0.000)  t -3.72  random-dir -0.040  pseudo-level -0.029
+     CRYPTO_fee10 n  22573  R/trade -0.083  (disc -0.092 / val -0.059)  t -10.54  random-dir -0.093  pseudo-level -0.056
+     FX           n  20240  R/trade -0.171  (disc -0.167 / val -0.205)  t -20.26  random-dir -0.125  pseudo-level -0.155
+
+survivors: none

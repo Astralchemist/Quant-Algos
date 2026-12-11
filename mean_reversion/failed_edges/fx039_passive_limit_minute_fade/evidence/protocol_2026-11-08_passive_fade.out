@@ -1,0 +1,39 @@
+USDCAD done
+GBPCAD done
+EURAUD done
+AUDCAD done
+EURCAD done
+
+EXPLORATORY passive fade: 144 cells, Bonferroni t 3.39. Net = pips/trade after spread effects and commission.
+cells net>0 in BOTH periods: 0   with market exit: 0   t_1725 > bar & both>0: 0
+
+median by entry/exit (net pips per trade, 2017-25; twin = random side through the same passive fills):
+               fill  net_1725  net_1725_twin
+entry exit                                  
+mid   market  0.693    -3.005         -3.296
+      mid     0.693    -1.950         -2.194
+touch market  0.473    -2.974         -3.163
+      mid     0.473    -1.962         -2.098
+
+Top 20 by 2017-25 net (both periods shown):
+    sig  h entry exit filt      n  fill  net_0716  net_1725   t_1725  net_1725_twin
+ spike5 60   mid  mid   F1  70205 0.745    -2.215    -1.696  -16.897         -2.003
+ spike5 15   mid  mid   F1 103775 0.755    -1.967    -1.716  -37.361         -2.150
+ spike5 15 touch  mid   F1  86514 0.580    -2.021    -1.743  -33.789         -2.098
+    z60 60   mid  mid   F0 308667 0.400    -1.751    -1.744  -46.237         -2.233
+    z60 60 touch  mid   F0 257023 0.199    -1.708    -1.757  -40.134         -2.110
+ spike5 60 touch  mid   F1  61227 0.568    -2.361    -1.763  -15.983         -2.051
+    z60 15 touch  mid   F1 218566 0.460    -2.017    -1.771  -61.371         -2.038
+    z60 15   mid  mid   F1 266082 0.696    -2.000    -1.784  -71.197         -2.077
+    z60 15 touch  mid   F0 405047 0.246    -1.863    -1.798  -90.697         -2.072
+break60 60   mid  mid   F0 321924 0.454    -1.871    -1.803  -49.151         -2.218
+    z60 15   mid  mid   F0 541785 0.482    -1.881    -1.811 -113.968         -2.182
+ spike5  5 touch  mid   F1  99906 0.586    -2.025    -1.819  -56.569         -2.092
+break60 60 touch  mid   F0 266739 0.236    -1.871    -1.820  -42.661         -2.075
+    z60 60   mid  mid   F1 155638 0.672    -1.978    -1.824  -29.770         -2.116
+break60 60   mid  mid   F1 160998 0.695    -2.077    -1.828  -30.487         -2.116
+    z60 60 touch  mid   F1 139028 0.429    -2.034    -1.849  -27.712         -2.092
+    z60  5 touch  mid   F1 302524 0.474    -2.077    -1.852 -117.634         -2.094
+ spike5  5   mid  mid   F1 122192 0.759    -2.007    -1.856  -66.574         -2.153
+break60 60 touch  mid   F1 143424 0.458    -2.094    -1.859  -28.596         -2.004
+break15 60 touch  mid   F0 357208 0.195    -1.818    -1.860  -52.254         -2.020

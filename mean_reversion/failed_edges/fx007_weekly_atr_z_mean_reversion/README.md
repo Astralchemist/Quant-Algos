@@ -1,5 +1,11 @@
 # FX-007 Weekly ATR-z mean reversion (3 CAD crosses, then 16-pair holdout)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-007 Weekly ATR-z mean reversion (3 CAD crosses, then 16-pair holdout): cumulative R over time. 15,169 trades, Jan 2007 to Dec 2025 (19.0 y).  Net -696.6 R, gross +70.2 R, costs 766.7 R.  Max drawdown -744.9 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -91,7 +97,7 @@ LEAN agrees on the sign. 16 holdout pairs: LEAN -0.093 R/trade vs our replay -0.
 Long side only, base cost, robustness verdict FAIL on every pair. 16 holdout pairs: -12.54% median net, 1/16 pairs positive, DSR max 0.005. 3 seen pairs: +7.60% median (2/3); EURCAD passes every gate except DSR (0.310). Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-007](chart.png)
 
 `cost_x_entryz_meanR.png` from the 3D model of this study.

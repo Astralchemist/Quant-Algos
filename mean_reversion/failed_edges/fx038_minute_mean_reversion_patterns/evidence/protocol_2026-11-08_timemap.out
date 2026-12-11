@@ -1,0 +1,61 @@
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+  f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+=== PRE-REGISTERED time & neighbours map (PREREGISTERED_timemap.md) ===
+cells 4224, Bonferroni bar t = 4.23
+cost per trade (spread + commission, pips, median over hours): AUDCAD:1.08 AUDJPY:1.79 AUDNZD:0.80 AUDUSD:0.70 EURCAD:1.08 EURCHF:1.10 EURGBP:0.62 EURJPY:2.04 EURNZD:4.76 EURUSD:0.70 GBPAUD:0.90 GBPCAD:1.18 GBPCHF:2.56 GBPJPY:3.04 GBPUSD:0.80 NZDCAD:1.08 NZDUSD:1.80 USDCHF:1.51 USDJPY:1.59
+  minute USDCAD done
+  minute GBPCAD done
+  minute EURAUD done
+  minute AUDCAD done
+  minute EURCAD done
+
+cells scored 4224 (A 2280, B 456, C 1368, D 120)
+SURVIVORS: 0   matched-noise survivors per draw: [np.int64(0), np.int64(0), np.int64(0)]
+
+per part: best check t, cells with net_disc>0 & net_chk>0, median cost vs median MDE (pips):
+  A: best t +3.68  both-periods-positive 63/2280  gross_chk>0 1199  median cost 1.18  median MDE 1.99  median |gross_chk| 0.40
+  B: best t +3.46  both-periods-positive 11/456  gross_chk>0 328  median cost 1.18  median MDE 0.92  median |gross_chk| 0.23
+  C: best t +0.17  both-periods-positive 0/1368  gross_chk>0 813  median cost 1.14  median MDE 0.41  median |gross_chk| 0.09
+  D: best t +0.37  both-periods-positive 0/120  gross_chk>0 107  median cost 1.11  median MDE 0.30  median |gross_chk| 0.33
+
+Top 20 cells by check t:
+part                   key  dir  n_disc  n_chk  net_disc  gross_chk  cost  net_chk  t_chk   mde  PASS
+   A        EURCAD h10 wd1  1.0     312    468     2.314      3.836 1.077    2.759  3.679 3.170 False
+   B EURCAD h00 prev->this -1.0    1242   1542     1.092      1.635 1.077    0.558  3.461 0.681 False
+   A        EURUSD h14 wd4 -1.0     520    467    -0.062      2.325 0.700    1.625  3.332 2.061 False
+   A        EURUSD h01 wd3  1.0     521    469    -0.422      1.405 0.700    0.705  2.996 0.995 False
+   B GBPAUD h01 prev->this -1.0    2599   2326     2.609      1.732 0.800    0.932  2.727 1.444 False
+   A        GBPAUD h00 wd1  1.0     521    468     1.858      1.941 0.900    1.041  2.124 2.072 False
+   A        GBPAUD h15 wd4 -1.0     520    467     0.694      3.264 0.900    2.364  1.981 5.043 False
+   A        EURGBP h10 wd1  1.0     521    468     0.178      1.537 0.621    0.916  1.902 2.035 False
+   A        GBPUSD h09 wd4 -1.0     521    467     1.732      2.151 0.800    1.351  1.884 3.032 False
+   A        EURCAD h15 wd2  1.0     311    466     2.372      2.748 1.177    1.571  1.883 3.528 False
+   A        GBPAUD h02 wd2  1.0     521    467    -0.118      2.444 0.900    1.544  1.848 3.533 False
+   A        EURUSD h13 wd2 -1.0     520    466     1.227      1.620 0.700    0.920  1.832 2.122 False
+   A        EURUSD h10 wd1  1.0     521    468    -0.417      1.918 0.700    1.218  1.804 2.855 False
+   B GBPCAD h00 prev->this -1.0    1489   1142     2.121      1.706 1.177    0.529  1.529 1.463 False
+   A        GBPCAD h09 wd4 -1.0     513    467    -0.456      2.436 1.177    1.259  1.519 3.504 False
+   A        EURGBP h14 wd0 -1.0     522    466    -0.321      1.183 0.621    0.563  1.453 1.637 False
+   A        EURGBP h17 wd1 -1.0     520    468    -0.023      1.396 0.621    0.776  1.423 2.305 False
+   A        EURGBP h12 wd3 -1.0     520    468     0.880      1.251 0.621    0.630  1.419 1.878 False
+   A        GBPAUD h14 wd1 -1.0     521    468     0.856      2.378 0.900    1.478  1.418 4.407 False
+   A        GBPAUD h00 wd3  1.0     521    467     4.989      1.716 0.900    0.816  1.410 2.447 False
+
+HOLDOUT: survivors 0, eligible for 2026 (sealed pairs, parts A-C) 0

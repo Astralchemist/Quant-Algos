@@ -1,5 +1,11 @@
 # KS-002 Trade → quote-move lift as alpha
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-002 Trade → quote-move lift as alpha: DEAD; failure mode NOSIG (+ STRUCT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -73,7 +79,7 @@ Nothing; closed. A next-interval test (trade now, quote move later) would be a d
 Full code, data manifest and raw outputs: <https://github.com/Astralchemist/kalshi>.
 
 
-## Chart
+## 3D view
 ![KS-002](chart.png)
 
 `horizon_x_midbucket_maker_cents.png` from the 3D model of this study.

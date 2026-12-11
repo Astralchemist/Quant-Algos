@@ -1,5 +1,11 @@
 # FX-043 Higher-timeframe zones: monthly/weekly S/R and order blocks (P, S1, S2, S3)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-043 Higher-timeframe zones: monthly/weekly S/R and order blocks (P, S1, S2, S3): DEAD; failure mode NOSIG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -47,7 +53,7 @@ Nothing; closed. Stacking zones made it worse (FX-044).
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-043](chart.png)
 
 `surface_tf_x_zone_heldminus_twin.png` from the 3D model of this study.

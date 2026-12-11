@@ -1,5 +1,11 @@
 # FX-009 Malaysian SnR (fresh D1 support/resistance rejection)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-009 Malaysian SnR (fresh D1 support/resistance rejection): DEAD; failure mode NOSIG (+ POWER)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -46,7 +52,7 @@ Nothing as a mechanical rule; closed. The file keeps it only as a discretionary 
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-009](chart.png)
 
 `rr_x_hold_test_mean.png` from the 3D model of this study.

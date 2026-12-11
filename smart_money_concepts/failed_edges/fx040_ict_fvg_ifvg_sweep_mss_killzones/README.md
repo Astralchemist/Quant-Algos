@@ -1,5 +1,11 @@
 # FX-040 ICT rulebook: FVG, IFVG, liquidity sweep, sweep + FVG (MSS), killzones
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-040 ICT rulebook: FVG, IFVG, liquidity sweep, sweep + FVG (MSS), killzones: cumulative R over time. 31,736 trades, Nov 2006 to Dec 2025 (19.1 y).  Net -3,426.8 R, gross -483.6 R, costs 2,943.3 R.  Max drawdown -3,471.3 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -85,7 +91,7 @@ H1, 19 pairs (`protocol_2026-11-08/ict.out`: lines 4-9; M5 lines 14-19):
 LEAN agrees on the sign: FVG -0.251 R/trade vs our replay -0.121 R (about 2x worse, tight stops filled at bar close). Main cause of differences: LEAN fills a triggered stop at the worse of the stop price and the bar close. Details: [lean/ict/COMPARE.md](../../../failed_edges/_engines/lean/ict/COMPARE.md).
 
 
-## Chart
+## 3D view
 ![FX-040](chart.png)
 
 `FVG_surface_target_x_hold_meanR.png` from the 3D model of this study.

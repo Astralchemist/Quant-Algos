@@ -1,5 +1,11 @@
 # LR-003 Loosened entry and ungated two-sided cycling
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="LR-003 Loosened entry and ungated two-sided cycling: DEAD; failure mode COST (+ STRUCT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

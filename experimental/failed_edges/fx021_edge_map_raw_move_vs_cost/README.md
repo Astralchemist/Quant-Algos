@@ -1,5 +1,11 @@
 # FX-021 Edge map: raw move vs worst-case cost (306 signal x horizon cells)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-021 Edge map: raw move vs worst-case cost (306 signal x horizon cells): cumulative R over time. 11,188 trades, Jan 2007 to Dec 2025 (19.0 y).  Net -6,452.4 R, gross +4,735.6 R, costs 11,188.0 R.  Max drawdown -6,660.3 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -69,10 +75,10 @@ Nothing at retail cost. Even observed-spread-only mode has 0 PASS (PROTOCOL_REPO
 
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/edge_map.py, mega_sweep/edge_map.out, protocol_2026-11-08/prior/edge_map.out
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-021](chart.png)
 
 `surface_cost.png` from the 3D model of this study.

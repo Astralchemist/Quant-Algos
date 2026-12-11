@@ -1,5 +1,11 @@
 # SC-001 Vendor-F1-EURAUD night fade ("fade the last move") on IC Markets ticks
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="SC-001 Vendor-F1-EURAUD night fade ('fade the last move') on IC Markets ticks: cumulative R over time. 587 trades, Jan 2025 to Oct 2026 (1.8 y).  Net +7.9 R, gross +19.1 R, costs 11.2 R.  Max drawdown -3.5 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -82,7 +88,7 @@ Nothing at IC Markets costs; closed. See DK-003 for the break-even commission ($
 - copies: evidence/SC-001/grid_results.csv, evidence/SC-001/momo_results.csv, evidence/SC-001/sim.err, evidence/SC-001/RUNS.md
 
 
-## Chart
+## 3D view
 ![SC-001](chart.png)
 
 `cost_x_zone_meanR.png` from the 3D model of this study.

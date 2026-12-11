@@ -1,5 +1,11 @@
 # FX-020 Z-score fade/follow mega sweep (with BE, TP, partial TP, trailing, regime gates)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-020 Z-score fade/follow mega sweep (with BE, TP, partial TP, trailing, regime gates): cumulative R over time. 430 trades, Jun 2007 to Oct 2025 (18.4 y).  Net -37.9 R, gross +16.2 R, costs 54.1 R.  Max drawdown -52.1 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -82,7 +88,7 @@ Nothing from more parameters. "Change the kind of edge, not the parameters" (meg
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-020](chart.png)
 
 `surface_cost.png` from the 3D model of this study.

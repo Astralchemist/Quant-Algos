@@ -1,5 +1,11 @@
 # SC-002 IC Markets (Vendor-F2) night fade on IC ticks
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="SC-002 IC Markets (Vendor-F2) night fade on IC ticks: PENDING (tick grid failed; multi-year normal-cost run mixed; forward demo running); failure mode COST (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | PENDING (tick grid failed; multi-year normal-cost run mixed; forward demo running) |
@@ -51,7 +57,7 @@ A pre-registered holdout of "ICM 23h" on untouched data at real IC costs, plus t
 - copies: evidence/SC-002/icm_grid.csv
 
 
-## Chart
+## 3D view
 ![SC-002](chart.png)
 
 `test_ret_tp_x_sl.png` from the 3D model of this study.

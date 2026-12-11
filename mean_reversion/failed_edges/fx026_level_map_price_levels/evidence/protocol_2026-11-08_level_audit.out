@@ -1,0 +1,16 @@
+GBPCAD done
+EURCAD done
+AUDCAD done
+
+REPRO vs levels/level_map_real.csv: 570 cells, max |d edge_cost_disc| 1.19e-15, max |d n_disc| 0
+comparisons implied: 570 cells (x2 periods). Bonferroni one-sided 5% bar t = 3.75
+t inflation from overlap/clustering (iid t / date-clustered NW t), median by H: H1: 1.17  H4: 1.06  H12: 0.87  H24: 1.15  H72: 1.54
+cells with NW t_disc > Bonferroni AND net>0 in both periods: 0
+best raw edge in PIPS (data only, before any cost): disc +6.73 pips (['PIV_R1', 'TOUCH', 'bounce', np.int64(72)]), same cell check -1.24
+sign agreement disc vs check across cells (pips): 0.50 (scrambled-dates control: 0.64)
+spearman(disc pips, check pips): real -0.169  scrambled +0.250
+scrambled-dates control: max |edge_cost_disc| 3.33 vs real 3.90; cells NW t>bar: 0
+  injected true edge +0.25 cost units over breakeven -> detected in 0.00 of 570 cells
+  injected true edge +0.5 cost units over breakeven -> detected in 0.00 of 570 cells
+  injected true edge +1.0 cost units over breakeven -> detected in 0.15 of 570 cells
+  injected true edge +2.0 cost units over breakeven -> detected in 0.38 of 570 cells

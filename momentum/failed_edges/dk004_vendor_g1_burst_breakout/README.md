@@ -1,5 +1,11 @@
 # DK-004 Vendor-G1 burst breakout (fixed TP exits E1/E2)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-004 Vendor-G1 burst breakout (fixed TP exits E1/E2): cumulative R over time. 238 trades, Jan 2023 to Dec 2024 (2.0 y).  Net -27.8 R, gross -12.0 R, costs 15.7 R.  Max drawdown -28.0 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -83,7 +89,7 @@ A target several times the cost ($1.5-2+/oz) with a positive gross on fresh data
 - copies: evidence/DK-004/PREREGISTERED_Vendor-G1.md, evidence/DK-004/prereg_gold.sha256, evidence/DK-004/gold_holdout_summary.txt (lines 1-8 and 4978-4992, 9962-9976 of gold_holdout.out, extracted with sed)
 
 
-## Chart
+## 3D view
 ![DK-004](chart.png)
 
 `halfyear_x_burst_netR.png` from the 3D model of this study.

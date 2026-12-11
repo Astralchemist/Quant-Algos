@@ -1,5 +1,11 @@
 # MB-005 Vendor-T1 vendor track record
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-005 Vendor-T1 vendor track record: cumulative R over time. 304 trades, Apr 2022 to Nov 2026 (4.5 y).  Net +196.3 R as traded (vendor record).  Max drawdown -27.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD (screen reject) |
@@ -73,7 +79,7 @@ A longer record with the worst loss under 3x average, and a reconstruction that 
 - copies: see evidence/MB-003/ (screen.csv, SCREEN_RESULT_2026-11-08.md)
 
 
-## Chart
+## 3D view
 ![MB-005](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

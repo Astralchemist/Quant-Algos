@@ -1,5 +1,11 @@
 # DK-003 Night fade cost-reduction variants (exit before rollover, limit entry, lower commission)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-003 Night fade cost-reduction variants (exit before rollover, limit entry, lower commission): DEAD; failure mode COST (+ DECAY)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -54,7 +60,7 @@ Nothing at retail FX costs; closed. Only a venue with commission below about $3/
 - copies: evidence/DK-003/PREREGISTERED_cost_variants.md, evidence/DK-003/prereg_cost.sha256, evidence/DK-003/cost_holdout.out
 
 
-## Chart
+## 3D view
 ![DK-003](chart.png)
 
 `cost_x_tp_meanR_spreadexact.png` from the 3D model of this study.

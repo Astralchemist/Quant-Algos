@@ -1,5 +1,11 @@
 # FX-006 Daily-bar momentum and breakout
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-006 Daily-bar momentum and breakout: DEAD; failure mode NOSIG (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -42,7 +48,7 @@ Nothing; closed. Slow weekly trend was tested separately (FX-030).
 
 ## Evidence
 - ~/Development/algo-scan/`code/scan_daily.py`, `results/daily/` (dmom CSV is 1.3 MB, not copied)
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 ## Engine cross-check (LEAN-V (custom-made model))
 Long side only, base cost, robustness verdict FAIL on every pair. Daily momentum / EMA 120-480 / 20-day breakout: +1.12% / -10.31% / -11.16%; DSR max 0.048. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).

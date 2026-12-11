@@ -1,5 +1,11 @@
 # FX-019 Week-open gap fade (with delayed entry)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-019 Week-open gap fade (with delayed entry): DEAD; failure mode STRUCT (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

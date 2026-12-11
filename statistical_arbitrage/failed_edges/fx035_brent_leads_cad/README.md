@@ -1,5 +1,11 @@
 # FX-035 Brent oil leads CAD by a day
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-035 Brent oil leads CAD by a day: a $10,000 account over time. Jan 2008 to Dec 2025, portfolio daily returns.  $10,000 became $3,468 net ($6,356 gross).  Max drawdown -66.6%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -67,7 +73,7 @@ Intraday lead-lag (minutes to hours) with synchronous oil data. It was "Not test
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-035](chart.png)
 
 `H1_cost_x_hold_meanret.png` from the 3D model of this study.

@@ -1,5 +1,11 @@
 # KS-008 Delta-neutral subsets (make live buckets, take dead tails)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-008 Delta-neutral subsets (make live buckets, take dead tails): DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

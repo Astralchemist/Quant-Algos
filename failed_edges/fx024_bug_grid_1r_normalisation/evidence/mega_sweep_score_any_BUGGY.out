@@ -1,0 +1,96 @@
+
+================ SWEEP2 ================
+REAL: configs 93312  disc-positive 2342  crisis-ok 586  SURVIVE 0  positive overall 2074  check-positive 2609  best R/yr 1.28
+NULL: configs 93312  disc-positive 832  crisis-ok 1126  SURVIVE 0  positive overall 1372  check-positive 3184  best R/yr 0.74
+by trades/year (False=REAL, True=NULL):
+              n        pct_pos            best         med_meanR       
+null      False  True    False   True    False   True      False  True 
+band                                                                   
+<25        8730   8712  23.757  15.748   1.282   0.740    -0.088 -0.171
+25-100    12404  12394   0.000   0.000  -0.452  -2.212    -0.111 -0.115
+100-250   18699  18662   0.000   0.000  -5.439  -9.513    -0.112 -0.117
+250-1000  33890  33902   0.000   0.000 -19.476 -23.322    -0.105 -0.106
+1000+     19589  19642   0.000   0.000 -99.446 -92.486    -0.117 -0.118
+Top 8 real by discovery meanR with >=100 trades/yr:
+                                                                         key  trades_yr  disc_meanR  chk_meanR  chk_R_yr  pos_years  worst_year  r2_disc  r2_chk   GFC   SNB15  COVID  Rates22
+  sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=1 tp=1 ptp=1 trail=1 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=1 tp=1 ptp=1 trail=0.5 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=1 tp=1 ptp=0 trail=0.5 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+  sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=1 tp=1 ptp=0 trail=0 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+  sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=0 tp=1 ptp=1 trail=1 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=0 tp=1 ptp=0 trail=0.5 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+  sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=0 tp=1 ptp=1 trail=0 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+  sweep2:L=504 ez=3.5 xz=0 sl=2 hold=72 be=0 tp=1 ptp=0 trail=1 gate=0 dir=1    121.263      -0.025     -0.127   -16.362      0.263     -54.031   -0.558  -0.891 2.176 -21.597 -8.994   -4.515
+
+================ FADE ================
+REAL: configs 7200  disc-positive 0  crisis-ok 0  SURVIVE 0  positive overall 0  check-positive 0  best R/yr -97.46
+NULL: configs 7200  disc-positive 0  crisis-ok 0  SURVIVE 0  positive overall 0  check-positive 0  best R/yr -103.10
+by trades/year (False=REAL, True=NULL):
+             n       pct_pos           best          med_meanR       
+null     False True    False True     False    True      False  True 
+band                                                                 
+250-1000  3564  3546     0.0   0.0  -97.460 -103.101    -0.334 -0.345
+1000+     3636  3654     0.0   0.0 -148.807 -157.260    -0.456 -0.471
+Top 8 real by discovery meanR with >=100 trades/yr:
+                                                                             key  trades_yr  disc_meanR  chk_meanR  chk_R_yr  pos_years  worst_year  r2_disc  r2_chk      GFC   SNB15   COVID  Rates22
+ fade:band=0.2 tp_pips=3 sl_pips=60 start=1320 close=360 be=0 maxdow=3 reentry=0    723.053      -0.146     -0.125   -99.295        0.0    -137.890   -0.996  -1.000  -95.300 -68.810 -53.923  -90.677
+ fade:band=0.2 tp_pips=4 sl_pips=60 start=1320 close=360 be=0 maxdow=3 reentry=0    723.053      -0.146     -0.126   -99.861        0.0    -137.723   -0.995  -0.999  -93.837 -70.153 -52.053  -89.640
+fade:band=0.25 tp_pips=3 sl_pips=60 start=1320 close=360 be=0 maxdow=3 reentry=0    774.737      -0.146     -0.126  -107.641        0.0    -151.178   -0.996  -0.999 -102.393 -76.822 -58.437  -97.838
+fade:band=0.25 tp_pips=4 sl_pips=60 start=1320 close=360 be=0 maxdow=3 reentry=0    774.737      -0.147     -0.128  -108.864        0.0    -152.188   -0.995  -0.999 -100.647 -77.027 -58.712  -96.850
+ fade:band=0.2 tp_pips=6 sl_pips=60 start=1320 close=360 be=0 maxdow=3 reentry=0    723.000      -0.147     -0.127  -100.669        0.0    -137.175   -0.995  -0.999  -95.672 -74.325 -48.575  -89.930
+ fade:band=0.2 tp_pips=4 sl_pips=60 start=1320 close=240 be=0 maxdow=3 reentry=0    723.053      -0.147     -0.129  -102.914        0.0    -134.078   -0.996  -0.999  -95.478 -75.032 -54.998  -97.123
+ fade:band=0.2 tp_pips=3 sl_pips=60 start=1320 close=240 be=0 maxdow=3 reentry=0    723.053      -0.147     -0.129  -102.254        0.0    -132.720   -0.997  -0.999  -96.908 -75.042 -56.718  -97.905
+fade:band=0.25 tp_pips=4 sl_pips=60 start=1320 close=240 be=0 maxdow=3 reentry=0    774.737      -0.148     -0.131  -111.714        0.0    -147.763   -0.996  -0.999 -101.902 -80.808 -60.163 -105.500
+
+================ GRID ================
+REAL: configs 1458  disc-positive 114  crisis-ok 62  SURVIVE 54  positive overall 128  check-positive 142  best R/yr 2414177856598.65
+NULL: configs 1458  disc-positive 118  crisis-ok 62  SURVIVE 62  positive overall 121  check-positive 129  best R/yr 4801044515521.66
+by trades/year (False=REAL, True=NULL):
+             n       pct_pos                 best               med_meanR       
+null     False True    False  True          False         True      False  True 
+band                                                                            
+100-250    162   162   3.704  8.025  5.598000e+00  3.410990e+02    -0.059 -0.043
+250-1000   602   495   7.641  7.273  3.830416e+03  3.282732e+03    -0.044 -0.044
+1000+      694   801  10.951  8.989  2.414178e+12  4.801045e+12    -0.046 -0.042
+SURVIVORS (real), by discovery steadiness:
+                                                      key  trades_yr  disc_meanR  chk_meanR  chk_R_yr  pos_years  worst_year  r2_disc  r2_chk    GFC  SNB15  COVID  Rates22
+   grid:rsi=0 step=1.5 legs=8 tpb=1 stop=3 gate=1 hold=72   1282.632       0.034      0.036    48.854        1.0      21.595    0.991   0.989  3.828 19.655 16.923   23.787
+ grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=3 gate=1 hold=72   1386.105       0.028      0.031    45.122        1.0      17.557    0.991   0.985  4.161 17.412 16.922   17.557
+grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=3 gate=1 hold=240   1385.737       0.029      0.031    45.258        1.0      17.922    0.991   0.985  4.146 17.650 16.922   17.922
+  grid:rsi=0 step=1.5 legs=8 tpb=1 stop=3 gate=1 hold=240   1282.158       0.034      0.037    49.249        1.0      22.047    0.991   0.989  3.825 19.606 17.266   24.314
+   grid:rsi=1 step=1.5 legs=8 tpb=1 stop=3 gate=1 hold=72    517.421       0.038      0.036    19.631        1.0       7.121    0.991   0.970  4.328  7.269  9.375    7.121
+  grid:rsi=1 step=1.5 legs=8 tpb=1 stop=3 gate=1 hold=240    517.316       0.038      0.036    19.706        1.0       7.315    0.991   0.971  4.328  7.764  9.375    7.433
+grid:rsi=1 step=1.5 legs=8 tpb=0.3 stop=3 gate=1 hold=240    557.895       0.027      0.027    15.752        1.0       5.405    0.990   0.976  2.972  3.095  8.379    5.760
+ grid:rsi=1 step=1.5 legs=8 tpb=0.3 stop=3 gate=1 hold=72    558.000       0.027      0.027    15.752        1.0       5.405    0.990   0.976  2.972  3.095  8.379    5.760
+grid:rsi=0 step=1.5 legs=8 tpb=0.3 stop=3 gate=1 hold=240   1473.211       0.026      0.030    44.886        1.0      20.245    0.989   0.987  5.248 18.114 14.736   20.245
+ grid:rsi=0 step=1.5 legs=8 tpb=0.3 stop=3 gate=1 hold=72   1473.526       0.026      0.030    44.891        1.0      20.173    0.989   0.987  5.248 18.114 14.736   20.173
+ grid:rsi=1 step=1.5 legs=8 tpb=0.5 stop=3 gate=1 hold=72    536.368       0.029      0.030    16.638        1.0       4.844    0.989   0.976  2.536  4.186  7.517    4.844
+grid:rsi=1 step=1.5 legs=8 tpb=0.5 stop=3 gate=1 hold=240    536.263       0.029      0.030    16.638        1.0       4.844    0.989   0.976  2.536  4.681  7.517    4.844
+  grid:rsi=0 step=1.5 legs=8 tpb=1 stop=3 gate=0 hold=240   2792.842       0.031      0.035   103.444        1.0      41.875    0.984   0.993 18.849 52.553 51.194   41.875
+   grid:rsi=0 step=1.5 legs=8 tpb=1 stop=3 gate=0 hold=72   2796.000       0.030      0.035   103.427        1.0      41.186    0.984   0.993 18.902 52.969 50.851   41.186
+  grid:rsi=0 step=1.5 legs=8 tpb=1 stop=3 gate=2 hold=240   2367.947       0.035      0.038    96.601        1.0      24.446    0.981   0.992 17.004 44.451 30.177   24.446
+Top 8 real by discovery meanR with >=100 trades/yr:
+                                                      key  trades_yr   disc_meanR     chk_meanR      chk_R_yr  pos_years    worst_year  r2_disc  r2_chk        GFC     SNB15     COVID   Rates22
+  grid:rsi=0 step=1.5 legs=8 tpb=1 stop=5 gate=2 hold=240   1924.263 1.825513e+09 -2.040977e+09 -4.218246e+12      0.684 -6.294418e+13    0.328  -0.473  -3408.002 11327.573  3122.330 38327.831
+   grid:rsi=0 step=1.5 legs=8 tpb=1 stop=5 gate=2 hold=72   1928.684 1.820343e+09 -2.037363e+09 -4.218246e+12      0.684 -6.294418e+13    0.328  -0.473  -3355.712 11566.760  2835.375 38196.624
+  grid:rsi=0 step=1.5 legs=8 tpb=1 stop=5 gate=0 hold=240   2243.737 1.517669e+09 -1.805413e+09 -4.218246e+12      0.684 -6.294418e+13    0.328  -0.473 -11089.007 11136.798  6180.547 40287.220
+   grid:rsi=0 step=1.5 legs=8 tpb=1 stop=5 gate=0 hold=72   2254.316 1.508799e+09 -1.799082e+09 -4.218246e+12      0.684 -6.294418e+13    0.328  -0.473 -10851.523  7778.188  5906.633 40672.740
+grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=5 gate=2 hold=240   2135.000 8.693948e+08  1.387443e+09  3.155046e+12      0.632 -2.007728e+04    0.328   0.400  -3657.895  3875.511 -2250.551 53715.778
+ grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=5 gate=2 hold=72   2136.474 8.684442e+08  1.387037e+09  3.155046e+12      0.632 -2.013270e+04    0.328   0.400  -3674.100  4031.961 -2408.680 53810.232
+grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=5 gate=0 hold=240   2538.316 7.074194e+08  1.206929e+09  3.155046e+12      0.684 -2.036626e+04    0.328   0.400  -6844.007  8629.433 38142.347 55134.868
+ grid:rsi=0 step=1.5 legs=8 tpb=0.5 stop=5 gate=0 hold=72   2542.211 7.058192e+08  1.206006e+09  3.155046e+12      0.684 -2.049421e+04    0.328   0.400  -6857.798  5454.408 37989.119 55476.846
+
+================ MEGA COMBO (picked on 2007-16 only; graded 2017-25; units = combo R) ================
+                combo     chk_R_yr  chk_pos_years  chk_maxDD_R  chk_r2    GFC  SNB15  COVID  Rates22
+        REAL top5 raw       -1.161          0.444       15.347  -0.707  0.817 -1.553 -0.947   -3.583
+ REAL top5 + overlays       -0.859          0.111        8.360  -0.634  0.934 -1.552 -1.068   -1.123
+       REAL top20 raw       -0.412          0.333       10.766  -0.341  1.232 -1.413 -0.683   -1.516
+REAL top20 + overlays       -0.318          0.222        3.576  -0.706  0.979 -1.921 -0.686   -0.941
+       REAL top50 raw        1.898          0.889        6.180   0.828  1.187 -1.440 -0.052    4.788
+REAL top50 + overlays        0.765          0.667        1.524   0.880  0.899 -1.755 -0.102    1.680
+        NULL top5 raw       -0.872          0.222       10.674  -0.789  0.320  2.462 -1.605   -3.138
+ NULL top5 + overlays       -0.775          0.111        7.324  -0.836 -0.710  1.916 -2.507   -1.764
+       NULL top20 raw       -0.422          0.333        7.702  -0.655  0.131  2.013 -1.405   -2.950
+NULL top20 + overlays       -0.731          0.111        7.291  -0.769 -0.711  1.639 -2.302   -2.091
+       NULL top50 raw 15939800.642          0.444        5.748   0.358  1.738  3.072 -1.152   -1.275
+NULL top50 + overlays   627709.952          0.222        5.656   0.637 -0.215  2.751 -2.398   -1.725

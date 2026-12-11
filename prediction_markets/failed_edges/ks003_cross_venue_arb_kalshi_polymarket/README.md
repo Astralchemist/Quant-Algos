@@ -1,5 +1,11 @@
 # KS-003 Cross-venue arbitrage, Kalshi ↔ Polymarket
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-003 Cross-venue arbitrage, Kalshi ↔ Polymarket: DEAD; failure mode COST." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

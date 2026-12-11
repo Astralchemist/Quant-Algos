@@ -1,0 +1,94 @@
+
+=== HOLDOUT V1 16 pairs 2007-2025 base costs ===
+trades 15169  per month 66.5  win 0.46  mean R -0.046  t -5.97  avg win +0.84  avg loss -0.78
+monthly R: mean -3.06  sd 11.78  ratio -0.26  neg months 60%   positive years 3/19
+year R: 2007:-95 2008:-21 2009:-33 2010:-21 2011:-56 2012:-52 2013:+10 2014:-82 2015:-39 2016:-77 2017:-7 2018:-40 2019:-32 2020:-55 2021:-59 2022:-21 2023:+33 2024:-51 2025:+3
+risk 0.2%: yearly ~-9.2% (simple)  maxDD 186.7%  worst day 5.4%  99th pct day 2.37%  days >=3%: 14  days >=5%: 2
+risk 0.5%: yearly ~-18.3% (simple)  maxDD 373.5%  worst day 10.8%  99th pct day 4.73%  days >=3%: 231  days >=5%: 42
+risk 0.8%: yearly ~-27.5% (simple)  maxDD 560.2%  worst day 16.2%  99th pct day 7.10%  days >=3%: 516  days >=5%: 167
+risk 1.0%: yearly ~-36.7% (simple)  maxDD 746.9%  worst day 21.6%  99th pct day 9.47%  days >=3%: 817  days >=5%: 332
+per pair:
+        count   mean      sum
+sym                          
+AUDJPY    967 -0.059  -56.886
+AUDNZD    861 -0.054  -46.282
+AUDUSD    903 -0.025  -22.476
+EURCHF    981 -0.105 -102.734
+EURGBP    970 -0.039  -37.634
+EURJPY    981 -0.044  -42.816
+EURNZD    920 -0.031  -28.412
+EURUSD    920 -0.071  -65.645
+GBPAUD    926  0.002    2.199
+GBPCHF    985 -0.053  -51.916
+GBPJPY   1007 -0.074  -74.526
+GBPUSD    937 -0.003   -2.523
+NZDCAD    904  0.060   53.933
+NZDUSD    895 -0.038  -33.921
+USDCHF    991 -0.086  -85.151
+USDJPY   1021 -0.100 -101.768
+max concurrent 15  mean concurrent 3.5  avg pairwise daily corr 0.089
+prop 30d (10% target, 10% max loss, 5% daily MTM):
+  risk 0.25%: pass 0.0%  fail 1.4%  unfinished 98.6%  median days nan
+  risk 0.50%: pass 2.7%  fail 23.0%  unfinished 74.3%  median days 22.0
+  risk 0.75%: pass 12.6%  fail 53.6%  unfinished 33.8%  median days 19.0
+  risk 1.00%: pass 18.3%  fail 69.4%  unfinished 12.3%  median days 14.0
+V1 STRESS: trades 15292 mean R -0.103
+
+=== HOLDOUT V2 16 pairs 2007-2025 base costs ===
+trades 12415  per month 54.5  win 0.47  mean R -0.029  t -3.63  avg win +0.78  avg loss -0.75
+monthly R: mean -1.60  sd 10.25  ratio -0.16  neg months 55%   positive years 5/19
+year R: 2007:-76 2008:-30 2009:-29 2010:-21 2011:-88 2012:-17 2013:+13 2014:-27 2015:-12 2016:-62 2017:+13 2018:-37 2019:+1 2020:-38 2021:-41 2022:-6 2023:+55 2024:-1 2025:+36
+risk 0.2%: yearly ~-4.8% (simple)  maxDD 122.4%  worst day 5.2%  99th pct day 1.98%  days >=3%: 4  days >=5%: 1
+risk 0.5%: yearly ~-9.6% (simple)  maxDD 244.9%  worst day 10.4%  99th pct day 3.97%  days >=3%: 136  days >=5%: 18
+risk 0.8%: yearly ~-14.4% (simple)  maxDD 367.3%  worst day 15.6%  99th pct day 5.95%  days >=3%: 345  days >=5%: 95
+risk 1.0%: yearly ~-19.2% (simple)  maxDD 489.7%  worst day 20.8%  99th pct day 7.94%  days >=3%: 593  days >=5%: 220
+per pair:
+        count   mean     sum
+sym                         
+AUDJPY    912 -0.058 -52.599
+AUDNZD    624 -0.007  -4.090
+AUDUSD    853 -0.043 -36.688
+EURCHF    412 -0.032 -13.255
+EURGBP    652 -0.015  -9.800
+EURJPY    836 -0.028 -23.256
+EURNZD    841 -0.026 -22.200
+EURUSD    705 -0.053 -37.710
+GBPAUD    855  0.020  16.814
+GBPCHF    830 -0.029 -23.785
+GBPJPY    898 -0.066 -59.063
+GBPUSD    733  0.034  25.105
+NZDCAD    834  0.064  53.680
+NZDUSD    859 -0.041 -34.868
+USDCHF    795 -0.080 -63.612
+USDJPY    776 -0.103 -80.281
+max concurrent 15  mean concurrent 3.0  avg pairwise daily corr 0.085
+prop 30d (10% target, 10% max loss, 5% daily MTM):
+  risk 0.25%: pass 0.0%  fail 0.7%  unfinished 99.3%  median days nan
+  risk 0.50%: pass 1.8%  fail 13.0%  unfinished 85.1%  median days 24.5
+  risk 0.75%: pass 10.3%  fail 36.6%  unfinished 53.1%  median days 21.0
+  risk 1.00%: pass 20.1%  fail 55.4%  unfinished 24.4%  median days 16.0
+V2 STRESS: trades 12487 mean R -0.077
+
+=== VERDICT ===
+V2: monthly t -2.36 p 0.9905 Holm 1.0000 [FAIL]  stress -0.077 [FAIL]  pos years 26% [FAIL]  pairs positive 3/16 [FAIL]  => EDGE FAIL
+    prop feasibility: monthly mean/sd -0.16 (goal 0.5) [NOT MET]  30d pass>=50%/fail<=20% [NOT MET]
+V1: monthly t -3.92 p 0.9999 Holm 1.0000 [FAIL]  stress -0.103 [FAIL]  pos years 16% [FAIL]  pairs positive 2/16 [FAIL]  => EDGE FAIL
+    prop feasibility: monthly mean/sd -0.26 (goal 0.5) [NOT MET]  30d pass>=50%/fail<=20% [NOT MET]
+DESCRIPTIVE V1 with Dukascopy raw spread: trades 15233 mean R -0.067 median spread 1.70 pips
+DESCRIPTIVE V2 with Dukascopy raw spread: trades 12459 mean R -0.049 median spread 1.70 pips
+
+--- EXPLORATORY (includes seen data): 16 holdout + GBPCAD/EURCAD/AUDCAD, 2011-2025 ---
+
+=== EXPLORATORY 19 pairs V1 ===
+trades 14366  per month 79.8  win 0.46  mean R -0.027  t -3.33  avg win +0.85  avg loss -0.79
+monthly R: mean -2.13  sd 13.36  ratio -0.16  neg months 54%   positive years 3/15
+year R: 2011:-40 2012:-45 2013:+3 2014:-61 2015:-10 2016:-52 2017:-26 2018:-35 2019:-24 2020:-63 2021:-32 2022:-11 2023:+54 2024:-56 2025:+13
+risk 0.2%: yearly ~-6.4% (simple)  maxDD 110.7%  worst day 5.9%  99th pct day 2.51%  days >=3%: 18  days >=5%: 2
+risk 0.5%: yearly ~-12.8% (simple)  maxDD 221.3%  worst day 11.8%  99th pct day 5.02%  days >=3%: 220  days >=5%: 40
+risk 0.8%: yearly ~-19.2% (simple)  maxDD 332.0%  worst day 17.7%  99th pct day 7.52%  days >=3%: 482  days >=5%: 165
+risk 1.0%: yearly ~-25.6% (simple)  maxDD 442.6%  worst day 23.7%  99th pct day 10.03%  days >=3%: 748  days >=5%: 318
+  30d risk 0.25%: pass 0.0% fail 2.1%
+  30d risk 0.50%: pass 7.2% fail 25.8%
+  30d risk 0.75%: pass 18.9% fail 56.8%
+  30d risk 1.00%: pass 22.7% fail 70.7%
+done Fri Nov  6 09:27:37 UTC 2026

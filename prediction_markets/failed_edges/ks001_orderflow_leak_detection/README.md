@@ -1,5 +1,11 @@
 # KS-001 Orderflow leak detection (depth withdrawal before quote moves)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-001 Orderflow leak detection (depth withdrawal before quote moves): DEAD; failure mode NOSIG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -74,7 +80,7 @@ A push feed with sub-second resolution showing depth falling before moves, beyon
 Full code, data manifest and raw outputs: <https://github.com/Astralchemist/kalshi>.
 
 
-## Chart
+## 3D view
 ![KS-001](chart.png)
 
 `fee_x_horizon_maker_cents.png` from the 3D model of this study.

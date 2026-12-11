@@ -1,5 +1,11 @@
 # FX-008 RSI + stochastic M5 "rebate farming" EA
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-008 RSI + stochastic M5 'rebate farming' EA: DEAD; failure mode NOSIG (+ COST, BUG)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

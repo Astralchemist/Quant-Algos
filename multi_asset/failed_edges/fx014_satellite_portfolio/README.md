@@ -1,5 +1,11 @@
 # FX-014 Satellite portfolio (weekly MR + 02:00 fade + London false-break)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-014 Satellite portfolio (weekly MR + 02:00 fade + London false-break): DEAD; failure mode COST (+ SELECT)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

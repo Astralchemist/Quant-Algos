@@ -1,5 +1,11 @@
 # DK-005 Vendor-G1 burst breakout with vendor-style trailing exit (E3)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-005 Vendor-G1 burst breakout with vendor-style trailing exit (E3): cumulative R over time. 238 trades, Jan 2023 to Dec 2024 (2.0 y).  Net -27.8 R, gross -12.0 R, costs 15.7 R.  Max drawdown -28.0 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -75,7 +81,7 @@ Nothing on this entry; closed. The vendor's own fills or broker would need to be
 - copies: evidence/DK-005/PREREGISTERED_Vendor-G1_trail.md, evidence/DK-005/prereg_gold_trail.sha256, evidence/DK-005/gold_trail.out
 
 
-## Chart
+## 3D view
 ![DK-005](chart.png)
 
 `spread_x_burst_meanR.png` from the 3D model of this study.

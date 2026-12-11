@@ -1,5 +1,11 @@
 # FX-PASS Crypto funding carry (long spot, short perpetual)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-PAS Crypto funding carry (long spot, short perpetual): a $10,000 account over time. Jan 2020 to Oct 2026, portfolio daily returns.  $10,000 became $15,661 net ($15,702 gross).  Max drawdown -4.8%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | PASSED-WITH-CAVEATS |
@@ -72,7 +78,7 @@ Not dead. A live forward record after 2026-11-07 with liquidation-safe margin (>
 - copies under evidence/FX-PASS/
 
 
-## Chart
+## 3D view
 ![FX-PAS](chart.png)
 
 `cost_x_switchwindow_meanret.png` from the 3D model of this study.

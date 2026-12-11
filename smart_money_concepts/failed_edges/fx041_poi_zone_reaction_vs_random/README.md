@@ -1,5 +1,11 @@
 # FX-041 POI zones (FVG, order block, S/R, supply/demand) react differently from random
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-041 POI zones (FVG, order block, S/R, supply/demand) react differently from random: DEAD; failure mode NOSIG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -43,4 +49,4 @@ Nothing for these definitions. The pre-registered HTF follow-up also failed (FX-
 
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/poi_census.py, poi_census.sha256, poi_census.out, poi_census_v1_confluence_bug.out
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)

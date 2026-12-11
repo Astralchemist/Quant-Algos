@@ -1,5 +1,11 @@
 # FX-003 All-bar Donchian breakout (H1)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-003 All-bar Donchian breakout (H1): DEAD; failure mode NOSIG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -41,7 +47,7 @@ Nothing at H1; closed. Slow (weekly) trend was tested separately in FX-030.
 
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_brkall.csv`, `results/brk.log`
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 ## Engine cross-check (LEAN)
 LEAN agrees on the sign: -0.124 R/trade vs our replay -0.004 R. Main cause of differences: LEAN fills a triggered stop at the worse of the stop price and the bar close. Details: [lean/donchian/COMPARE.md](../../../failed_edges/_engines/lean/donchian/COMPARE.md).

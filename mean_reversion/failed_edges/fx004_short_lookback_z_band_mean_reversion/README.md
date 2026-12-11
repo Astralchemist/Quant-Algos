@@ -1,5 +1,11 @@
 # FX-004 Short-lookback z-band mean reversion (H1)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-004 Short-lookback z-band mean reversion (H1): DEAD; failure mode NOSIG (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -42,7 +48,7 @@ Nothing; closed.
 
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_mr.csv`, `results/rest.log`
-- copies kept in the private research tree (data files only)
+- copies under [evidence/](evidence/)
 
 ## Engine cross-check (LEAN-V (custom-made model))
 Long side only, base cost, robustness verdict FAIL on every pair. 10 z-band/Bollinger configs: -8.20% to +6.71% on the 5 seen pairs; all 10 lose on the 16 holdout pairs; DSR max 0.175. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).

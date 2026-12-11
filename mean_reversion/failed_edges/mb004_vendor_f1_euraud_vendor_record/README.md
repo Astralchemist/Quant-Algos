@@ -1,5 +1,11 @@
 # MB-004 Vendor-F1-EURAUD vendor track record (copying the live account)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="MB-004 Vendor-F1-EURAUD vendor track record (copying the live account): cumulative R over time. 1,848 trades, Jan 2019 to Nov 2026 (7.8 y).  Net +765.5 R as traded (vendor record).  Max drawdown -52.5 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -77,7 +83,7 @@ Nothing for a follower at retail costs; closed. The vendor's own broker may have
 - copies: evidence/MB-004/spec.md, evidence/MB-004/observed_stats.json, evidence/MB-004/PERFORMANCE.md
 
 
-## Chart
+## 3D view
 ![MB-004](chart.png)
 
 `cost_x_holding_meanR.png` from the 3D model of this study.

@@ -1,5 +1,11 @@
 # KS-013 Calibrated weather forecast vs Kalshi bucket prices
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="KS-013 Calibrated weather forecast vs Kalshi bucket prices: cumulative R over time. 10,654 trades, Apr 2026 to Nov 2026 (0.6 y).  Net -1,962.6 R, gross -1,512.6 R, costs 450.0 R.  Max drawdown -1,984.7 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -77,7 +83,7 @@ Nothing for this rule; it was dropped, not tuned (`RUNS.md: line 41`). A new for
 Full code, data manifest and raw outputs: <https://github.com/Astralchemist/kalshi>.
 
 
-## Chart
+## 3D view
 ![KS-013](chart.png)
 
 `month_x_edge_net_usd.png` from the 3D model of this study.

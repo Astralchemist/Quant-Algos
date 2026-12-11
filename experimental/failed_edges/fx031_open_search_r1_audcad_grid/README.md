@@ -1,5 +1,11 @@
 # FX-031 Open search round 1: AUDCAD grid candidate
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-031 Open search round 1: AUDCAD grid candidate: cumulative R over time. 267 trades, Jan 2011 to Oct 2025 (14.8 y).  Net +5.6 R, gross +6.0 R, costs 0.3 R.  Max drawdown -0.2 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -76,7 +82,7 @@ Nothing for this candidate. Round 2 (FX-032) required beating the own twin and f
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-031](chart.png)
 
 `surface_cost.png` from the 3D model of this study.

@@ -1,5 +1,11 @@
 # FX-001 02:00 time-of-day fade (H1)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-001 02:00 time-of-day fade (H1): cumulative R over time. 5,414 trades, Jan 2006 to Dec 2025 (20.0 y).  Net +338.4 R, gross +592.5 R, costs 254.0 R.  Max drawdown -58.6 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -86,7 +92,7 @@ A fresh, pre-registered test using real rollover-minute spreads (tick data) that
 Long side only, base cost, robustness verdict FAIL on every pair. 02:00 fade, long side: +1.19% median but -0.27% mean (5 pairs), DSR max 0.270. Still unresolved; needs a minute-bar replay. Details: [LEAN-V/README.md](../../../failed_edges/_engines/leanv/README.md).
 
 
-## Chart
+## 3D view
 ![FX-001](chart.png)
 
 `cost_x_hour_meanR.png` from the 3D model of this study.

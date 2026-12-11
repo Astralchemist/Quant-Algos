@@ -1,5 +1,11 @@
 # DK-006 Gold burst breakout v2 (wide targets, minutes-long holds)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="DK-006 Gold burst breakout v2 (wide targets, minutes-long holds): DEAD; failure mode REVERSED (+ COST)." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -50,7 +56,7 @@ Nothing for the breakout direction; closed. The fade direction was tested on sil
 - copies: evidence/DK-006/PREREGISTERED_gold_burst_v2.md, evidence/DK-006/prereg_gold_v2.sha256, evidence/DK-006/gold_v2.out
 
 
-## Chart
+## 3D view
 ![DK-006](chart.png)
 
 `cost_x_exit_usd_per_trade.png` from the 3D model of this study.

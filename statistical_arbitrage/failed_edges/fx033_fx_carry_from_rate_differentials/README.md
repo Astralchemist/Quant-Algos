@@ -1,5 +1,11 @@
 # FX-033 FX carry from interest-rate differentials
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-033 FX carry from interest-rate differentials: a $10,000 account over time. Jan 2008 to Dec 2025, portfolio daily returns.  $10,000 became $9,881 net ($9,950 gross).  Max drawdown -15.0%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -67,7 +73,7 @@ Not stated in the files. A longer or different-currency sample would be needed (
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-033](chart.png)
 
 `cost_x_threshold_meanret.png` from the 3D model of this study.

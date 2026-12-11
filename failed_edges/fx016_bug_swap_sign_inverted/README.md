@@ -1,5 +1,11 @@
 # FX-016 BUG: swap sign inverted (CAD-cross shorts credited instead of charged)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-016 BUG: swap sign inverted (CAD-cross shorts credited instead of charged): DEAD; failure mode BUG." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |

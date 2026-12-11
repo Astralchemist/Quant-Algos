@@ -1,5 +1,11 @@
 # FX-036 Nasdaq leads risk currencies by a day
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-036 Nasdaq leads risk currencies by a day: a $10,000 account over time. Jan 2008 to Dec 2025, portfolio daily returns.  $10,000 became $3,468 net ($6,356 gross).  Max drawdown -66.6%." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -65,7 +71,7 @@ Intraday lead-lag with synchronous equity data; "Not tested" (PROTOCOL_REPORT.md
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-036](chart.png)
 
 `H1_surface_look_x_hold_sharpe.png` from the 3D model of this study.

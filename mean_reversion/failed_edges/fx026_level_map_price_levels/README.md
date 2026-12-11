@@ -1,5 +1,11 @@
 # FX-026 Level map: pivots, prior highs/lows, round numbers, swings
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual-dark.png">
+  <img alt="FX-026 Level map: pivots, prior highs/lows, round numbers, swings: cumulative R over time. 39,483 trades, Jan 2007 to Dec 2025 (19.0 y).  Net +30,243.1 R, gross +69,726.1 R, costs 39,483.0 R.  Max drawdown -30,409.8 R." src="visual.png" width="100%">
+</picture>
+
+
 | Field | Value |
 |---|---|
 | Status | DEAD |
@@ -79,7 +85,7 @@ Nothing on H1 FX levels. Per the prereg, Stage 2 is not run on them (`levels/RES
 - copies under [evidence/](evidence/)
 
 
-## Chart
+## 3D view
 ![FX-026](chart.png)
 
 `cost_x_horizon_meanR.png` from the 3D model of this study.
