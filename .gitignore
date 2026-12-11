@@ -87,3 +87,6 @@ Thumbs.db
 !failed_edges/*/visual*.png
 !*/failed_edges/*/visual*.png
 !docs/img/*.png
+# failed-edges raw result files cited by the profiles
+!failed_edges/*/evidence/*
+!*/failed_edges/*/evidence/*

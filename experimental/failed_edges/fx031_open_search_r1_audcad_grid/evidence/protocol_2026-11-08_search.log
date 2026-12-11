@@ -1,0 +1,3 @@
+prepped 19 pairs in 9s; months 228
+batch   1  N   20,000  bar 8.23 (bonf 4.56, null max 8.23)  best real t +8.62 [G pair 0 n 267]  real t>3: 236  null t>3: 111  passes 1  88s
+CANDIDATE FOUND: {"eng": "G", "pair": 0, "pair_name": "AUDCAD", "cfg": [20.056174891994928, 2.434083684674674, 3.0, 0.08941089801059852, 12.598276173319364, 0.0, 288.0], "n": 267, "t": 8.623960358260334, "meanR": 0.0211459028552541, "h1": 0.019002167461386738, "h2": 0.022471121098735745, "N_tested": 20000, "bar": 8.233167787127222, "pairs": ["AUDCAD", "AUDJPY", "AUDNZD", "AUDUSD", "EURCAD", "EURCHF", "EURGBP", "EURJPY", "EURNZD", "EURUSD", "GBPAUD", "GBPCAD", "GBPCHF", "GBPJPY", "GBPUSD", "NZDCAD", "NZDUSD", "USDCHF", "USDJPY"]}

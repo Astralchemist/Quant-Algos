@@ -1,0 +1,1537 @@
+20261102 07:30:07.097 TRACE:: Composer(): Loading Assemblies from /Lean/Launcher/bin/Debug/
+20261102 07:30:07.306 TRACE:: Composer.LoadPartsSafely(/Lean/Launcher/bin/Debug/System.Private.ServiceModel.dll): Skipping FileLoadException: Could not load file or assembly '/Lean/Launcher/bin/Debug/System.Private.ServiceModel.dll'. The located assembly's manifest definition does not match the assembly reference. (0x80131040)
+20261102 07:30:07.368 TRACE:: Python for .NET Assembly: Python.Runtime, Version=2.0.68.0, Culture=neutral, PublicKeyToken=5000fea6cba702dd
+20261102 07:30:08.418 TRACE:: Engine.Main(): LEAN ALGORITHMIC TRADING ENGINE v2.5.0.0 Mode: DEBUG (64bit) Host: b93737407c62
+20261102 07:30:08.425 TRACE:: Engine.Main(): Started 7:30 AM
+20261102 07:30:08.460 TRACE:: JobQueue.NextJob(): Selected /Lean/Algorithm.Python/work/EuraudM5.py
+20261102 07:30:08.554 TRACE:: AlgorithmManager.CreateTokenBucket(): Initializing LeakyBucket: Capacity: 120 RefillAmount: 18 TimeInterval: 1440
+20261102 07:30:08.563 TRACE:: Engine.Run(): Resource limits '0' CPUs. 2147483647 MB RAM.
+20261102 07:30:08.564 TRACE:: TextSubscriptionDataSourceReader.SetCacheSize(): Setting cache size to 71582788 items
+20261102 07:30:09.385 TRACE:: PythonInitializer.Initialize(): start...
+PythonEngine.Initialize(): clr GetManifestResourceStream...
+20261102 07:30:09.731 TRACE:: PythonInitializer.Initialize(): ended
+20261102 07:30:09.733 TRACE:: AlgorithmPythonWrapper(): Python version 3.11.14 (main, Oct 21 2025, 18:40:40) [GCC 11.2.0]: Importing python module EuraudM5
+20261102 07:30:13.234 TRACE:: AlgorithmPythonWrapper(): EuraudM5 successfully imported.
+20261102 07:30:13.240 TRACE:: AlgorithmPythonWrapper(): Creating IAlgorithm instance.
+20261102 07:30:13.488 TRACE:: LocalObjectStore.Initialize(): Storage Root: /Lean/Launcher/bin/Debug/storage. StorageFileCount 10000. StorageLimit 10240MB. StoragePermissions Read=True Write=True Delete=True
+20261102 07:30:13.503 TRACE:: HistoryProviderManager.Initialize(): history providers [SubscriptionDataReaderHistoryProvider]
+20261102 07:30:13.508 TRACE:: BaseSetupHandler.Setup(LocalPlatform): UID: 0, PID: 0, Version: 2.5.0.0, Source: WebIDE
+20261102 07:30:13.526 TRACE:: SecurityPortfolioManager.SetAccountCurrency(): setting account currency to AUD
+20261102 07:30:13.663 TRACE:: Extensions.IsDirectoryEmpty(): directory '/Lean/Data/equity/usa/map_files' not found or empty
+20261102 07:30:13.664 ERROR:: LocalDiskMapFileProvider.GetMapFileResolver(usa): The specified directory does not exist: /Lean/Data/equity/usa/map_files
+20261102 07:30:13.697 TRACE:: WeightedWorkScheduler(): will use 6 workers and MaxWorkWeight is 400
+20261102 07:30:13.732 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding AUDUSD oanda for cash USD currency feed
+20261102 07:30:13.783 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20241230_quote.zip
+20261102 07:30:13.785 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20241231_quote.zip
+20261102 07:30:13.787 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250101_quote.zip
+20261102 07:30:13.794 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20241230_quote.zip
+20261102 07:30:13.794 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20241231_quote.zip
+20261102 07:30:13.794 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250101_quote.zip
+20261102 07:30:13.795 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/daily/audusd.zip
+20261102 07:30:13.803 TRACE:: BaseSetupHandler.SetupCurrencyConversions():
+Account Type: Margin
+
+Symbol      Quantity    Conversion = Value in AUD
+AUD: $       10000.00 @       1.00 = $10000
+USD: $           0.00 @       0.00 = $0
+-------------------------------------------------
+CashBook Total Value:                $10000
+
+20261102 07:30:13.807 TRACE:: Total margin information: TotalMarginUsed: 0.00, MarginRemaining: 10000.00
+20261102 07:30:13.807 TRACE:: SetUp Backtesting: User: 0 ProjectId: 0 AlgoId: EuraudSessionFade
+20261102 07:30:13.810 TRACE:: Dates: Start: 01/01/2025 End: 10/30/2026 Cash: ¤10,000.00 MaximumRuntime: 100.00:00:00 MaxOrders: 2147483647
+20261102 07:30:13.817 TRACE:: BacktestingResultHandler(): Sample Period Set: 240.48
+20261102 07:30:13.817 TRACE:: JOB HANDLERS:
+         DataFeed:             QuantConnect.Lean.Engine.DataFeeds.FileSystemDataFeed
+         Setup:                QuantConnect.Lean.Engine.Setup.BacktestingSetupHandler
+         RealTime:             QuantConnect.Lean.Engine.RealTime.BacktestingRealTimeHandler
+         Results:              QuantConnect.Lean.Engine.Results.BacktestingResultHandler
+         Transactions:         QuantConnect.Lean.Engine.TransactionHandlers.BacktestingTransactionHandler
+         Object Store:         QuantConnect.Lean.Engine.Storage.LocalObjectStore
+         History Provider:     QuantConnect.Lean.Engine.HistoricalData.HistoryProviderManager
+         Brokerage:            QuantConnect.Brokerages.Backtesting.BacktestingBrokerage
+         Data Provider:        QuantConnect.Lean.Engine.DataFeeds.DefaultDataProvider
+
+20261102 07:30:13.838 TRACE:: Event Name "Daily Sampling", scheduled to run.
+20261102 07:30:13.840 TRACE:: AlgorithmManager.Run(): Begin DataStream - Start: 1/1/2025 12:00:00 AM Stop: 10/30/2026 11:59:59 PM Time: 1/1/2025 12:00:00 AM Warmup: False
+20261102 07:30:13.936 TRACE:: UniverseSelection.AddPendingInternalDataFeeds(): Adding internal benchmark data feed SPY,#0,SPY,Hour,TradeBar,Trade,Adjusted,OpenInterest,Internal
+20261102 07:30:13.937 TRACE:: Extensions.IsDirectoryEmpty(): directory '/Lean/Data/equity/usa/factor_files' not found or empty
+20261102 07:30:13.939 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20241231_quote.zip
+20261102 07:30:13.939 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250101_quote.zip
+20261102 07:30:13.939 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250102_quote.zip
+20261102 07:30:13.939 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250103_quote.zip
+20261102 07:30:13.939 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250104_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250105_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250106_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250107_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250108_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250109_quote.zip
+20261102 07:30:13.940 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250110_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250111_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250112_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250113_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250114_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250115_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250116_quote.zip
+20261102 07:30:13.941 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250117_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250118_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250119_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250120_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250121_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250122_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250123_quote.zip
+20261102 07:30:13.942 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250124_quote.zip
+20261102 07:30:13.943 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250125_quote.zip
+20261102 07:30:13.943 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250126_quote.zip
+20261102 07:30:13.943 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250127_quote.zip
+20261102 07:30:13.943 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250128_quote.zip
+20261102 07:30:13.943 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250129_quote.zip
+20261102 07:30:13.944 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250130_quote.zip
+20261102 07:30:13.944 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250131_quote.zip
+20261102 07:30:13.944 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250201_quote.zip
+20261102 07:30:13.944 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250202_quote.zip
+20261102 07:30:13.944 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250203_quote.zip
+20261102 07:30:13.945 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250204_quote.zip
+20261102 07:30:13.945 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250205_quote.zip
+20261102 07:30:13.945 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250206_quote.zip
+20261102 07:30:13.945 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250207_quote.zip
+20261102 07:30:13.945 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250208_quote.zip
+20261102 07:30:13.946 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250209_quote.zip
+20261102 07:30:13.946 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250210_quote.zip
+20261102 07:30:13.946 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250211_quote.zip
+20261102 07:30:13.946 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250212_quote.zip
+20261102 07:30:13.946 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250213_quote.zip
+20261102 07:30:13.947 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250214_quote.zip
+20261102 07:30:13.947 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250215_quote.zip
+20261102 07:30:13.947 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250216_quote.zip
+20261102 07:30:13.947 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250217_quote.zip
+20261102 07:30:13.947 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250218_quote.zip
+20261102 07:30:13.948 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250219_quote.zip
+20261102 07:30:13.948 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250220_quote.zip
+20261102 07:30:13.948 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250221_quote.zip
+20261102 07:30:13.948 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250222_quote.zip
+20261102 07:30:13.948 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250223_quote.zip
+20261102 07:30:13.949 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250224_quote.zip
+20261102 07:30:13.949 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250225_quote.zip
+20261102 07:30:13.949 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250226_quote.zip
+20261102 07:30:13.949 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250227_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250228_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250301_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250302_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250303_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250304_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250305_quote.zip
+20261102 07:30:13.950 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250306_quote.zip
+20261102 07:30:13.951 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250307_quote.zip
+20261102 07:30:13.951 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250308_quote.zip
+20261102 07:30:13.951 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250309_quote.zip
+20261102 07:30:13.951 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250310_quote.zip
+20261102 07:30:13.951 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250311_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250312_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250313_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250314_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250315_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250316_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250317_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250318_quote.zip
+20261102 07:30:13.952 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250319_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250320_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250321_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250322_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/equity/usa/hour/spy.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250323_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250324_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250325_quote.zip
+20261102 07:30:13.953 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250326_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250327_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250328_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250329_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250330_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250331_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250401_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250402_quote.zip
+20261102 07:30:13.954 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250403_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250404_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250405_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250406_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250407_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250408_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250409_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250410_quote.zip
+20261102 07:30:13.955 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250411_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250412_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250413_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250414_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250415_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250416_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250417_quote.zip
+20261102 07:30:13.956 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250418_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250419_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250420_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250421_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250422_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250423_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250424_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250425_quote.zip
+20261102 07:30:13.957 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250426_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250427_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250428_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250429_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250430_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250501_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250502_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250503_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250504_quote.zip
+20261102 07:30:13.958 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250505_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250506_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250507_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250508_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250509_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250510_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250511_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250512_quote.zip
+20261102 07:30:13.959 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250513_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250514_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250515_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250516_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250517_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250518_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250519_quote.zip
+20261102 07:30:13.960 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250520_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250521_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250522_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250523_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250524_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250525_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250526_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250527_quote.zip
+20261102 07:30:13.961 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250528_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250529_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250530_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250531_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250601_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250602_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250603_quote.zip
+20261102 07:30:13.962 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250604_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250605_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250606_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250607_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250608_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250609_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250610_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250611_quote.zip
+20261102 07:30:13.963 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250612_quote.zip
+20261102 07:30:13.964 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250613_quote.zip
+20261102 07:30:13.964 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250614_quote.zip
+20261102 07:30:13.964 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250615_quote.zip
+20261102 07:30:13.964 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250616_quote.zip
+20261102 07:30:13.964 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250617_quote.zip
+20261102 07:30:13.965 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250618_quote.zip
+20261102 07:30:13.965 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250619_quote.zip
+20261102 07:30:13.965 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250620_quote.zip
+20261102 07:30:13.965 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250621_quote.zip
+20261102 07:30:13.965 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250622_quote.zip
+20261102 07:30:13.966 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250623_quote.zip
+20261102 07:30:13.966 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250624_quote.zip
+20261102 07:30:13.966 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250625_quote.zip
+20261102 07:30:13.966 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250626_quote.zip
+20261102 07:30:13.966 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250627_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250628_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250629_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250630_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250701_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250702_quote.zip
+20261102 07:30:13.967 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250703_quote.zip
+20261102 07:30:13.968 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250704_quote.zip
+20261102 07:30:13.968 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250705_quote.zip
+20261102 07:30:13.968 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250706_quote.zip
+20261102 07:30:13.968 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250707_quote.zip
+20261102 07:30:13.968 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250708_quote.zip
+20261102 07:30:13.969 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250709_quote.zip
+20261102 07:30:13.969 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250710_quote.zip
+20261102 07:30:13.969 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250711_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250712_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250713_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250714_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250715_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250716_quote.zip
+20261102 07:30:13.970 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250717_quote.zip
+20261102 07:30:13.971 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250718_quote.zip
+20261102 07:30:13.971 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250719_quote.zip
+20261102 07:30:13.971 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250720_quote.zip
+20261102 07:30:13.971 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250721_quote.zip
+20261102 07:30:13.971 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250722_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250723_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250724_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250725_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250726_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250727_quote.zip
+20261102 07:30:13.972 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250728_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250729_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250730_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250731_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250801_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250802_quote.zip
+20261102 07:30:13.973 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250803_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250804_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250805_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250806_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250807_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250808_quote.zip
+20261102 07:30:13.974 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250809_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250810_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250811_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250812_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250813_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250814_quote.zip
+20261102 07:30:13.975 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250815_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250816_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250817_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250818_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250819_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250820_quote.zip
+20261102 07:30:13.976 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250821_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250822_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250823_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250824_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250825_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250826_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250827_quote.zip
+20261102 07:30:13.977 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250828_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250829_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250830_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250831_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250901_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250902_quote.zip
+20261102 07:30:13.978 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250903_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250904_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250905_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250906_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250907_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250908_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250909_quote.zip
+20261102 07:30:13.979 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250910_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250911_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250912_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250913_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250914_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250915_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250916_quote.zip
+20261102 07:30:13.980 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250917_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250918_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250919_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250920_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250921_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250922_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250923_quote.zip
+20261102 07:30:13.981 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250924_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250925_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250926_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250927_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250928_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250929_quote.zip
+20261102 07:30:13.982 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20250930_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251001_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251002_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251003_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251004_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251005_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251006_quote.zip
+20261102 07:30:13.983 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251007_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251008_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251009_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251010_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251011_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251012_quote.zip
+20261102 07:30:13.984 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251013_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251014_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251015_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251016_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251017_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251018_quote.zip
+20261102 07:30:13.985 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251019_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251020_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251021_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251022_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251023_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251024_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251025_quote.zip
+20261102 07:30:13.986 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251026_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251027_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251028_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251029_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251030_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251031_quote.zip
+20261102 07:30:13.987 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251101_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251102_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251103_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251104_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251105_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251106_quote.zip
+20261102 07:30:13.988 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251107_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251108_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251109_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251110_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251111_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251112_quote.zip
+20261102 07:30:13.989 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251113_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251114_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251115_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251116_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251117_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251118_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251119_quote.zip
+20261102 07:30:13.990 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251120_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251121_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251122_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251123_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251124_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251125_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251126_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251127_quote.zip
+20261102 07:30:13.991 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251128_quote.zip
+20261102 07:30:13.992 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251129_quote.zip
+20261102 07:30:13.992 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251130_quote.zip
+20261102 07:30:13.992 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251201_quote.zip
+20261102 07:30:13.992 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251202_quote.zip
+20261102 07:30:13.992 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251203_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251204_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251205_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251206_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251207_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251208_quote.zip
+20261102 07:30:13.993 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251209_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251210_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251211_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251212_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251213_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251214_quote.zip
+20261102 07:30:13.994 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251215_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251216_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251217_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251218_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251219_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251220_quote.zip
+20261102 07:30:13.995 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251221_quote.zip
+20261102 07:30:13.996 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251222_quote.zip
+20261102 07:30:13.996 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251223_quote.zip
+20261102 07:30:13.996 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251224_quote.zip
+20261102 07:30:13.996 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251225_quote.zip
+20261102 07:30:13.996 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251226_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251227_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251228_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251229_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251230_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20251231_quote.zip
+20261102 07:30:13.997 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260101_quote.zip
+20261102 07:30:13.998 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260102_quote.zip
+20261102 07:30:13.998 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260103_quote.zip
+20261102 07:30:13.998 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260104_quote.zip
+20261102 07:30:13.998 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260105_quote.zip
+20261102 07:30:13.998 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260106_quote.zip
+20261102 07:30:13.999 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260107_quote.zip
+20261102 07:30:13.999 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260108_quote.zip
+20261102 07:30:13.999 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260109_quote.zip
+20261102 07:30:13.999 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260110_quote.zip
+20261102 07:30:14.000 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260111_quote.zip
+20261102 07:30:14.000 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260112_quote.zip
+20261102 07:30:14.000 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260113_quote.zip
+20261102 07:30:14.000 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260114_quote.zip
+20261102 07:30:14.000 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260115_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260116_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260117_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260118_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260119_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260120_quote.zip
+20261102 07:30:14.001 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260121_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260122_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260123_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260124_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260125_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260126_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260127_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260128_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260129_quote.zip
+20261102 07:30:14.002 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260130_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260131_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260201_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260202_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260203_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260204_quote.zip
+20261102 07:30:14.003 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260205_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260206_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260207_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260208_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260209_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260210_quote.zip
+20261102 07:30:14.004 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260211_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260212_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260213_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260214_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260215_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260216_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260217_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260218_quote.zip
+20261102 07:30:14.005 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260219_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260220_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260221_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260222_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260223_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260224_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260225_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260226_quote.zip
+20261102 07:30:14.006 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260227_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260228_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260301_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260302_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260303_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260304_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260305_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260306_quote.zip
+20261102 07:30:14.007 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260307_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260308_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260309_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260310_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260311_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260312_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260313_quote.zip
+20261102 07:30:14.008 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260314_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260315_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260316_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260317_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260318_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260319_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260320_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260321_quote.zip
+20261102 07:30:14.009 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260322_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260323_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260324_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260325_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260326_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260327_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260328_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260329_quote.zip
+20261102 07:30:14.010 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260330_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260331_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260401_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260402_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260403_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260404_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260405_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260406_quote.zip
+20261102 07:30:14.011 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260407_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260408_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260409_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260410_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260411_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260412_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260413_quote.zip
+20261102 07:30:14.012 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260414_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260415_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260416_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260417_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260418_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260419_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260420_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260421_quote.zip
+20261102 07:30:14.013 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260422_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260423_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260424_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260425_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260426_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260427_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260428_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260429_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260430_quote.zip
+20261102 07:30:14.014 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260501_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260502_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260503_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260504_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260505_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260506_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260507_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260508_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260509_quote.zip
+20261102 07:30:14.015 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260510_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260511_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260512_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260513_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260514_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260515_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260516_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260517_quote.zip
+20261102 07:30:14.016 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260518_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260519_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260520_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260521_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260522_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260523_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260524_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260525_quote.zip
+20261102 07:30:14.017 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260526_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260527_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260528_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260529_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260530_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260531_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260601_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260602_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260603_quote.zip
+20261102 07:30:14.018 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260604_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260605_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260606_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260607_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260608_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260609_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260610_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260611_quote.zip
+20261102 07:30:14.019 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260612_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260613_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260614_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260615_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260616_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260617_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260618_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260619_quote.zip
+20261102 07:30:14.020 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260620_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260621_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260622_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260623_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260624_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260625_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260626_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260627_quote.zip
+20261102 07:30:14.021 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260628_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260629_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260630_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260701_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260702_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260703_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260704_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260705_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260706_quote.zip
+20261102 07:30:14.022 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260707_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260708_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260709_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260710_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260711_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260712_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260713_quote.zip
+20261102 07:30:14.023 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260714_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260715_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260716_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260717_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260718_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260719_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260720_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260721_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260722_quote.zip
+20261102 07:30:14.024 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260723_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260724_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260725_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260726_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260727_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260728_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260729_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260730_quote.zip
+20261102 07:30:14.025 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260731_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260801_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260802_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260803_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260804_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260805_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260806_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260807_quote.zip
+20261102 07:30:14.026 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260808_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260809_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260810_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260811_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260812_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260813_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260814_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260815_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260816_quote.zip
+20261102 07:30:14.027 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260817_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260818_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260819_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260820_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260821_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260822_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260823_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260824_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260825_quote.zip
+20261102 07:30:14.028 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260826_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260827_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260828_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260829_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260830_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260831_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260901_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260902_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260903_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260904_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260905_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260906_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260907_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260908_quote.zip
+20261102 07:30:14.029 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260909_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260910_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260911_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260912_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260913_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260914_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260915_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260916_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260917_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260918_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260919_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260920_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260921_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260922_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260923_quote.zip
+20261102 07:30:14.030 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260924_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260925_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260926_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260927_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260928_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260929_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20260930_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261001_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261002_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261003_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261004_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261005_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261006_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261007_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261008_quote.zip
+20261102 07:30:14.031 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261009_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261010_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261011_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261012_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261013_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261014_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261015_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261016_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261017_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261018_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261019_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261020_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261021_quote.zip
+20261102 07:30:14.032 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261022_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261023_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261024_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261025_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261026_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261027_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261028_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261029_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261030_quote.zip
+20261102 07:30:14.033 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/forex/oanda/minute/audusd/20261031_quote.zip
+20261102 07:30:14.035 TRACE:: Debug: 2025-01-01 00:00:00 Launching analysis for EuraudSessionFade with LEAN Engine v2.5.0.0
+20261102 07:30:14.136 TRACE:: Debug: 2025-01-01 00:00:00 Changing account currency from USD to AUD...
+20261102 07:30:14.136 TRACE:: Log: 2025-01-01 00:00:00 DBG acct=AUD quote=AUD cash=['AUD']
+20261102 07:30:14.337 TRACE:: Log: 2025-01-02 22:55:00 OPEN 1 200000 1.65411 sl=1.64961 tp=1.65451 range=254.5p
+20261102 07:30:14.337 TRACE:: Log: 2025-01-02 23:10:00 CLOSE tp 1.65451 pnl=80.00
+20261102 07:30:14.387 TRACE:: Log: 2025-01-03 22:55:00 OPEN -1 200000 1.65709 sl=1.66159 tp=1.65669 range=85.1p
+20261102 07:30:14.387 TRACE:: Log: 2025-01-05 04:00:00 CLOSE time 1.65703 pnl=12.00
+20261102 07:30:14.487 TRACE:: Log: 2025-01-06 22:55:00 OPEN -1 199000 1.66414 sl=1.66864 tp=1.66374 range=129.4p
+20261102 07:30:14.488 TRACE:: Log: 2025-01-06 23:00:00 CLOSE tp 1.66374 pnl=79.60
+20261102 07:30:14.638 TRACE:: Log: 2025-01-08 22:55:00 OPEN 1 200000 1.65897 sl=1.65447 tp=1.65937 range=77.6p
+20261102 07:30:14.638 TRACE:: Log: 2025-01-08 23:00:00 CLOSE tp 1.65937 pnl=80.00
+20261102 07:30:14.738 TRACE:: Log: 2025-01-10 22:55:00 OPEN -1 200999 1.66675 sl=1.67125 tp=1.66635 range=78.1p
+20261102 07:30:14.738 TRACE:: Log: 2025-01-11 00:00:00 CLOSE tp 1.66635 pnl=80.40
+20261102 07:30:14.839 TRACE:: Log: 2025-01-13 22:55:00 OPEN 1 202000 1.65822 sl=1.65372 tp=1.65862 range=101.3p
+20261102 07:30:14.889 TRACE:: Log: 2025-01-13 23:45:00 CLOSE tp 1.65862 pnl=80.80
+20261102 07:30:14.939 TRACE:: Log: 2025-01-14 22:55:00 OPEN -1 200999 1.66460 sl=1.66910 tp=1.66420 range=119.8p
+20261102 07:30:14.939 TRACE:: Log: 2025-01-14 23:05:00 CLOSE tp 1.66420 pnl=80.40
+20261102 07:30:14.989 TRACE:: Log: 2025-01-15 22:55:00 OPEN 1 202000 1.65285 sl=1.64835 tp=1.65325 range=146.0p
+20261102 07:30:14.990 TRACE:: Log: 2025-01-16 02:30:00 CLOSE tp 1.65325 pnl=80.80
+20261102 07:30:15.040 TRACE:: Log: 2025-01-16 22:55:00 OPEN -1 202000 1.65816 sl=1.66266 tp=1.65776 range=117.8p
+20261102 07:30:15.040 TRACE:: Log: 2025-01-17 00:00:00 CLOSE tp 1.65776 pnl=80.80
+20261102 07:30:15.090 TRACE:: Log: 2025-01-17 22:55:00 OPEN 1 206000 1.65821 sl=1.65371 tp=1.65861 range=108.4p
+20261102 07:30:15.090 TRACE:: Log: 2025-01-17 23:00:00 CLOSE tp 1.65861 pnl=82.40
+20261102 07:30:15.290 TRACE:: Log: 2025-01-22 22:55:00 OPEN 1 204999 1.65988 sl=1.65538 tp=1.66028 range=57.4p
+20261102 07:30:15.290 TRACE:: Log: 2025-01-23 01:00:00 CLOSE tp 1.66028 pnl=82.00
+20261102 07:30:15.341 TRACE:: Log: 2025-01-23 22:55:00 OPEN 1 202000 1.65752 sl=1.65302 tp=1.65792 range=65.3p
+20261102 07:30:15.341 TRACE:: Log: 2025-01-24 02:05:00 CLOSE tp 1.65792 pnl=80.80
+20261102 07:30:15.491 TRACE:: Log: 2025-01-24 22:55:00 OPEN -1 202999 1.66222 sl=1.66672 tp=1.66182 range=124.4p
+20261102 07:30:15.491 TRACE:: Log: 2025-01-24 23:35:00 CLOSE tp 1.66182 pnl=81.20
+20261102 07:30:15.712 TRACE:: Log: 2025-01-29 23:45:00 OPEN -1 204000 1.67238 sl=1.67688 tp=1.67198 range=93.1p
+20261102 07:30:15.712 TRACE:: Log: 2025-01-30 00:00:00 CLOSE tp 1.67198 pnl=81.60
+20261102 07:30:15.862 TRACE:: Log: 2025-02-03 22:55:00 OPEN 1 204000 1.66428 sl=1.65978 tp=1.66468 range=179.2p
+20261102 07:30:15.862 TRACE:: Log: 2025-02-03 23:00:00 CLOSE tp 1.66468 pnl=81.60
+20261102 07:30:15.913 TRACE:: Log: 2025-02-04 22:55:00 OPEN 1 204000 1.65906 sl=1.65456 tp=1.65946 range=91.7p
+20261102 07:30:15.913 TRACE:: Log: 2025-02-05 00:50:00 CLOSE tp 1.65946 pnl=81.60
+20261102 07:30:15.963 TRACE:: Log: 2025-02-05 22:55:00 OPEN 1 204000 1.65510 sl=1.65060 tp=1.65550 range=76.3p
+20261102 07:30:15.963 TRACE:: Log: 2025-02-06 00:50:00 CLOSE tp 1.65550 pnl=81.60
+20261102 07:30:15.963 TRACE:: Log: 2025-02-06 22:55:00 OPEN 1 204999 1.65282 sl=1.64832 tp=1.65322 range=91.1p
+20261102 07:30:15.963 TRACE:: Log: 2025-02-07 01:00:00 CLOSE tp 1.65322 pnl=82.00
+20261102 07:30:16.013 TRACE:: Log: 2025-02-07 22:55:00 OPEN 1 204999 1.64695 sl=1.64245 tp=1.64735 range=79.6p
+20261102 07:30:16.013 TRACE:: Log: 2025-02-07 23:20:00 CLOSE tp 1.64735 pnl=82.00
+20261102 07:30:16.113 TRACE:: Log: 2025-02-10 22:55:00 OPEN 1 204000 1.64138 sl=1.63688 tp=1.64178 range=83.3p
+20261102 07:30:16.113 TRACE:: Log: 2025-02-11 00:40:00 CLOSE tp 1.64178 pnl=81.60
+20261102 07:30:16.113 TRACE:: Log: 2025-02-11 22:55:00 OPEN -1 202999 1.64574 sl=1.65024 tp=1.64534 range=82.2p
+20261102 07:30:16.113 TRACE:: Log: 2025-02-11 23:05:00 CLOSE tp 1.64534 pnl=81.20
+20261102 07:30:16.163 TRACE:: Log: 2025-02-12 22:55:00 OPEN -1 204000 1.65366 sl=1.65816 tp=1.65326 range=138.2p
+20261102 07:30:16.164 TRACE:: Log: 2025-02-12 23:05:00 CLOSE tp 1.65326 pnl=81.60
+20261102 07:30:16.214 TRACE:: Log: 2025-02-13 22:55:00 OPEN 1 204000 1.65508 sl=1.65058 tp=1.65548 range=114.3p
+20261102 07:30:16.214 TRACE:: Log: 2025-02-13 23:10:00 CLOSE tp 1.65548 pnl=81.60
+20261102 07:30:16.264 TRACE:: Log: 2025-02-14 22:55:00 OPEN 1 204000 1.65061 sl=1.64611 tp=1.65101 range=76.2p
+20261102 07:30:16.264 TRACE:: Log: 2025-02-14 23:45:00 CLOSE tp 1.65101 pnl=81.60
+20261102 07:30:16.364 TRACE:: Log: 2025-02-18 22:55:00 OPEN 1 204999 1.64483 sl=1.64033 tp=1.64523 range=80.0p
+20261102 07:30:16.364 TRACE:: Log: 2025-02-19 02:35:00 CLOSE tp 1.64523 pnl=82.00
+20261102 07:30:16.465 TRACE:: Log: 2025-02-21 22:55:00 OPEN -1 204000 1.64534 sl=1.64984 tp=1.64494 range=90.4p
+20261102 07:30:16.465 TRACE:: Log: 2025-02-22 00:00:00 CLOSE tp 1.64494 pnl=81.60
+20261102 07:30:16.515 TRACE:: Log: 2025-02-24 23:30:00 OPEN -1 202999 1.64904 sl=1.65354 tp=1.64864 range=94.3p
+20261102 07:30:16.515 TRACE:: Log: 2025-02-24 23:50:00 CLOSE tp 1.64864 pnl=81.20
+20261102 07:30:16.565 TRACE:: Log: 2025-02-25 22:55:00 OPEN -1 204999 1.65790 sl=1.66240 tp=1.65750 range=162.6p
+20261102 07:30:16.565 TRACE:: Log: 2025-02-25 23:05:00 CLOSE tp 1.65750 pnl=82.00
+20261102 07:30:16.616 TRACE:: Log: 2025-02-26 22:55:00 OPEN -1 204999 1.66407 sl=1.66857 tp=1.66367 range=95.6p
+20261102 07:30:16.616 TRACE:: Log: 2025-02-26 23:15:00 CLOSE tp 1.66367 pnl=82.00
+20261102 07:30:16.666 TRACE:: Log: 2025-02-27 22:55:00 OPEN -1 206000 1.66805 sl=1.67255 tp=1.66765 range=89.8p
+20261102 07:30:16.666 TRACE:: Log: 2025-02-27 23:45:00 CLOSE tp 1.66765 pnl=82.40
+20261102 07:30:16.766 TRACE:: Log: 2025-03-03 22:55:00 OPEN -1 206999 1.68545 sl=1.68995 tp=1.68505 range=162.5p
+20261102 07:30:16.766 TRACE:: Log: 2025-03-03 23:00:00 CLOSE tp 1.68505 pnl=82.80
+20261102 07:30:16.816 TRACE:: Log: 2025-03-04 22:55:00 OPEN -1 208000 1.69751 sl=1.70201 tp=1.69711 range=170.3p
+20261102 07:30:16.816 TRACE:: Log: 2025-03-04 23:00:00 CLOSE tp 1.69711 pnl=83.20
+20261102 07:30:16.866 TRACE:: Log: 2025-03-06 23:20:00 OPEN 1 208000 1.70244 sl=1.69794 tp=1.70284 range=115.6p
+20261102 07:30:16.867 TRACE:: Log: 2025-03-06 23:45:00 CLOSE tp 1.70284 pnl=83.20
+20261102 07:30:16.967 TRACE:: Log: 2025-03-10 22:55:00 OPEN -1 209000 1.72529 sl=1.72979 tp=1.72489 range=171.4p
+20261102 07:30:16.967 TRACE:: Log: 2025-03-10 23:00:00 CLOSE tp 1.72489 pnl=83.60
+20261102 07:30:17.147 ERROR:: InterestRateProvider.FromCsvFile(): no interest rates were loaded, please make sure the file is present '/Lean/Data/alternative/interest-rate/usa/interest-rate.csv'
+20261102 07:30:17.195 TRACE:: Log: 2025-03-12 22:55:00 OPEN 1 212000 1.72200 sl=1.71750 tp=1.72240 range=146.0p
+20261102 07:30:17.195 TRACE:: Log: 2025-03-12 23:00:00 CLOSE tp 1.72240 pnl=84.80
+20261102 07:30:17.195 TRACE:: Log: 2025-03-13 23:35:00 OPEN -1 209000 1.72718 sl=1.73168 tp=1.72678 range=120.2p
+20261102 07:30:17.195 TRACE:: Log: 2025-03-13 23:40:00 CLOSE tp 1.72678 pnl=83.60
+20261102 07:30:17.196 TRACE:: Log: 2025-03-14 22:55:00 OPEN 1 209000 1.71921 sl=1.71471 tp=1.71961 range=116.1p
+20261102 07:30:17.196 TRACE:: Log: 2025-03-14 23:00:00 CLOSE tp 1.71961 pnl=83.60
+20261102 07:30:17.196 TRACE:: Log: 2025-03-17 22:55:00 OPEN 1 206999 1.71050 sl=1.70600 tp=1.71090 range=123.2p
+20261102 07:30:17.196 TRACE:: Log: 2025-03-18 00:00:00 CLOSE tp 1.71090 pnl=82.80
+20261102 07:30:17.246 TRACE:: Log: 2025-03-18 22:55:00 OPEN -1 206000 1.72041 sl=1.72491 tp=1.72001 range=134.9p
+20261102 07:30:17.246 TRACE:: Log: 2025-03-18 23:00:00 CLOSE tp 1.72001 pnl=82.40
+20261102 07:30:17.296 TRACE:: Log: 2025-03-19 22:55:00 OPEN 1 209000 1.71511 sl=1.71061 tp=1.71551 range=94.3p
+20261102 07:30:17.296 TRACE:: Log: 2025-03-20 01:00:00 CLOSE tp 1.71551 pnl=83.60
+20261102 07:30:17.447 TRACE:: Log: 2025-03-24 22:55:00 OPEN 1 210000 1.71802 sl=1.71352 tp=1.71842 range=83.3p
+20261102 07:30:17.447 TRACE:: Log: 2025-03-25 00:15:00 CLOSE tp 1.71842 pnl=84.00
+20261102 07:30:17.497 TRACE:: Log: 2025-03-25 22:55:00 OPEN 1 210000 1.71223 sl=1.70773 tp=1.71263 range=79.1p
+20261102 07:30:17.497 TRACE:: Log: 2025-03-26 02:40:00 CLOSE tp 1.71263 pnl=84.00
+20261102 07:30:17.547 TRACE:: Log: 2025-03-26 22:55:00 OPEN 1 211000 1.70728 sl=1.70278 tp=1.70768 range=117.0p
+20261102 07:30:17.547 TRACE:: Log: 2025-03-26 23:20:00 CLOSE tp 1.70768 pnl=84.40
+20261102 07:30:17.547 TRACE:: Log: 2025-03-27 22:55:00 OPEN -1 211000 1.71309 sl=1.71759 tp=1.71269 range=88.2p
+20261102 07:30:17.547 TRACE:: Log: 2025-03-27 23:10:00 CLOSE tp 1.71269 pnl=84.40
+20261102 07:30:17.597 TRACE:: Log: 2025-03-28 22:55:00 OPEN -1 216000 1.72184 sl=1.72634 tp=1.72144 range=127.0p
+20261102 07:30:17.597 TRACE:: Log: 2025-03-30 02:05:00 CLOSE tp 1.72144 pnl=86.40
+20261102 07:30:17.698 TRACE:: Log: 2025-04-01 22:55:00 OPEN 1 220000 1.71899 sl=1.71449 tp=1.71939 range=180.6p
+20261102 07:30:17.698 TRACE:: Log: 2025-04-01 23:45:00 CLOSE tp 1.71939 pnl=88.00
+20261102 07:30:17.698 TRACE:: Log: 2025-04-02 22:55:00 OPEN -1 222000 1.72463 sl=1.72913 tp=1.72423 range=181.7p
+20261102 07:30:17.698 TRACE:: Log: 2025-04-02 23:00:00 CLOSE tp 1.72423 pnl=88.80
+20261102 07:30:17.748 TRACE:: Log: 2025-04-03 22:55:00 OPEN -1 231999 1.74674 sl=1.75124 tp=1.74634 range=243.4p
+20261102 07:30:17.748 TRACE:: Log: 2025-04-03 23:00:00 CLOSE tp 1.74634 pnl=92.80
+20261102 07:30:17.798 TRACE:: Log: 2025-04-04 22:55:00 OPEN -1 235000 1.81349 sl=1.81799 tp=1.81309 range=849.0p
+20261102 07:30:17.798 TRACE:: Log: 2025-04-04 23:00:00 CLOSE tp 1.81309 pnl=94.00
+20261102 07:30:17.848 TRACE:: Log: 2025-04-08 22:55:00 OPEN -1 236000 1.83998 sl=1.84448 tp=1.83958 range=462.2p
+20261102 07:30:17.848 TRACE:: Log: 2025-04-08 23:00:00 CLOSE tp 1.83958 pnl=94.40
+20261102 07:30:17.926 TRACE:: Log: 2025-04-09 22:55:00 OPEN 1 237000 1.78010 sl=1.77560 tp=1.78050 range=809.3p
+20261102 07:30:17.926 TRACE:: Log: 2025-04-10 00:45:00 CLOSE tp 1.78050 pnl=94.80
+20261102 07:30:17.976 TRACE:: Log: 2025-04-11 22:55:00 OPEN 1 233000 1.80434 sl=1.79984 tp=1.80474 range=480.7p
+20261102 07:30:17.976 TRACE:: Log: 2025-04-11 23:00:00 CLOSE tp 1.80474 pnl=93.20
+20261102 07:30:18.026 TRACE:: Log: 2025-04-14 22:55:00 OPEN 1 237000 1.79406 sl=1.78956 tp=1.79446 range=206.6p
+20261102 07:30:18.026 TRACE:: Log: 2025-04-14 23:40:00 CLOSE tp 1.79446 pnl=94.80
+20261102 07:30:18.076 TRACE:: Log: 2025-04-15 22:55:00 OPEN 1 240000 1.77784 sl=1.77334 tp=1.77824 range=251.3p
+20261102 07:30:18.076 TRACE:: Log: 2025-04-15 23:50:00 CLOSE tp 1.77824 pnl=96.00
+20261102 07:30:18.126 TRACE:: Log: 2025-04-17 22:55:00 OPEN 1 241000 1.77803 sl=1.77353 tp=1.77843 range=178.3p
+20261102 07:30:18.126 TRACE:: Log: 2025-04-17 23:35:00 CLOSE tp 1.77843 pnl=96.40
+20261102 07:30:18.126 TRACE:: Log: 2025-04-18 22:55:00 OPEN -1 241000 1.78669 sl=1.79119 tp=1.78629 range=105.2p
+20261102 07:30:18.126 TRACE:: Log: 2025-04-18 23:00:00 CLOSE tp 1.78629 pnl=96.40
+20261102 07:30:18.227 TRACE:: Log: 2025-04-22 23:30:00 OPEN 1 245000 1.78922 sl=1.78472 tp=1.78962 range=123.9p
+20261102 07:30:18.227 TRACE:: Log: 2025-04-22 23:35:00 CLOSE sl 1.78472 pnl=-1102.50
+20261102 07:30:18.277 TRACE:: Log: 2025-04-24 22:55:00 OPEN 1 216000 1.77699 sl=1.77249 tp=1.77739 range=121.8p
+20261102 07:30:18.277 TRACE:: Log: 2025-04-25 02:50:00 CLOSE sl 1.77249 pnl=-972.00
+20261102 07:30:18.327 TRACE:: Log: 2025-04-28 23:05:00 OPEN 1 195000 1.77369 sl=1.76919 tp=1.77409 range=106.3p
+20261102 07:30:18.327 TRACE:: Log: 2025-04-28 23:10:00 CLOSE tp 1.77409 pnl=78.00
+20261102 07:30:18.377 TRACE:: Log: 2025-04-29 22:55:00 OPEN -1 199000 1.78364 sl=1.78814 tp=1.78324 range=187.7p
+20261102 07:30:18.377 TRACE:: Log: 2025-04-29 23:00:00 CLOSE tp 1.78324 pnl=79.60
+20261102 07:30:18.378 TRACE:: Log: 2025-04-30 22:55:00 OPEN 1 200000 1.76863 sl=1.76413 tp=1.76903 range=211.7p
+20261102 07:30:18.378 TRACE:: Log: 2025-04-30 23:00:00 CLOSE tp 1.76903 pnl=80.00
+20261102 07:30:18.428 TRACE:: Log: 2025-05-02 22:55:00 OPEN 1 196000 1.75242 sl=1.74792 tp=1.75282 range=184.7p
+20261102 07:30:18.428 TRACE:: Log: 2025-05-02 23:00:00 CLOSE tp 1.75282 pnl=78.40
+20261102 07:30:18.478 TRACE:: Log: 2025-05-05 22:55:00 OPEN 1 195000 1.74891 sl=1.74441 tp=1.74931 range=123.8p
+20261102 07:30:18.478 TRACE:: Log: 2025-05-05 23:00:00 CLOSE tp 1.74931 pnl=78.00
+20261102 07:30:18.528 TRACE:: Log: 2025-05-06 23:00:00 OPEN 1 193000 1.74934 sl=1.74484 tp=1.74974 range=111.3p
+20261102 07:30:18.528 TRACE:: Log: 2025-05-06 23:10:00 CLOSE tp 1.74974 pnl=77.20
+20261102 07:30:18.528 TRACE:: Log: 2025-05-07 22:55:00 OPEN -1 195000 1.75862 sl=1.76312 tp=1.75822 range=236.7p
+20261102 07:30:18.528 TRACE:: Log: 2025-05-07 23:05:00 CLOSE tp 1.75822 pnl=78.00
+20261102 07:30:18.578 TRACE:: Log: 2025-05-08 22:55:00 OPEN 1 198000 1.75406 sl=1.74956 tp=1.75446 range=125.9p
+20261102 07:30:18.578 TRACE:: Log: 2025-05-08 23:30:00 CLOSE tp 1.75446 pnl=79.20
+20261102 07:30:18.578 TRACE:: Log: 2025-05-09 23:00:00 OPEN 1 193000 1.75321 sl=1.74871 tp=1.75361 range=69.2p
+20261102 07:30:18.578 TRACE:: Log: 2025-05-11 02:05:00 CLOSE sl 1.74871 pnl=-868.50
+20261102 07:30:18.679 TRACE:: Log: 2025-05-13 22:55:00 OPEN 1 149000 1.72860 sl=1.72410 tp=1.72900 range=199.8p
+20261102 07:30:18.679 TRACE:: Log: 2025-05-13 23:45:00 CLOSE tp 1.72900 pnl=59.60
+20261102 07:30:18.679 TRACE:: Log: 2025-05-14 22:55:00 OPEN -1 149000 1.73807 sl=1.74257 tp=1.73767 range=155.4p
+20261102 07:30:18.679 TRACE:: Log: 2025-05-14 23:15:00 CLOSE tp 1.73767 pnl=59.60
+20261102 07:30:18.729 TRACE:: Log: 2025-05-15 22:55:00 OPEN -1 158000 1.74575 sl=1.75025 tp=1.74535 range=154.4p
+20261102 07:30:18.729 TRACE:: Log: 2025-05-15 23:15:00 CLOSE tp 1.74535 pnl=63.20
+20261102 07:30:18.729 TRACE:: Log: 2025-05-16 22:55:00 OPEN 1 162000 1.74203 sl=1.73753 tp=1.74243 range=119.6p
+20261102 07:30:18.729 TRACE:: Log: 2025-05-16 23:00:00 CLOSE tp 1.74243 pnl=64.80
+20261102 07:30:18.779 TRACE:: Log: 2025-05-19 22:55:00 OPEN 1 163000 1.74096 sl=1.73646 tp=1.74136 range=130.3p
+20261102 07:30:18.779 TRACE:: Log: 2025-05-20 03:00:00 CLOSE tp 1.74136 pnl=65.20
+20261102 07:30:18.829 TRACE:: Log: 2025-05-20 22:55:00 OPEN -1 163000 1.75624 sl=1.76074 tp=1.75584 range=217.4p
+20261102 07:30:18.829 TRACE:: Log: 2025-05-20 23:00:00 CLOSE tp 1.75584 pnl=65.20
+20261102 07:30:18.829 TRACE:: Log: 2025-05-21 22:55:00 OPEN -1 165000 1.76043 sl=1.76493 tp=1.76003 range=90.6p
+20261102 07:30:18.829 TRACE:: Log: 2025-05-21 23:00:00 CLOSE tp 1.76003 pnl=66.00
+20261102 07:30:18.879 TRACE:: Log: 2025-05-23 22:55:00 OPEN 1 165000 1.74923 sl=1.74473 tp=1.74963 range=130.0p
+20261102 07:30:18.879 TRACE:: Log: 2025-05-25 04:00:00 CLOSE time 1.74909 pnl=-23.10
+20261102 07:30:18.930 TRACE:: Log: 2025-05-26 22:55:00 OPEN -1 164000 1.75466 sl=1.75916 tp=1.75426 range=93.3p
+20261102 07:30:18.930 TRACE:: Log: 2025-05-26 23:10:00 CLOSE tp 1.75426 pnl=65.60
+20261102 07:30:18.980 TRACE:: Log: 2025-05-27 23:15:00 OPEN 1 175000 1.75592 sl=1.75142 tp=1.75632 range=90.6p
+20261102 07:30:18.980 TRACE:: Log: 2025-05-27 23:20:00 CLOSE tp 1.75632 pnl=70.00
+20261102 07:30:18.980 TRACE:: Log: 2025-05-28 22:55:00 OPEN 1 178000 1.75685 sl=1.75235 tp=1.75725 range=92.5p
+20261102 07:30:18.980 TRACE:: Log: 2025-05-28 23:35:00 CLOSE tp 1.75725 pnl=71.20
+20261102 07:30:19.030 TRACE:: Log: 2025-05-29 22:55:00 OPEN -1 181000 1.76424 sl=1.76874 tp=1.76384 range=181.1p
+20261102 07:30:19.030 TRACE:: Log: 2025-05-29 23:10:00 CLOSE tp 1.76384 pnl=72.40
+20261102 07:30:19.030 TRACE:: Log: 2025-05-30 22:55:00 OPEN 1 184000 1.76351 sl=1.75901 tp=1.76391 range=87.7p
+20261102 07:30:19.030 TRACE:: Log: 2025-05-30 23:00:00 CLOSE tp 1.76391 pnl=73.60
+20261102 07:30:19.180 TRACE:: Log: 2025-06-02 23:05:00 OPEN 1 183000 1.75946 sl=1.75496 tp=1.75986 range=75.1p
+20261102 07:30:19.180 TRACE:: Log: 2025-06-02 23:10:00 CLOSE tp 1.75986 pnl=73.20
+20261102 07:30:19.180 TRACE:: Log: 2025-06-03 22:55:00 OPEN 1 186000 1.75899 sl=1.75449 tp=1.75939 range=123.8p
+20261102 07:30:19.230 TRACE:: Log: 2025-06-04 00:40:00 CLOSE tp 1.75939 pnl=74.40
+20261102 07:30:19.231 TRACE:: Log: 2025-06-04 23:10:00 OPEN 1 186000 1.75712 sl=1.75262 tp=1.75752 range=96.5p
+20261102 07:30:19.231 TRACE:: Log: 2025-06-04 23:15:00 CLOSE tp 1.75752 pnl=74.40
+20261102 07:30:19.281 TRACE:: Log: 2025-06-05 22:55:00 OPEN -1 189000 1.75880 sl=1.76330 tp=1.75840 range=82.6p
+20261102 07:30:19.281 TRACE:: Log: 2025-06-05 23:10:00 CLOSE tp 1.75840 pnl=75.60
+20261102 07:30:19.281 TRACE:: Log: 2025-06-06 22:55:00 OPEN 1 200999 1.75464 sl=1.75014 tp=1.75504 range=79.8p
+20261102 07:30:19.281 TRACE:: Log: 2025-06-08 04:00:00 CLOSE time 1.75316 pnl=-297.48
+20261102 07:30:19.331 TRACE:: Log: 2025-06-09 23:25:00 OPEN 1 194000 1.75097 sl=1.74647 tp=1.75137 range=64.8p
+20261102 07:30:19.331 TRACE:: Log: 2025-06-09 23:30:00 CLOSE tp 1.75137 pnl=77.60
+20261102 07:30:19.381 TRACE:: Log: 2025-06-11 22:55:00 OPEN -1 195000 1.76658 sl=1.77108 tp=1.76618 range=181.1p
+20261102 07:30:19.381 TRACE:: Log: 2025-06-11 23:10:00 CLOSE tp 1.76618 pnl=78.00
+20261102 07:30:19.481 TRACE:: Log: 2025-06-16 22:55:00 OPEN 1 200000 1.77195 sl=1.76745 tp=1.77235 range=134.6p
+20261102 07:30:19.481 TRACE:: Log: 2025-06-16 23:45:00 CLOSE tp 1.77235 pnl=80.00
+20261102 07:30:19.532 TRACE:: Log: 2025-06-17 22:55:00 OPEN -1 198000 1.77327 sl=1.77777 tp=1.77287 range=93.7p
+20261102 07:30:19.532 TRACE:: Log: 2025-06-17 23:00:00 CLOSE tp 1.77287 pnl=79.20
+20261102 07:30:19.532 TRACE:: Log: 2025-06-18 22:55:00 OPEN 1 202000 1.76347 sl=1.75897 tp=1.76387 range=111.5p
+20261102 07:30:19.532 TRACE:: Log: 2025-06-18 23:00:00 CLOSE tp 1.76387 pnl=80.80
+20261102 07:30:19.582 TRACE:: Log: 2025-06-19 22:55:00 OPEN -1 198000 1.77431 sl=1.77881 tp=1.77391 range=157.1p
+20261102 07:30:19.582 TRACE:: Log: 2025-06-19 23:00:00 CLOSE tp 1.77391 pnl=79.20
+20261102 07:30:19.582 TRACE:: Log: 2025-06-20 22:55:00 OPEN -1 204999 1.78557 sl=1.79007 tp=1.78517 range=152.6p
+20261102 07:30:19.582 TRACE:: Log: 2025-06-20 23:00:00 CLOSE tp 1.78517 pnl=82.00
+20261102 07:30:19.682 TRACE:: Log: 2025-06-25 22:55:00 OPEN -1 204999 1.78970 sl=1.79420 tp=1.78930 range=77.9p
+20261102 07:30:19.682 TRACE:: Log: 2025-06-25 23:10:00 CLOSE tp 1.78930 pnl=82.00
+20261102 07:30:19.732 TRACE:: Log: 2025-06-26 22:55:00 OPEN 1 204999 1.78732 sl=1.78282 tp=1.78772 range=82.9p
+20261102 07:30:19.732 TRACE:: Log: 2025-06-26 23:20:00 CLOSE sl 1.78282 pnl=-922.50
+20261102 07:30:19.732 TRACE:: Log: 2025-06-27 22:55:00 OPEN -1 194000 1.79457 sl=1.79907 tp=1.79417 range=140.6p
+20261102 07:30:19.732 TRACE:: Log: 2025-06-27 23:00:00 CLOSE tp 1.79417 pnl=77.60
+20261102 07:30:19.782 TRACE:: Log: 2025-06-30 22:55:00 OPEN 1 198000 1.79002 sl=1.78552 tp=1.79042 range=70.4p
+20261102 07:30:19.782 TRACE:: Log: 2025-06-30 23:00:00 CLOSE tp 1.79042 pnl=79.20
+20261102 07:30:19.833 TRACE:: Log: 2025-07-02 22:55:00 OPEN 1 198000 1.79106 sl=1.78656 tp=1.79146 range=58.5p
+20261102 07:30:19.833 TRACE:: Log: 2025-07-02 23:00:00 CLOSE tp 1.79146 pnl=79.20
+20261102 07:30:19.883 TRACE:: Log: 2025-07-03 22:55:00 OPEN 1 199000 1.78899 sl=1.78449 tp=1.78939 range=90.3p
+20261102 07:30:19.883 TRACE:: Log: 2025-07-03 23:35:00 CLOSE tp 1.78939 pnl=79.60
+20261102 07:30:19.983 TRACE:: Log: 2025-07-08 23:00:00 OPEN 1 199000 1.79486 sl=1.79036 tp=1.79526 range=150.0p
+20261102 07:30:19.983 TRACE:: Log: 2025-07-08 23:30:00 CLOSE tp 1.79526 pnl=79.60
+20261102 07:30:20.033 TRACE:: Log: 2025-07-09 23:05:00 OPEN 1 200000 1.79184 sl=1.78734 tp=1.79224 range=83.2p
+20261102 07:30:20.033 TRACE:: Log: 2025-07-09 23:10:00 CLOSE tp 1.79224 pnl=80.00
+20261102 07:30:20.033 TRACE:: Log: 2025-07-10 22:55:00 OPEN 1 200000 1.77521 sl=1.77071 tp=1.77561 range=222.1p
+20261102 07:30:20.033 TRACE:: Log: 2025-07-10 23:15:00 CLOSE tp 1.77561 pnl=80.00
+20261102 07:30:20.134 TRACE:: Log: 2025-07-14 22:55:00 OPEN -1 200999 1.78204 sl=1.78654 tp=1.78164 range=91.2p
+20261102 07:30:20.134 TRACE:: Log: 2025-07-14 23:05:00 CLOSE tp 1.78164 pnl=80.40
+20261102 07:30:20.134 TRACE:: Log: 2025-07-15 23:05:00 OPEN 1 204000 1.77749 sl=1.77299 tp=1.77789 range=94.9p
+20261102 07:30:20.134 TRACE:: Log: 2025-07-15 23:10:00 CLOSE tp 1.77789 pnl=81.60
+20261102 07:30:20.184 TRACE:: Log: 2025-07-16 23:10:00 OPEN 1 208000 1.78058 sl=1.77608 tp=1.78098 range=129.2p
+20261102 07:30:20.184 TRACE:: Log: 2025-07-16 23:15:00 CLOSE tp 1.78098 pnl=83.20
+20261102 07:30:20.304 TRACE:: Log: 2025-07-21 22:55:00 OPEN -1 210000 1.79235 sl=1.79685 tp=1.79195 range=82.5p
+20261102 07:30:20.304 TRACE:: Log: 2025-07-21 23:00:00 CLOSE tp 1.79195 pnl=84.00
+20261102 07:30:20.304 TRACE:: Log: 2025-07-23 23:00:00 OPEN 1 215000 1.78173 sl=1.77723 tp=1.78213 range=168.5p
+20261102 07:30:20.304 TRACE:: Log: 2025-07-23 23:10:00 CLOSE tp 1.78213 pnl=86.00
+20261102 07:30:20.354 TRACE:: Log: 2025-07-24 22:55:00 OPEN -1 215000 1.78312 sl=1.78762 tp=1.78272 range=93.3p
+20261102 07:30:20.354 TRACE:: Log: 2025-07-24 23:00:00 CLOSE tp 1.78272 pnl=86.00
+20261102 07:30:20.354 TRACE:: Log: 2025-07-25 22:55:00 OPEN -1 218000 1.78800 sl=1.79250 tp=1.78760 range=83.7p
+20261102 07:30:20.354 TRACE:: Log: 2025-07-25 23:00:00 CLOSE tp 1.78760 pnl=87.20
+20261102 07:30:20.404 TRACE:: Log: 2025-07-28 22:55:00 OPEN 1 220000 1.77725 sl=1.77275 tp=1.77765 range=149.9p
+20261102 07:30:20.404 TRACE:: Log: 2025-07-29 01:55:00 CLOSE tp 1.77765 pnl=88.00
+20261102 07:30:20.454 TRACE:: Log: 2025-07-29 22:55:00 OPEN 1 222000 1.77319 sl=1.76869 tp=1.77359 range=93.0p
+20261102 07:30:20.455 TRACE:: Log: 2025-07-30 01:15:00 CLOSE tp 1.77359 pnl=88.80
+20261102 07:30:20.455 TRACE:: Log: 2025-07-30 22:55:00 OPEN 1 223000 1.77267 sl=1.76817 tp=1.77307 range=72.2p
+20261102 07:30:20.505 TRACE:: Log: 2025-07-31 02:05:00 CLOSE tp 1.77307 pnl=89.20
+20261102 07:30:20.505 TRACE:: Log: 2025-07-31 22:55:00 OPEN -1 225999 1.77633 sl=1.78083 tp=1.77593 range=125.3p
+20261102 07:30:20.505 TRACE:: Log: 2025-07-31 23:10:00 CLOSE tp 1.77593 pnl=90.40
+20261102 07:30:20.555 TRACE:: Log: 2025-08-01 22:55:00 OPEN -1 227999 1.79110 sl=1.79560 tp=1.79070 range=197.2p
+20261102 07:30:20.556 TRACE:: Log: 2025-08-01 23:00:00 CLOSE tp 1.79070 pnl=91.20
+20261102 07:30:20.606 TRACE:: Log: 2025-08-04 23:10:00 OPEN 1 231000 1.78531 sl=1.78081 tp=1.78571 range=94.1p
+20261102 07:30:20.606 TRACE:: Log: 2025-08-04 23:15:00 CLOSE tp 1.78571 pnl=92.40
+20261102 07:30:20.656 TRACE:: Log: 2025-08-06 22:55:00 OPEN -1 233000 1.79251 sl=1.79701 tp=1.79211 range=109.6p
+20261102 07:30:20.656 TRACE:: Log: 2025-08-06 23:10:00 CLOSE tp 1.79211 pnl=93.20
+20261102 07:30:20.706 TRACE:: Log: 2025-08-08 23:00:00 OPEN 1 242000 1.78430 sl=1.77980 tp=1.78470 range=78.9p
+20261102 07:30:20.706 TRACE:: Log: 2025-08-10 04:00:00 CLOSE time 1.78353 pnl=-186.34
+20261102 07:30:20.706 TRACE:: Log: 2025-08-11 22:55:00 OPEN 1 237000 1.78349 sl=1.77899 tp=1.78389 range=80.7p
+20261102 07:30:20.757 TRACE:: Log: 2025-08-12 03:25:00 CLOSE tp 1.78389 pnl=94.80
+20261102 07:30:20.807 TRACE:: Log: 2025-08-13 23:00:00 OPEN 1 236000 1.78728 sl=1.78278 tp=1.78768 range=57.1p
+20261102 07:30:20.807 TRACE:: Log: 2025-08-13 23:30:00 CLOSE tp 1.78768 pnl=94.40
+20261102 07:30:20.807 TRACE:: Log: 2025-08-14 22:55:00 OPEN -1 238000 1.79287 sl=1.79737 tp=1.79247 range=116.7p
+20261102 07:30:20.807 TRACE:: Log: 2025-08-14 23:00:00 CLOSE tp 1.79247 pnl=95.20
+20261102 07:30:20.807 TRACE:: Log: 2025-08-15 22:55:00 OPEN -1 238000 1.79770 sl=1.80220 tp=1.79730 range=73.1p
+20261102 07:30:20.807 TRACE:: Log: 2025-08-17 02:05:00 CLOSE tp 1.79730 pnl=95.20
+20261102 07:30:20.857 TRACE:: Log: 2025-08-18 23:10:00 OPEN 1 239000 1.79378 sl=1.78928 tp=1.79418 range=78.1p
+20261102 07:30:20.858 TRACE:: Log: 2025-08-18 23:15:00 CLOSE tp 1.79418 pnl=95.60
+20261102 07:30:20.908 TRACE:: Log: 2025-08-19 22:55:00 OPEN -1 240000 1.80462 sl=1.80912 tp=1.80422 range=115.7p
+20261102 07:30:20.908 TRACE:: Log: 2025-08-19 23:00:00 CLOSE tp 1.80422 pnl=96.00
+20261102 07:30:20.958 TRACE:: Log: 2025-08-21 22:55:00 OPEN 1 242000 1.80774 sl=1.80324 tp=1.80814 range=95.6p
+20261102 07:30:20.958 TRACE:: Log: 2025-08-22 04:00:00 CLOSE time 1.80752 pnl=-53.24
+20261102 07:30:21.008 TRACE:: Log: 2025-08-25 22:55:00 OPEN 1 240000 1.79248 sl=1.78798 tp=1.79288 range=161.9p
+20261102 07:30:21.009 TRACE:: Log: 2025-08-26 02:05:00 CLOSE tp 1.79288 pnl=96.00
+20261102 07:30:21.059 TRACE:: Log: 2025-08-26 22:55:00 OPEN 1 239000 1.79245 sl=1.78795 tp=1.79285 range=65.9p
+20261102 07:30:21.059 TRACE:: Log: 2025-08-26 23:10:00 CLOSE tp 1.79285 pnl=95.60
+20261102 07:30:21.059 TRACE:: Log: 2025-08-27 22:55:00 OPEN 1 238000 1.78833 sl=1.78383 tp=1.78873 range=67.4p
+20261102 07:30:21.059 TRACE:: Log: 2025-08-27 23:15:00 CLOSE tp 1.78873 pnl=95.20
+20261102 07:30:21.109 TRACE:: Log: 2025-08-28 23:15:00 OPEN -1 239000 1.78853 sl=1.79303 tp=1.78813 range=47.2p
+20261102 07:30:21.109 TRACE:: Log: 2025-08-28 23:20:00 CLOSE tp 1.78813 pnl=95.60
+20261102 07:30:21.159 TRACE:: Log: 2025-09-01 22:55:00 OPEN 1 240000 1.78681 sl=1.78231 tp=1.78721 range=80.4p
+20261102 07:30:21.159 TRACE:: Log: 2025-09-02 02:15:00 CLOSE tp 1.78721 pnl=96.00
+20261102 07:30:21.210 TRACE:: Log: 2025-09-02 22:55:00 OPEN 1 241000 1.78534 sl=1.78084 tp=1.78574 range=88.2p
+20261102 07:30:21.210 TRACE:: Log: 2025-09-02 23:25:00 CLOSE tp 1.78574 pnl=96.40
+20261102 07:30:21.210 TRACE:: Log: 2025-09-03 22:55:00 OPEN 1 241000 1.78218 sl=1.77768 tp=1.78258 range=72.0p
+20261102 07:30:21.210 TRACE:: Log: 2025-09-04 00:45:00 CLOSE tp 1.78258 pnl=96.40
+20261102 07:30:21.260 TRACE:: Log: 2025-09-04 22:55:00 OPEN -1 242000 1.78742 sl=1.79192 tp=1.78702 range=102.6p
+20261102 07:30:21.260 TRACE:: Log: 2025-09-04 23:00:00 CLOSE tp 1.78702 pnl=96.80
+20261102 07:30:21.360 TRACE:: Log: 2025-09-09 22:55:00 OPEN 1 246000 1.77826 sl=1.77376 tp=1.77866 range=98.1p
+20261102 07:30:21.361 TRACE:: Log: 2025-09-10 00:05:00 CLOSE tp 1.77866 pnl=98.40
+20261102 07:30:21.413 TRACE:: Log: 2025-09-10 22:55:00 OPEN 1 247000 1.76841 sl=1.76391 tp=1.76881 range=120.7p
+20261102 07:30:21.413 TRACE:: Log: 2025-09-10 23:40:00 CLOSE tp 1.76881 pnl=98.80
+20261102 07:30:21.413 TRACE:: Log: 2025-09-11 22:55:00 OPEN 1 248000 1.76150 sl=1.75700 tp=1.76190 range=105.2p
+20261102 07:30:21.413 TRACE:: Log: 2025-09-11 23:00:00 CLOSE tp 1.76190 pnl=99.20
+20261102 07:30:21.464 TRACE:: Log: 2025-09-12 22:55:00 OPEN -1 246000 1.76469 sl=1.76919 tp=1.76429 range=72.1p
+20261102 07:30:21.464 TRACE:: Log: 2025-09-12 23:00:00 CLOSE tp 1.76429 pnl=98.40
+20261102 07:30:21.514 TRACE:: Log: 2025-09-16 22:55:00 OPEN -1 250999 1.77463 sl=1.77913 tp=1.77423 range=145.0p
+20261102 07:30:21.514 TRACE:: Log: 2025-09-16 23:10:00 CLOSE tp 1.77423 pnl=100.40
+20261102 07:30:21.564 TRACE:: Log: 2025-09-17 23:10:00 OPEN 1 256999 1.77354 sl=1.76904 tp=1.77394 range=84.4p
+20261102 07:30:21.564 TRACE:: Log: 2025-09-17 23:15:00 CLOSE tp 1.77394 pnl=102.80
+20261102 07:30:21.564 TRACE:: Log: 2025-09-18 22:55:00 OPEN -1 259000 1.78220 sl=1.78670 tp=1.78180 range=74.9p
+20261102 07:30:21.564 TRACE:: Log: 2025-09-18 23:00:00 CLOSE tp 1.78180 pnl=103.60
+20261102 07:30:21.615 TRACE:: Log: 2025-09-19 23:00:00 OPEN 1 260000 1.78078 sl=1.77628 tp=1.78118 range=65.8p
+20261102 07:30:21.615 TRACE:: Log: 2025-09-21 04:00:00 CLOSE time 1.77777 pnl=-782.60
+20261102 07:30:21.665 TRACE:: Log: 2025-09-22 22:55:00 OPEN -1 243000 1.78832 sl=1.79282 tp=1.78792 range=103.7p
+20261102 07:30:21.665 TRACE:: Log: 2025-09-22 23:00:00 CLOSE tp 1.78792 pnl=97.20
+20261102 07:30:21.665 TRACE:: Log: 2025-09-23 22:55:00 OPEN -1 243000 1.79026 sl=1.79476 tp=1.78986 range=95.4p
+20261102 07:30:21.665 TRACE:: Log: 2025-09-23 23:00:00 CLOSE tp 1.78986 pnl=97.20
+20261102 07:30:21.716 TRACE:: Log: 2025-09-25 22:55:00 OPEN -1 244000 1.78344 sl=1.78794 tp=1.78304 range=76.5p
+20261102 07:30:21.716 TRACE:: Log: 2025-09-25 23:00:00 CLOSE tp 1.78304 pnl=97.60
+20261102 07:30:21.766 TRACE:: Log: 2025-09-26 22:55:00 OPEN -1 245000 1.78751 sl=1.79201 tp=1.78711 range=105.0p
+20261102 07:30:21.766 TRACE:: Log: 2025-09-26 23:00:00 CLOSE tp 1.78711 pnl=98.00
+20261102 07:30:21.816 TRACE:: Log: 2025-09-29 22:55:00 OPEN 1 247000 1.78306 sl=1.77856 tp=1.78346 range=69.7p
+20261102 07:30:21.816 TRACE:: Log: 2025-09-30 02:05:00 CLOSE tp 1.78346 pnl=98.80
+20261102 07:30:21.816 TRACE:: Log: 2025-09-30 22:55:00 OPEN 1 246000 1.77412 sl=1.76962 tp=1.77452 range=136.5p
+20261102 07:30:21.816 TRACE:: Log: 2025-09-30 23:25:00 CLOSE tp 1.77452 pnl=98.40
+20261102 07:30:21.866 TRACE:: Log: 2025-10-01 22:55:00 OPEN 1 247000 1.77366 sl=1.76916 tp=1.77406 range=91.7p
+20261102 07:30:21.866 TRACE:: Log: 2025-10-01 23:40:00 CLOSE tp 1.77406 pnl=98.80
+20261102 07:30:21.916 TRACE:: Log: 2025-10-06 23:00:00 OPEN 1 247000 1.76888 sl=1.76438 tp=1.76928 range=142.1p
+20261102 07:30:21.967 TRACE:: Log: 2025-10-06 23:20:00 CLOSE tp 1.76928 pnl=98.80
+20261102 07:30:22.067 TRACE:: Log: 2025-10-08 22:55:00 OPEN 1 249000 1.76533 sl=1.76083 tp=1.76573 range=90.2p
+20261102 07:30:22.067 TRACE:: Log: 2025-10-09 00:05:00 CLOSE tp 1.76573 pnl=99.60
+20261102 07:30:22.117 TRACE:: Log: 2025-10-10 22:55:00 OPEN -1 249000 1.79425 sl=1.79875 tp=1.79385 range=326.4p
+20261102 07:30:22.117 TRACE:: Log: 2025-10-10 23:00:00 CLOSE tp 1.79385 pnl=99.60
+20261102 07:30:22.167 TRACE:: Log: 2025-10-13 22:55:00 OPEN 1 250999 1.77566 sl=1.77116 tp=1.77606 range=142.9p
+20261102 07:30:22.167 TRACE:: Log: 2025-10-14 01:50:00 CLOSE tp 1.77606 pnl=100.40
+20261102 07:30:22.167 TRACE:: Log: 2025-10-14 22:55:00 OPEN -1 254000 1.78940 sl=1.79390 tp=1.78900 range=222.4p
+20261102 07:30:22.167 TRACE:: Log: 2025-10-14 23:00:00 CLOSE tp 1.78900 pnl=101.60
+20261102 07:30:22.268 TRACE:: Log: 2025-10-16 22:55:00 OPEN -1 256000 1.80143 sl=1.80593 tp=1.80103 range=179.9p
+20261102 07:30:22.268 TRACE:: Log: 2025-10-16 23:10:00 CLOSE tp 1.80103 pnl=102.40
+20261102 07:30:22.268 TRACE:: Log: 2025-10-17 22:55:00 OPEN 1 258000 1.79406 sl=1.78956 tp=1.79446 range=220.1p
+20261102 07:30:22.268 TRACE:: Log: 2025-10-19 02:05:00 CLOSE tp 1.79446 pnl=103.20
+20261102 07:30:22.318 TRACE:: Log: 2025-10-20 22:55:00 OPEN 1 263000 1.78755 sl=1.78305 tp=1.78795 range=100.2p
+20261102 07:30:22.318 TRACE:: Log: 2025-10-21 02:10:00 CLOSE tp 1.78795 pnl=105.20
+20261102 07:30:22.318 TRACE:: Log: 2025-10-21 22:55:00 OPEN 1 262000 1.78781 sl=1.78331 tp=1.78821 range=85.7p
+20261102 07:30:22.368 TRACE:: Log: 2025-10-22 02:20:00 CLOSE tp 1.78821 pnl=104.80
+20261102 07:30:22.418 TRACE:: Log: 2025-10-24 23:00:00 OPEN 1 266000 1.78446 sl=1.77996 tp=1.78486 range=67.6p
+20261102 07:30:22.418 TRACE:: Log: 2025-10-26 02:05:00 CLOSE sl 1.77996 pnl=-1197.00
+20261102 07:30:22.468 TRACE:: Log: 2025-10-27 22:55:00 OPEN 1 231000 1.77597 sl=1.77147 tp=1.77637 range=78.7p
+20261102 07:30:22.468 TRACE:: Log: 2025-10-27 23:10:00 CLOSE tp 1.77637 pnl=92.40
+20261102 07:30:22.468 TRACE:: Log: 2025-10-28 22:55:00 OPEN 1 233000 1.76952 sl=1.76502 tp=1.76992 range=123.3p
+20261102 07:30:22.468 TRACE:: Log: 2025-10-29 00:00:00 CLOSE tp 1.76992 pnl=93.20
+20261102 07:30:22.518 TRACE:: Log: 2025-10-30 23:00:00 OPEN 1 231000 1.76370 sl=1.75920 tp=1.76410 range=90.3p
+20261102 07:30:22.519 TRACE:: Log: 2025-10-30 23:15:00 CLOSE tp 1.76410 pnl=92.40
+20261102 07:30:22.519 TRACE:: Log: 2025-10-31 22:55:00 OPEN 1 233000 1.76232 sl=1.75782 tp=1.76272 range=101.2p
+20261102 07:30:22.519 TRACE:: Log: 2025-11-02 04:00:00 CLOSE time 1.76051 pnl=-421.73
+20261102 07:30:22.619 TRACE:: Log: 2025-11-04 22:55:00 OPEN -1 224000 1.76990 sl=1.77440 tp=1.76950 range=124.5p
+20261102 07:30:22.619 TRACE:: Log: 2025-11-04 23:55:00 CLOSE tp 1.76950 pnl=89.60
+20261102 07:30:22.669 TRACE:: Log: 2025-11-05 22:55:00 OPEN 1 225000 1.76586 sl=1.76136 tp=1.76626 range=155.1p
+20261102 07:30:22.669 TRACE:: Log: 2025-11-05 23:05:00 CLOSE tp 1.76626 pnl=90.00
+20261102 07:30:22.669 TRACE:: Log: 2025-11-06 22:55:00 OPEN -1 225999 1.78241 sl=1.78691 tp=1.78201 range=198.8p
+20261102 07:30:22.669 TRACE:: Log: 2025-11-06 23:00:00 CLOSE tp 1.78201 pnl=90.40
+20261102 07:30:22.719 TRACE:: Log: 2025-11-07 22:55:00 OPEN 1 225999 1.78015 sl=1.77565 tp=1.78055 range=127.1p
+20261102 07:30:22.719 TRACE:: Log: 2025-11-08 00:00:00 CLOSE tp 1.78055 pnl=90.40
+20261102 07:30:22.769 TRACE:: Log: 2025-11-10 22:55:00 OPEN 1 221000 1.76833 sl=1.76383 tp=1.76873 range=134.9p
+20261102 07:30:22.769 TRACE:: Log: 2025-11-10 23:00:00 CLOSE tp 1.76873 pnl=88.40
+20261102 07:30:22.870 TRACE:: Log: 2025-11-13 22:55:00 OPEN -1 221000 1.78257 sl=1.78707 tp=1.78217 range=217.7p
+20261102 07:30:22.870 TRACE:: Log: 2025-11-13 23:00:00 CLOSE tp 1.78217 pnl=88.40
+20261102 07:30:22.920 TRACE:: Log: 2025-11-17 22:55:00 OPEN -1 225000 1.78551 sl=1.79001 tp=1.78511 range=112.5p
+20261102 07:30:22.920 TRACE:: Log: 2025-11-17 23:00:00 CLOSE tp 1.78511 pnl=90.00
+20261102 07:30:22.920 TRACE:: Log: 2025-11-18 22:55:00 OPEN 1 225999 1.77831 sl=1.77381 tp=1.77871 range=165.6p
+20261102 07:30:22.920 TRACE:: Log: 2025-11-18 23:00:00 CLOSE tp 1.77871 pnl=90.40
+20261102 07:30:23.020 TRACE:: Log: 2025-11-19 23:25:00 OPEN 1 227000 1.78092 sl=1.77642 tp=1.78132 range=106.1p
+20261102 07:30:23.020 TRACE:: Log: 2025-11-19 23:30:00 CLOSE tp 1.78132 pnl=90.80
+20261102 07:30:23.020 TRACE:: Log: 2025-11-20 22:55:00 OPEN -1 223000 1.78861 sl=1.79311 tp=1.78821 range=169.4p
+20261102 07:30:23.020 TRACE:: Log: 2025-11-20 23:00:00 CLOSE tp 1.78821 pnl=89.20
+20261102 07:30:23.070 TRACE:: Log: 2025-11-21 22:55:00 OPEN 1 222000 1.78326 sl=1.77876 tp=1.78366 range=126.2p
+20261102 07:30:23.070 TRACE:: Log: 2025-11-21 23:00:00 CLOSE tp 1.78366 pnl=88.80
+20261102 07:30:23.121 TRACE:: Log: 2025-11-24 22:55:00 OPEN 1 222000 1.78168 sl=1.77718 tp=1.78208 range=108.3p
+20261102 07:30:23.121 TRACE:: Log: 2025-11-24 23:05:00 CLOSE tp 1.78208 pnl=88.80
+20261102 07:30:23.171 TRACE:: Log: 2025-11-26 22:55:00 OPEN 1 222000 1.77870 sl=1.77420 tp=1.77910 range=105.6p
+20261102 07:30:23.171 TRACE:: Log: 2025-11-26 23:45:00 CLOSE tp 1.77910 pnl=88.80
+20261102 07:30:23.171 TRACE:: Log: 2025-11-27 23:05:00 OPEN 1 223000 1.77514 sl=1.77064 tp=1.77554 range=53.5p
+20261102 07:30:23.171 TRACE:: Log: 2025-11-28 01:30:00 CLOSE tp 1.77554 pnl=89.20
+20261102 07:30:23.221 TRACE:: Log: 2025-11-28 23:00:00 OPEN 1 224000 1.77077 sl=1.76627 tp=1.77117 range=68.0p
+20261102 07:30:23.221 TRACE:: Log: 2025-11-28 23:05:00 CLOSE tp 1.77117 pnl=89.60
+20261102 07:30:23.271 TRACE:: Log: 2025-12-01 22:55:00 OPEN -1 225000 1.77446 sl=1.77896 tp=1.77406 range=61.0p
+20261102 07:30:23.271 TRACE:: Log: 2025-12-01 23:55:00 CLOSE tp 1.77406 pnl=90.00
+20261102 07:30:23.464 TRACE:: Log: 2025-12-03 22:55:00 OPEN 1 225999 1.76738 sl=1.76288 tp=1.76778 range=84.1p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-03 23:55:00 CLOSE tp 1.76778 pnl=90.40
+20261102 07:30:23.464 TRACE:: Log: 2025-12-04 22:55:00 OPEN 1 227000 1.76075 sl=1.75625 tp=1.76115 range=78.7p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-04 23:40:00 CLOSE tp 1.76115 pnl=90.80
+20261102 07:30:23.464 TRACE:: Log: 2025-12-05 22:55:00 OPEN 1 227999 1.75375 sl=1.74925 tp=1.75415 range=99.6p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-07 04:00:00 CLOSE time 1.75181 pnl=-442.32
+20261102 07:30:23.464 TRACE:: Log: 2025-12-08 22:55:00 OPEN -1 218000 1.75699 sl=1.76149 tp=1.75659 range=61.8p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-08 23:05:00 CLOSE tp 1.75659 pnl=87.20
+20261102 07:30:23.464 TRACE:: Log: 2025-12-09 22:55:00 OPEN 1 216000 1.75130 sl=1.74680 tp=1.75170 range=142.2p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-10 03:25:00 CLOSE tp 1.75170 pnl=86.40
+20261102 07:30:23.464 TRACE:: Log: 2025-12-10 22:55:00 OPEN 1 218000 1.75071 sl=1.74621 tp=1.75111 range=64.8p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-10 23:35:00 CLOSE tp 1.75111 pnl=87.20
+20261102 07:30:23.464 TRACE:: Log: 2025-12-11 22:55:00 OPEN -1 218000 1.76235 sl=1.76685 tp=1.76195 range=156.9p
+20261102 07:30:23.464 TRACE:: Log: 2025-12-11 23:00:00 CLOSE tp 1.76195 pnl=87.20
+20261102 07:30:23.514 TRACE:: Log: 2025-12-12 23:45:00 OPEN -1 219000 1.76558 sl=1.77008 tp=1.76518 range=117.9p
+20261102 07:30:23.514 TRACE:: Log: 2025-12-12 23:50:00 CLOSE tp 1.76518 pnl=87.60
+20261102 07:30:23.564 TRACE:: Log: 2025-12-15 22:55:00 OPEN -1 220000 1.76978 sl=1.77428 tp=1.76938 range=73.8p
+20261102 07:30:23.564 TRACE:: Log: 2025-12-15 23:25:00 CLOSE tp 1.76938 pnl=88.00
+20261102 07:30:23.614 TRACE:: Log: 2025-12-17 22:55:00 OPEN -1 221000 1.77739 sl=1.78189 tp=1.77699 range=109.0p
+20261102 07:30:23.614 TRACE:: Log: 2025-12-17 23:15:00 CLOSE tp 1.77699 pnl=88.40
+20261102 07:30:23.614 TRACE:: Log: 2025-12-18 22:55:00 OPEN 1 222000 1.77270 sl=1.76820 tp=1.77310 range=101.1p
+20261102 07:30:23.614 TRACE:: Log: 2025-12-18 23:05:00 CLOSE tp 1.77310 pnl=88.80
+20261102 07:30:23.665 TRACE:: Log: 2025-12-22 22:55:00 OPEN 1 223000 1.76627 sl=1.76177 tp=1.76667 range=78.9p
+20261102 07:30:23.715 TRACE:: Log: 2025-12-23 01:35:00 CLOSE tp 1.76667 pnl=89.20
+20261102 07:30:23.715 TRACE:: Log: 2025-12-23 22:55:00 OPEN 1 225000 1.75959 sl=1.75509 tp=1.75999 range=92.2p
+20261102 07:30:23.715 TRACE:: Log: 2025-12-23 23:40:00 CLOSE tp 1.75999 pnl=90.00
+20261102 07:30:23.765 TRACE:: Log: 2025-12-24 23:45:00 OPEN 1 225999 1.75596 sl=1.75146 tp=1.75636 range=71.6p
+20261102 07:30:23.765 TRACE:: Log: 2025-12-24 23:50:00 CLOSE tp 1.75636 pnl=90.40
+20261102 07:30:23.765 TRACE:: Log: 2025-12-25 22:55:00 OPEN -1 227000 1.75787 sl=1.76237 tp=1.75747 range=53.4p
+20261102 07:30:23.765 TRACE:: Log: 2025-12-26 00:10:00 CLOSE tp 1.75747 pnl=90.80
+20261102 07:30:23.765 TRACE:: Log: 2025-12-26 22:55:00 OPEN 1 227999 1.75370 sl=1.74920 tp=1.75410 range=47.5p
+20261102 07:30:23.815 TRACE:: Log: 2025-12-28 04:00:00 CLOSE time 1.75367 pnl=-6.84
+20261102 07:30:23.815 TRACE:: Log: 2025-12-29 23:00:00 OPEN -1 227000 1.75877 sl=1.76327 tp=1.75837 range=134.9p
+20261102 07:30:23.815 TRACE:: Log: 2025-12-30 00:00:00 CLOSE tp 1.75837 pnl=90.80
+20261102 07:30:23.865 TRACE:: Log: 2025-12-30 22:55:00 OPEN 1 229000 1.75434 sl=1.74984 tp=1.75474 range=58.9p
+20261102 07:30:23.865 TRACE:: Log: 2025-12-30 23:05:00 CLOSE tp 1.75474 pnl=91.60
+20261102 07:30:23.865 TRACE:: Log: 2025-12-31 22:55:00 OPEN -1 229000 1.76070 sl=1.76520 tp=1.76030 range=87.9p
+20261102 07:30:23.865 TRACE:: Log: 2025-12-31 23:10:00 CLOSE tp 1.76030 pnl=91.60
+20261102 07:30:23.916 TRACE:: Log: 2026-01-01 22:55:00 OPEN 1 227999 1.75912 sl=1.75462 tp=1.75952 range=9.2p
+20261102 07:30:23.916 TRACE:: Log: 2026-01-02 00:10:00 CLOSE tp 1.75952 pnl=91.20
+20261102 07:30:23.916 TRACE:: Log: 2026-01-02 22:55:00 OPEN 1 227999 1.75103 sl=1.74653 tp=1.75143 range=122.1p
+20261102 07:30:23.916 TRACE:: Log: 2026-01-04 02:05:00 CLOSE tp 1.75143 pnl=91.20
+20261102 07:30:23.966 TRACE:: Log: 2026-01-05 23:00:00 OPEN 1 233000 1.74578 sl=1.74128 tp=1.74618 range=109.9p
+20261102 07:30:23.966 TRACE:: Log: 2026-01-06 03:05:00 CLOSE tp 1.74618 pnl=93.20
+20261102 07:30:24.016 TRACE:: Log: 2026-01-06 22:55:00 OPEN 1 236000 1.73420 sl=1.72970 tp=1.73460 range=131.6p
+20261102 07:30:24.016 TRACE:: Log: 2026-01-07 00:10:00 CLOSE tp 1.73460 pnl=94.40
+20261102 07:30:24.016 TRACE:: Log: 2026-01-07 22:55:00 OPEN -1 235000 1.73707 sl=1.74157 tp=1.73667 range=106.8p
+20261102 07:30:24.016 TRACE:: Log: 2026-01-08 00:00:00 CLOSE tp 1.73667 pnl=94.00
+20261102 07:30:24.066 TRACE:: Log: 2026-01-09 22:55:00 OPEN 1 238000 1.73938 sl=1.73488 tp=1.73978 range=70.4p
+20261102 07:30:24.066 TRACE:: Log: 2026-01-11 04:00:00 CLOSE time 1.73970 pnl=76.16
+20261102 07:30:24.116 TRACE:: Log: 2026-01-12 22:55:00 OPEN 1 238000 1.73753 sl=1.73303 tp=1.73793 range=67.0p
+20261102 07:30:24.117 TRACE:: Log: 2026-01-12 23:55:00 CLOSE tp 1.73793 pnl=95.20
+20261102 07:30:24.167 TRACE:: Log: 2026-01-13 22:55:00 OPEN -1 243000 1.74274 sl=1.74724 tp=1.74234 range=90.1p
+20261102 07:30:24.167 TRACE:: Log: 2026-01-14 00:00:00 CLOSE tp 1.74234 pnl=97.20
+20261102 07:30:24.167 TRACE:: Log: 2026-01-15 22:55:00 OPEN 1 248000 1.73270 sl=1.72820 tp=1.73310 range=157.4p
+20261102 07:30:24.167 TRACE:: Log: 2026-01-16 04:00:00 CLOSE time 1.73294 pnl=59.52
+20261102 07:30:24.217 TRACE:: Log: 2026-01-16 23:25:00 OPEN -1 248000 1.73586 sl=1.74036 tp=1.73546 range=68.3p
+20261102 07:30:24.217 TRACE:: Log: 2026-01-16 23:55:00 CLOSE tp 1.73546 pnl=99.20
+20261102 07:30:24.267 TRACE:: Log: 2026-01-19 22:55:00 OPEN 1 248000 1.73408 sl=1.72958 tp=1.73448 range=65.6p
+20261102 07:30:24.267 TRACE:: Log: 2026-01-19 23:25:00 CLOSE tp 1.73448 pnl=99.20
+20261102 07:30:24.318 TRACE:: Log: 2026-01-21 22:55:00 OPEN 1 249000 1.72869 sl=1.72419 tp=1.72909 range=147.7p
+20261102 07:30:24.318 TRACE:: Log: 2026-01-22 01:00:00 CLOSE tp 1.72909 pnl=99.60
+20261102 07:30:24.318 TRACE:: Log: 2026-01-22 22:55:00 OPEN 1 248000 1.71835 sl=1.71385 tp=1.71875 range=133.4p
+20261102 07:30:24.368 TRACE:: Log: 2026-01-23 01:05:00 CLOSE tp 1.71875 pnl=99.20
+20261102 07:30:24.418 TRACE:: Log: 2026-01-26 22:55:00 OPEN -1 249000 1.71734 sl=1.72184 tp=1.71694 range=82.0p
+20261102 07:30:24.418 TRACE:: Log: 2026-01-26 23:20:00 CLOSE tp 1.71694 pnl=99.60
+20261102 07:30:24.468 TRACE:: Log: 2026-01-27 23:00:00 OPEN 1 249000 1.71687 sl=1.71237 tp=1.71727 range=90.3p
+20261102 07:30:24.468 TRACE:: Log: 2026-01-27 23:05:00 CLOSE tp 1.71727 pnl=99.60
+20261102 07:30:24.468 TRACE:: Log: 2026-01-28 22:55:00 OPEN 1 250999 1.69908 sl=1.69458 tp=1.69948 range=193.3p
+20261102 07:30:24.468 TRACE:: Log: 2026-01-28 23:00:00 CLOSE tp 1.69948 pnl=100.40
+20261102 07:30:24.569 TRACE:: Log: 2026-02-02 22:55:00 OPEN 1 252999 1.69622 sl=1.69172 tp=1.69662 range=201.3p
+20261102 07:30:24.569 TRACE:: Log: 2026-02-02 23:05:00 CLOSE tp 1.69662 pnl=101.20
+20261102 07:30:24.669 TRACE:: Log: 2026-02-05 22:55:00 OPEN -1 252000 1.69641 sl=1.70091 tp=1.69601 range=143.0p
+20261102 07:30:24.669 TRACE:: Log: 2026-02-05 23:05:00 CLOSE tp 1.69601 pnl=100.80
+20261102 07:30:24.669 TRACE:: Log: 2026-02-06 22:55:00 OPEN 1 252000 1.68386 sl=1.67936 tp=1.68426 range=241.2p
+20261102 07:30:24.669 TRACE:: Log: 2026-02-06 23:00:00 CLOSE tp 1.68426 pnl=100.80
+20261102 07:30:24.719 TRACE:: Log: 2026-02-09 22:55:00 OPEN 1 252999 1.67946 sl=1.67496 tp=1.67986 range=118.7p
+20261102 07:30:24.719 TRACE:: Log: 2026-02-09 23:20:00 CLOSE tp 1.67986 pnl=101.20
+20261102 07:30:24.870 TRACE:: Log: 2026-02-11 22:55:00 OPEN 1 254000 1.66603 sl=1.66153 tp=1.66643 range=183.8p
+20261102 07:30:24.870 TRACE:: Log: 2026-02-11 23:05:00 CLOSE tp 1.66643 pnl=101.60
+20261102 07:30:24.870 TRACE:: Log: 2026-02-12 22:55:00 OPEN -1 254999 1.67456 sl=1.67906 tp=1.67416 range=135.5p
+20261102 07:30:24.870 TRACE:: Log: 2026-02-12 23:30:00 CLOSE tp 1.67416 pnl=102.00
+20261102 07:30:24.970 TRACE:: Log: 2026-02-17 22:55:00 OPEN 1 254999 1.67272 sl=1.66822 tp=1.67312 range=89.8p
+20261102 07:30:24.970 TRACE:: Log: 2026-02-17 23:00:00 CLOSE tp 1.67312 pnl=102.00
+20261102 07:30:25.020 TRACE:: Log: 2026-02-19 22:55:00 OPEN 1 256000 1.66816 sl=1.66366 tp=1.66856 range=89.3p
+20261102 07:30:25.020 TRACE:: Log: 2026-02-20 02:25:00 CLOSE tp 1.66856 pnl=102.40
+20261102 07:30:25.071 TRACE:: Log: 2026-02-20 22:55:00 OPEN 1 258000 1.66384 sl=1.65934 tp=1.66424 range=127.7p
+20261102 07:30:25.071 TRACE:: Log: 2026-02-22 02:05:00 CLOSE tp 1.66424 pnl=103.20
+20261102 07:30:25.121 TRACE:: Log: 2026-02-23 22:55:00 OPEN -1 261000 1.67094 sl=1.67544 tp=1.67054 range=97.9p
+20261102 07:30:25.121 TRACE:: Log: 2026-02-23 23:00:00 CLOSE tp 1.67054 pnl=104.40
+20261102 07:30:25.121 TRACE:: Log: 2026-02-24 22:55:00 OPEN 1 263000 1.66780 sl=1.66330 tp=1.66820 range=95.5p
+20261102 07:30:25.121 TRACE:: Log: 2026-02-24 23:10:00 CLOSE tp 1.66820 pnl=105.20
+20261102 07:30:25.171 TRACE:: Log: 2026-02-25 22:55:00 OPEN 1 263000 1.65816 sl=1.65366 tp=1.65856 range=112.9p
+20261102 07:30:25.171 TRACE:: Log: 2026-02-26 00:55:00 CLOSE tp 1.65856 pnl=105.20
+20261102 07:30:25.221 TRACE:: Log: 2026-02-26 22:55:00 OPEN 1 263000 1.65950 sl=1.65500 tp=1.65990 range=106.3p
+20261102 07:30:25.221 TRACE:: Log: 2026-02-26 23:35:00 CLOSE tp 1.65990 pnl=105.20
+20261102 07:30:25.271 TRACE:: Log: 2026-03-02 22:55:00 OPEN 1 263000 1.64936 sl=1.64486 tp=1.64976 range=241.9p
+20261102 07:30:25.271 TRACE:: Log: 2026-03-03 03:20:00 CLOSE sl 1.64486 pnl=-1183.50
+20261102 07:30:25.321 TRACE:: Log: 2026-03-04 22:55:00 OPEN 1 236000 1.64482 sl=1.64032 tp=1.64522 range=167.9p
+20261102 07:30:25.321 TRACE:: Log: 2026-03-05 03:45:00 CLOSE tp 1.64522 pnl=94.40
+20261102 07:30:25.372 TRACE:: Log: 2026-03-05 22:55:00 OPEN -1 237000 1.65466 sl=1.65916 tp=1.65426 range=171.1p
+20261102 07:30:25.372 TRACE:: Log: 2026-03-06 02:20:00 CLOSE tp 1.65426 pnl=94.80
+20261102 07:30:25.422 TRACE:: Log: 2026-03-09 22:55:00 OPEN 1 236000 1.64330 sl=1.63880 tp=1.64370 range=142.7p
+20261102 07:30:25.422 TRACE:: Log: 2026-03-09 23:00:00 CLOSE tp 1.64370 pnl=94.40
+20261102 07:30:25.472 TRACE:: Log: 2026-03-10 22:55:00 OPEN 1 237000 1.63069 sl=1.62619 tp=1.63109 range=189.7p
+20261102 07:30:25.472 TRACE:: Log: 2026-03-11 00:05:00 CLOSE tp 1.63109 pnl=94.80
+20261102 07:30:25.472 TRACE:: Log: 2026-03-11 22:55:00 OPEN 1 239000 1.61690 sl=1.61240 tp=1.61730 range=186.9p
+20261102 07:30:25.472 TRACE:: Log: 2026-03-11 23:35:00 CLOSE tp 1.61730 pnl=95.60
+20261102 07:30:25.522 TRACE:: Log: 2026-03-12 22:55:00 OPEN -1 242000 1.62654 sl=1.63104 tp=1.62614 range=144.8p
+20261102 07:30:25.522 TRACE:: Log: 2026-03-12 23:00:00 CLOSE tp 1.62614 pnl=96.80
+20261102 07:30:25.522 TRACE:: Log: 2026-03-13 22:55:00 OPEN -1 244000 1.63481 sl=1.63931 tp=1.63441 range=100.4p
+20261102 07:30:25.522 TRACE:: Log: 2026-03-15 02:05:00 CLOSE tp 1.63441 pnl=97.60
+20261102 07:30:25.572 TRACE:: Log: 2026-03-16 22:55:00 OPEN 1 256999 1.62690 sl=1.62240 tp=1.62730 range=104.7p
+20261102 07:30:25.572 TRACE:: Log: 2026-03-16 23:35:00 CLOSE tp 1.62730 pnl=102.80
+20261102 07:30:25.572 TRACE:: Log: 2026-03-17 23:00:00 OPEN 1 258000 1.62345 sl=1.61895 tp=1.62385 range=101.7p
+20261102 07:30:25.572 TRACE:: Log: 2026-03-17 23:10:00 CLOSE tp 1.62385 pnl=103.20
+20261102 07:30:25.623 TRACE:: Log: 2026-03-18 22:55:00 OPEN -1 259000 1.63061 sl=1.63511 tp=1.63021 range=117.8p
+20261102 07:30:25.623 TRACE:: Log: 2026-03-18 23:00:00 CLOSE tp 1.63021 pnl=103.60
+20261102 07:30:25.673 TRACE:: Log: 2026-03-20 22:55:00 OPEN -1 262000 1.64748 sl=1.65198 tp=1.64708 range=194.8p
+20261102 07:30:25.673 TRACE:: Log: 2026-03-20 23:00:00 CLOSE tp 1.64708 pnl=104.80
+20261102 07:30:25.723 TRACE:: Log: 2026-03-23 23:55:00 OPEN -1 264000 1.65708 sl=1.66158 tp=1.65668 range=175.2p
+20261102 07:30:25.723 TRACE:: Log: 2026-03-24 00:00:00 CLOSE tp 1.65668 pnl=105.60
+20261102 07:30:25.823 TRACE:: Log: 2026-03-26 22:55:00 OPEN -1 263000 1.67374 sl=1.67824 tp=1.67334 range=128.8p
+20261102 07:30:25.823 TRACE:: Log: 2026-03-26 23:00:00 CLOSE tp 1.67334 pnl=105.20
+20261102 07:30:25.873 TRACE:: Log: 2026-03-30 22:55:00 OPEN 1 267000 1.67265 sl=1.66815 tp=1.67305 range=107.5p
+20261102 07:30:25.874 TRACE:: Log: 2026-03-30 23:40:00 CLOSE tp 1.67305 pnl=106.80
+20261102 07:30:25.974 TRACE:: Log: 2026-04-02 22:55:00 OPEN 1 268000 1.66952 sl=1.66502 tp=1.66992 range=98.4p
+20261102 07:30:25.974 TRACE:: Log: 2026-04-02 23:45:00 CLOSE tp 1.66992 pnl=107.20
+20261102 07:30:26.024 TRACE:: Log: 2026-04-06 23:00:00 OPEN 1 268000 1.66742 sl=1.66292 tp=1.66782 range=79.0p
+20261102 07:30:26.024 TRACE:: Log: 2026-04-06 23:10:00 CLOSE tp 1.66782 pnl=107.20
+20261102 07:30:26.074 TRACE:: Log: 2026-04-07 22:55:00 OPEN 1 270000 1.66225 sl=1.65775 tp=1.66265 range=85.8p
+20261102 07:30:26.074 TRACE:: Log: 2026-04-07 23:10:00 CLOSE tp 1.66265 pnl=108.00
+20261102 07:30:26.124 TRACE:: Log: 2026-04-08 23:15:00 OPEN 1 268000 1.65375 sl=1.64925 tp=1.65415 range=135.9p
+20261102 07:30:26.124 TRACE:: Log: 2026-04-08 23:20:00 CLOSE tp 1.65415 pnl=107.20
+20261102 07:30:26.175 TRACE:: Log: 2026-04-09 22:55:00 OPEN 1 271000 1.65116 sl=1.64666 tp=1.65156 range=108.8p
+20261102 07:30:26.175 TRACE:: Log: 2026-04-09 23:15:00 CLOSE tp 1.65156 pnl=108.40
+20261102 07:30:26.175 TRACE:: Log: 2026-04-10 22:55:00 OPEN -1 269000 1.65835 sl=1.66285 tp=1.65795 range=74.8p
+20261102 07:30:26.175 TRACE:: Log: 2026-04-12 02:05:00 CLOSE sl 1.66285 pnl=-1210.50
+20261102 07:30:26.275 TRACE:: Log: 2026-04-13 22:55:00 OPEN 1 212000 1.65666 sl=1.65216 tp=1.65706 range=125.6p
+20261102 07:30:26.275 TRACE:: Log: 2026-04-13 23:00:00 CLOSE tp 1.65706 pnl=84.80
+20261102 07:30:26.275 TRACE:: Log: 2026-04-14 23:00:00 OPEN 1 212000 1.65412 sl=1.64962 tp=1.65452 range=101.3p
+20261102 07:30:26.275 TRACE:: Log: 2026-04-14 23:10:00 CLOSE tp 1.65452 pnl=84.80
+20261102 07:30:26.325 TRACE:: Log: 2026-04-15 22:55:00 OPEN 1 214000 1.64546 sl=1.64096 tp=1.64586 range=109.1p
+20261102 07:30:26.325 TRACE:: Log: 2026-04-16 01:25:00 CLOSE tp 1.64586 pnl=85.60
+20261102 07:30:26.325 TRACE:: Log: 2026-04-16 22:55:00 OPEN -1 215000 1.64504 sl=1.64954 tp=1.64464 range=62.2p
+20261102 07:30:26.325 TRACE:: Log: 2026-04-16 23:00:00 CLOSE tp 1.64464 pnl=86.00
+20261102 07:30:26.375 TRACE:: Log: 2026-04-17 22:55:00 OPEN 1 217000 1.64106 sl=1.63656 tp=1.64146 range=67.1p
+20261102 07:30:26.375 TRACE:: Log: 2026-04-19 02:05:00 CLOSE tp 1.64146 pnl=86.80
+20261102 07:30:26.425 TRACE:: Log: 2026-04-20 22:55:00 OPEN 1 239000 1.64176 sl=1.63726 tp=1.64216 range=67.9p
+20261102 07:30:26.425 TRACE:: Log: 2026-04-21 00:50:00 CLOSE tp 1.64216 pnl=95.60
+20261102 07:30:26.547 TRACE:: Log: 2026-04-22 22:55:00 OPEN 1 240000 1.63467 sl=1.63017 tp=1.63507 range=69.6p
+20261102 07:30:26.547 TRACE:: Log: 2026-04-22 23:25:00 CLOSE tp 1.63507 pnl=96.00
+20261102 07:30:26.547 TRACE:: Log: 2026-04-23 22:55:00 OPEN -1 240000 1.63899 sl=1.64349 tp=1.63859 range=67.8p
+20261102 07:30:26.547 TRACE:: Log: 2026-04-23 23:00:00 CLOSE tp 1.63859 pnl=96.00
+20261102 07:30:26.547 TRACE:: Log: 2026-04-24 22:55:00 OPEN 1 242000 1.63865 sl=1.63415 tp=1.63905 range=41.5p
+20261102 07:30:26.547 TRACE:: Log: 2026-04-24 23:00:00 CLOSE tp 1.63905 pnl=96.80
+20261102 07:30:26.547 TRACE:: Log: 2026-04-27 22:55:00 OPEN 1 242000 1.63110 sl=1.62660 tp=1.63150 range=94.2p
+20261102 07:30:26.547 TRACE:: Log: 2026-04-28 04:00:00 CLOSE tp 1.63150 pnl=96.80
+20261102 07:30:26.597 TRACE:: Log: 2026-04-28 23:00:00 OPEN 1 242000 1.63001 sl=1.62551 tp=1.63041 range=51.8p
+20261102 07:30:26.597 TRACE:: Log: 2026-04-28 23:15:00 CLOSE tp 1.63041 pnl=96.80
+20261102 07:30:26.597 TRACE:: Log: 2026-04-29 22:55:00 OPEN -1 243000 1.64028 sl=1.64478 tp=1.63988 range=126.4p
+20261102 07:30:26.597 TRACE:: Log: 2026-04-29 23:10:00 CLOSE tp 1.63988 pnl=97.20
+20261102 07:30:26.648 TRACE:: Log: 2026-04-30 22:55:00 OPEN 1 245000 1.62900 sl=1.62450 tp=1.62940 range=117.7p
+20261102 07:30:26.648 TRACE:: Log: 2026-04-30 23:20:00 CLOSE tp 1.62940 pnl=98.00
+20261102 07:30:26.648 TRACE:: Log: 2026-05-01 22:55:00 OPEN 1 245000 1.62760 sl=1.62310 tp=1.62800 range=74.7p
+20261102 07:30:26.648 TRACE:: Log: 2026-05-03 04:00:00 CLOSE time 1.62636 pnl=-303.80
+20261102 07:30:26.698 TRACE:: Log: 2026-05-04 22:55:00 OPEN -1 238000 1.63132 sl=1.63582 tp=1.63092 range=82.7p
+20261102 07:30:26.698 TRACE:: Log: 2026-05-04 23:00:00 CLOSE tp 1.63092 pnl=95.20
+20261102 07:30:26.748 TRACE:: Log: 2026-05-05 22:55:00 OPEN 1 242000 1.62790 sl=1.62340 tp=1.62830 range=102.3p
+20261102 07:30:26.748 TRACE:: Log: 2026-05-05 23:50:00 CLOSE tp 1.62830 pnl=96.80
+20261102 07:30:26.798 TRACE:: Log: 2026-05-07 22:55:00 OPEN -1 243000 1.62666 sl=1.63116 tp=1.62626 range=76.5p
+20261102 07:30:26.798 TRACE:: Log: 2026-05-07 23:00:00 CLOSE tp 1.62626 pnl=97.20
+20261102 07:30:26.898 TRACE:: Log: 2026-05-11 23:05:00 OPEN 1 247000 1.62368 sl=1.61918 tp=1.62408 range=61.2p
+20261102 07:30:26.898 TRACE:: Log: 2026-05-11 23:10:00 CLOSE tp 1.62408 pnl=98.80
+20261102 07:30:26.898 TRACE:: Log: 2026-05-12 22:55:00 OPEN 1 250000 1.62146 sl=1.61696 tp=1.62186 range=79.0p
+20261102 07:30:26.898 TRACE:: Log: 2026-05-13 02:45:00 CLOSE tp 1.62186 pnl=100.00
+20261102 07:30:26.949 TRACE:: Log: 2026-05-13 22:55:00 OPEN 1 250999 1.61349 sl=1.60899 tp=1.61389 range=113.8p
+20261102 07:30:26.949 TRACE:: Log: 2026-05-13 23:40:00 CLOSE tp 1.61389 pnl=100.40
+20261102 07:30:26.949 TRACE:: Log: 2026-05-14 23:05:00 OPEN 1 250999 1.61423 sl=1.60973 tp=1.61463 range=63.9p
+20261102 07:30:26.949 TRACE:: Log: 2026-05-14 23:10:00 CLOSE tp 1.61463 pnl=100.40
+20261102 07:30:26.999 TRACE:: Log: 2026-05-15 22:55:00 OPEN -1 254000 1.62644 sl=1.63094 tp=1.62604 range=130.1p
+20261102 07:30:26.999 TRACE:: Log: 2026-05-15 23:00:00 CLOSE tp 1.62604 pnl=101.60
+20261102 07:30:27.049 TRACE:: Log: 2026-05-18 23:00:00 OPEN 1 256999 1.62488 sl=1.62038 tp=1.62528 range=82.2p
+20261102 07:30:27.049 TRACE:: Log: 2026-05-18 23:05:00 CLOSE tp 1.62528 pnl=102.80
+20261102 07:30:27.099 TRACE:: Log: 2026-05-20 22:55:00 OPEN 1 258000 1.62509 sl=1.62059 tp=1.62549 range=135.8p
+20261102 07:30:27.099 TRACE:: Log: 2026-05-20 23:25:00 CLOSE tp 1.62549 pnl=103.20
+20261102 07:30:27.099 TRACE:: Log: 2026-05-21 22:55:00 OPEN 1 258000 1.62447 sl=1.61997 tp=1.62487 range=139.9p
+20261102 07:30:27.099 TRACE:: Log: 2026-05-21 23:00:00 CLOSE tp 1.62487 pnl=103.20
+20261102 07:30:27.199 TRACE:: Log: 2026-05-25 22:55:00 OPEN 1 254999 1.62256 sl=1.61806 tp=1.62296 range=54.6p
+20261102 07:30:27.199 TRACE:: Log: 2026-05-25 23:40:00 CLOSE tp 1.62296 pnl=102.00
+20261102 07:30:27.199 TRACE:: Log: 2026-05-26 23:05:00 OPEN 1 254999 1.61978 sl=1.61528 tp=1.62018 range=51.7p
+20261102 07:30:27.199 TRACE:: Log: 2026-05-26 23:10:00 CLOSE tp 1.62018 pnl=102.00
+20261102 07:30:27.250 TRACE:: Log: 2026-05-28 22:55:00 OPEN 1 256999 1.62628 sl=1.62178 tp=1.62668 range=69.5p
+20261102 07:30:27.250 TRACE:: Log: 2026-05-29 01:35:00 CLOSE tp 1.62668 pnl=102.80
+20261102 07:30:27.300 TRACE:: Log: 2026-05-29 23:00:00 OPEN 1 256000 1.62196 sl=1.61746 tp=1.62236 range=74.8p
+20261102 07:30:27.300 TRACE:: Log: 2026-05-31 02:05:00 CLOSE tp 1.62236 pnl=102.40
+20261102 07:30:27.350 TRACE:: Log: 2026-06-01 23:10:00 OPEN 1 265000 1.62045 sl=1.61595 tp=1.62085 range=76.4p
+20261102 07:30:27.350 TRACE:: Log: 2026-06-01 23:15:00 CLOSE tp 1.62085 pnl=106.00
+20261102 07:30:27.350 TRACE:: Log: 2026-06-02 22:55:00 OPEN 1 277000 1.61959 sl=1.61509 tp=1.61999 range=66.4p
+20261102 07:30:27.350 TRACE:: Log: 2026-06-02 23:20:00 CLOSE tp 1.61999 pnl=110.80
+20261102 07:30:27.400 TRACE:: Log: 2026-06-03 22:55:00 OPEN -1 278000 1.62706 sl=1.63156 tp=1.62666 range=82.8p
+20261102 07:30:27.400 TRACE:: Log: 2026-06-03 23:00:00 CLOSE tp 1.62666 pnl=111.20
+20261102 07:30:27.400 TRACE:: Log: 2026-06-04 23:05:00 OPEN 1 284000 1.62605 sl=1.62155 tp=1.62645 range=53.0p
+20261102 07:30:27.400 TRACE:: Log: 2026-06-04 23:25:00 CLOSE tp 1.62645 pnl=113.60
+20261102 07:30:27.450 TRACE:: Log: 2026-06-05 22:55:00 OPEN -1 291000 1.63598 sl=1.64048 tp=1.63558 range=96.3p
+20261102 07:30:27.450 TRACE:: Log: 2026-06-05 23:00:00 CLOSE tp 1.63558 pnl=116.40
+20261102 07:30:27.500 TRACE:: Log: 2026-06-08 22:55:00 OPEN -1 302000 1.63681 sl=1.64131 tp=1.63641 range=72.8p
+20261102 07:30:27.500 TRACE:: Log: 2026-06-08 23:00:00 CLOSE tp 1.63641 pnl=120.80
+20261102 07:30:27.500 TRACE:: Log: 2026-06-09 22:55:00 OPEN -1 302000 1.64255 sl=1.64705 tp=1.64215 range=121.7p
+20261102 07:30:27.500 TRACE:: Log: 2026-06-09 23:00:00 CLOSE tp 1.64215 pnl=120.80
+20261102 07:30:27.551 TRACE:: Log: 2026-06-10 22:55:00 OPEN -1 310000 1.64883 sl=1.65333 tp=1.64843 range=80.0p
+20261102 07:30:27.551 TRACE:: Log: 2026-06-10 23:00:00 CLOSE tp 1.64843 pnl=124.00
+20261102 07:30:27.551 TRACE:: Log: 2026-06-11 22:55:00 OPEN 1 319000 1.64277 sl=1.63827 tp=1.64317 range=96.0p
+20261102 07:30:27.551 TRACE:: Log: 2026-06-12 01:30:00 CLOSE tp 1.64317 pnl=127.60
+20261102 07:30:27.601 TRACE:: Log: 2026-06-12 22:55:00 OPEN 1 319000 1.64153 sl=1.63703 tp=1.64193 range=57.4p
+20261102 07:30:27.601 TRACE:: Log: 2026-06-14 02:05:00 CLOSE tp 1.64193 pnl=127.60
+20261102 07:30:27.651 TRACE:: Log: 2026-06-15 23:00:00 OPEN 1 324000 1.63763 sl=1.63313 tp=1.63803 range=57.3p
+20261102 07:30:27.651 TRACE:: Log: 2026-06-15 23:10:00 CLOSE tp 1.63803 pnl=129.60
+20261102 07:30:27.651 TRACE:: Log: 2026-06-16 22:55:00 OPEN -1 322000 1.64263 sl=1.64713 tp=1.64223 range=55.2p
+20261102 07:30:27.651 TRACE:: Log: 2026-06-16 23:00:00 CLOSE tp 1.64223 pnl=128.80
+20261102 07:30:27.701 TRACE:: Log: 2026-06-17 23:00:00 OPEN 1 327000 1.63904 sl=1.63454 tp=1.63944 range=80.1p
+20261102 07:30:27.701 TRACE:: Log: 2026-06-17 23:10:00 CLOSE tp 1.63944 pnl=130.80
+20261102 07:30:27.701 TRACE:: Log: 2026-06-18 22:55:00 OPEN 1 330000 1.63335 sl=1.62885 tp=1.63375 range=79.9p
+20261102 07:30:27.701 TRACE:: Log: 2026-06-18 23:05:00 CLOSE tp 1.63375 pnl=132.00
+20261102 07:30:27.751 TRACE:: Log: 2026-06-19 22:55:00 OPEN -1 310000 1.63669 sl=1.64119 tp=1.63629 range=60.1p
+20261102 07:30:27.752 TRACE:: Log: 2026-06-19 23:00:00 CLOSE tp 1.63629 pnl=124.00
+20261102 07:30:27.802 TRACE:: Log: 2026-06-22 22:55:00 OPEN 1 322000 1.63246 sl=1.62796 tp=1.63286 range=59.5p
+20261102 07:30:27.802 TRACE:: Log: 2026-06-23 01:05:00 CLOSE tp 1.63286 pnl=128.80
+20261102 07:30:27.802 TRACE:: Log: 2026-06-23 22:55:00 OPEN -1 323000 1.64553 sl=1.65003 tp=1.64513 range=155.9p
+20261102 07:30:27.802 TRACE:: Log: 2026-06-23 23:00:00 CLOSE tp 1.64513 pnl=129.20
+20261102 07:30:27.852 TRACE:: Log: 2026-06-25 23:00:00 OPEN 1 327000 1.64488 sl=1.64038 tp=1.64528 range=64.8p
+20261102 07:30:27.852 TRACE:: Log: 2026-06-25 23:25:00 CLOSE tp 1.64528 pnl=130.80
+20261102 07:30:27.952 TRACE:: Log: 2026-06-29 22:55:00 OPEN -1 326000 1.65870 sl=1.66320 tp=1.65830 range=97.1p
+20261102 07:30:27.952 TRACE:: Log: 2026-06-29 23:00:00 CLOSE tp 1.65830 pnl=130.40
+20261102 07:30:28.002 TRACE:: Log: 2026-06-30 22:55:00 OPEN 1 331000 1.65041 sl=1.64591 tp=1.65081 range=121.8p
+20261102 07:30:28.003 TRACE:: Log: 2026-06-30 23:10:00 CLOSE tp 1.65081 pnl=132.40
+20261102 07:30:28.003 TRACE:: Log: 2026-07-01 22:55:00 OPEN 1 332000 1.65045 sl=1.64595 tp=1.65085 range=80.8p
+20261102 07:30:28.003 TRACE:: Log: 2026-07-01 23:35:00 CLOSE tp 1.65085 pnl=132.80
+20261102 07:30:28.053 TRACE:: Log: 2026-07-02 23:00:00 OPEN 1 333000 1.65054 sl=1.64604 tp=1.65094 range=66.7p
+20261102 07:30:28.053 TRACE:: Log: 2026-07-02 23:05:00 CLOSE tp 1.65094 pnl=133.20
+20261102 07:30:28.053 TRACE:: Log: 2026-07-03 22:55:00 OPEN 1 334000 1.64832 sl=1.64382 tp=1.64872 range=44.1p
+20261102 07:30:28.053 TRACE:: Log: 2026-07-05 04:00:00 CLOSE time 1.64591 pnl=-804.94
+20261102 07:30:28.103 TRACE:: Log: 2026-07-06 22:55:00 OPEN 1 316000 1.64446 sl=1.63996 tp=1.64486 range=70.5p
+20261102 07:30:28.103 TRACE:: Log: 2026-07-06 23:45:00 CLOSE tp 1.64486 pnl=126.40
+20261102 07:30:28.103 TRACE:: Log: 2026-07-07 23:10:00 OPEN 1 316000 1.64520 sl=1.64070 tp=1.64560 range=41.9p
+20261102 07:30:28.103 TRACE:: Log: 2026-07-07 23:15:00 CLOSE tp 1.64560 pnl=126.40
+20261102 07:30:28.153 TRACE:: Log: 2026-07-09 22:55:00 OPEN 1 315000 1.64657 sl=1.64207 tp=1.64697 range=28.9p
+20261102 07:30:28.153 TRACE:: Log: 2026-07-10 00:10:00 CLOSE tp 1.64697 pnl=126.00
+20261102 07:30:28.203 TRACE:: Log: 2026-07-10 22:55:00 OPEN 1 317000 1.64145 sl=1.63695 tp=1.64185 range=71.0p
+20261102 07:30:28.203 TRACE:: Log: 2026-07-12 04:00:00 CLOSE time 1.63979 pnl=-526.22
+20261102 07:30:28.253 TRACE:: Log: 2026-07-14 22:55:00 OPEN 1 305000 1.63755 sl=1.63305 tp=1.63795 range=90.1p
+20261102 07:30:28.253 TRACE:: Log: 2026-07-14 23:40:00 CLOSE tp 1.63795 pnl=122.00
+20261102 07:30:28.304 TRACE:: Log: 2026-07-15 23:10:00 OPEN 1 303000 1.63409 sl=1.62959 tp=1.63449 range=49.6p
+20261102 07:30:28.304 TRACE:: Log: 2026-07-15 23:15:00 CLOSE tp 1.63449 pnl=121.20
+20261102 07:30:28.304 TRACE:: Log: 2026-07-16 23:00:00 OPEN 1 309000 1.63464 sl=1.63014 tp=1.63504 range=83.7p
+20261102 07:30:28.304 TRACE:: Log: 2026-07-16 23:30:00 CLOSE tp 1.63504 pnl=123.60
+20261102 07:30:28.404 TRACE:: Log: 2026-07-20 22:55:00 OPEN 1 311000 1.63081 sl=1.62631 tp=1.63121 range=126.9p
+20261102 07:30:28.404 TRACE:: Log: 2026-07-21 00:10:00 CLOSE tp 1.63121 pnl=124.40
+20261102 07:30:28.454 TRACE:: Log: 2026-07-21 23:00:00 OPEN 1 313000 1.62753 sl=1.62303 tp=1.62793 range=59.2p
+20261102 07:30:28.454 TRACE:: Log: 2026-07-21 23:20:00 CLOSE tp 1.62793 pnl=125.20
+20261102 07:30:28.604 TRACE:: Log: 2026-07-23 22:55:00 OPEN -1 316000 1.63285 sl=1.63735 tp=1.63245 range=74.9p
+20261102 07:30:28.604 TRACE:: Log: 2026-07-23 23:00:00 CLOSE tp 1.63245 pnl=126.40
+20261102 07:30:28.605 TRACE:: Log: 2026-07-24 22:55:00 OPEN 1 324000 1.62853 sl=1.62403 tp=1.62893 range=61.8p
+20261102 07:30:28.605 TRACE:: Log: 2026-07-26 04:00:00 CLOSE time 1.62608 pnl=-793.80
+20261102 07:30:28.655 TRACE:: Log: 2026-07-27 22:55:00 OPEN 1 307000 1.62633 sl=1.62183 tp=1.62673 range=53.6p
+20261102 07:30:28.655 TRACE:: Log: 2026-07-27 23:40:00 CLOSE tp 1.62673 pnl=122.80
+20261102 07:30:28.705 TRACE:: Log: 2026-07-28 22:55:00 OPEN -1 304000 1.63267 sl=1.63717 tp=1.63227 range=87.2p
+20261102 07:30:28.705 TRACE:: Log: 2026-07-28 23:00:00 CLOSE tp 1.63227 pnl=121.60
+20261102 07:30:28.705 TRACE:: Log: 2026-07-29 22:55:00 OPEN -1 308000 1.64875 sl=1.65325 tp=1.64835 range=180.3p
+20261102 07:30:28.705 TRACE:: Log: 2026-07-29 23:00:00 CLOSE tp 1.64835 pnl=123.20
+20261102 07:30:28.755 TRACE:: Log: 2026-07-30 22:55:00 OPEN 1 314000 1.64007 sl=1.63557 tp=1.64047 range=96.0p
+20261102 07:30:28.755 TRACE:: Log: 2026-07-31 00:00:00 CLOSE tp 1.64047 pnl=125.60
+20261102 07:30:28.755 TRACE:: Log: 2026-07-31 22:55:00 OPEN -1 316000 1.63885 sl=1.64335 tp=1.63845 range=67.7p
+20261102 07:30:28.755 TRACE:: Log: 2026-08-02 02:05:00 CLOSE tp 1.63845 pnl=126.40
+20261102 07:30:28.812 TRACE:: Log: 2026-08-03 23:05:00 OPEN 1 322000 1.64117 sl=1.63667 tp=1.64157 range=125.1p
+20261102 07:30:28.812 TRACE:: Log: 2026-08-03 23:10:00 CLOSE tp 1.64157 pnl=128.80
+20261102 07:30:28.812 TRACE:: Log: 2026-08-04 22:55:00 OPEN 1 333000 1.63646 sl=1.63196 tp=1.63686 range=87.8p
+20261102 07:30:28.812 TRACE:: Log: 2026-08-04 23:25:00 CLOSE tp 1.63686 pnl=133.20
+20261102 07:30:28.862 TRACE:: Log: 2026-08-05 23:00:00 OPEN 1 335000 1.63588 sl=1.63138 tp=1.63628 range=39.0p
+20261102 07:30:28.863 TRACE:: Log: 2026-08-05 23:10:00 CLOSE tp 1.63628 pnl=134.00
+20261102 07:30:28.913 TRACE:: Log: 2026-08-06 23:10:00 OPEN 1 338000 1.63672 sl=1.63222 tp=1.63712 range=36.8p
+20261102 07:30:28.913 TRACE:: Log: 2026-08-06 23:15:00 CLOSE tp 1.63712 pnl=135.20
+20261102 07:30:28.913 TRACE:: Log: 2026-08-07 22:55:00 OPEN 1 343000 1.63569 sl=1.63119 tp=1.63609 range=53.9p
+20261102 07:30:28.914 TRACE:: Log: 2026-08-09 04:00:00 CLOSE time 1.63426 pnl=-490.49
+20261102 07:30:28.964 TRACE:: Log: 2026-08-10 23:10:00 OPEN 1 331000 1.63460 sl=1.63010 tp=1.63500 range=27.6p
+20261102 07:30:28.964 TRACE:: Log: 2026-08-10 23:20:00 CLOSE tp 1.63500 pnl=132.40
+20261102 07:30:28.964 TRACE:: Log: 2026-08-11 22:55:00 OPEN 1 337000 1.63435 sl=1.62985 tp=1.63475 range=73.6p
+20261102 07:30:29.014 TRACE:: Log: 2026-08-12 04:00:00 CLOSE tp 1.63475 pnl=134.80
+20261102 07:30:29.014 TRACE:: Log: 2026-08-12 23:00:00 OPEN 1 336000 1.63107 sl=1.62657 tp=1.63147 range=52.6p
+20261102 07:30:29.014 TRACE:: Log: 2026-08-12 23:35:00 CLOSE tp 1.63147 pnl=134.40
+20261102 07:30:29.014 TRACE:: Log: 2026-08-13 23:00:00 OPEN 1 337000 1.63224 sl=1.62774 tp=1.63264 range=48.4p
+20261102 07:30:29.014 TRACE:: Log: 2026-08-13 23:10:00 CLOSE tp 1.63264 pnl=134.80
+20261102 07:30:29.115 TRACE:: Log: 2026-08-18 22:55:00 OPEN -1 336000 1.63358 sl=1.63808 tp=1.63318 range=74.4p
+20261102 07:30:29.115 TRACE:: Log: 2026-08-18 23:00:00 CLOSE tp 1.63318 pnl=134.40
+20261102 07:30:29.165 TRACE:: Log: 2026-08-19 22:55:00 OPEN -1 343000 1.63880 sl=1.64330 tp=1.63840 range=79.8p
+20261102 07:30:29.165 TRACE:: Log: 2026-08-19 23:00:00 CLOSE tp 1.63840 pnl=137.20
+20261102 07:30:29.216 TRACE:: Log: 2026-08-21 22:55:00 OPEN 1 348000 1.62836 sl=1.62386 tp=1.62876 range=152.7p
+20261102 07:30:29.216 TRACE:: Log: 2026-08-23 02:05:00 CLOSE tp 1.62876 pnl=139.20
+20261102 07:30:29.266 TRACE:: Log: 2026-08-24 22:55:00 OPEN -1 349000 1.63128 sl=1.63578 tp=1.63088 range=46.2p
+20261102 07:30:29.266 TRACE:: Log: 2026-08-24 23:00:00 CLOSE tp 1.63088 pnl=139.60
+20261102 07:30:29.316 TRACE:: Log: 2026-08-25 22:55:00 OPEN 1 352000 1.62929 sl=1.62479 tp=1.62969 range=43.2p
+20261102 07:30:29.317 TRACE:: Log: 2026-08-25 23:40:00 CLOSE tp 1.62969 pnl=140.80
+20261102 07:30:29.317 TRACE:: Log: 2026-08-26 22:55:00 OPEN 1 355000 1.62423 sl=1.61973 tp=1.62463 range=68.5p
+20261102 07:30:29.317 TRACE:: Log: 2026-08-27 04:00:00 CLOSE time 1.62268 pnl=-550.25
+20261102 07:30:29.367 TRACE:: Log: 2026-08-27 22:55:00 OPEN 1 343000 1.61922 sl=1.61472 tp=1.61962 range=57.8p
+20261102 07:30:29.367 TRACE:: Log: 2026-08-27 23:25:00 CLOSE tp 1.61962 pnl=137.20
+20261102 07:30:29.367 TRACE:: Log: 2026-08-28 22:55:00 OPEN 1 341000 1.61730 sl=1.61280 tp=1.61770 range=32.7p
+20261102 07:30:29.367 TRACE:: Log: 2026-08-30 04:00:00 CLOSE time 1.61626 pnl=-354.64
+20261102 07:30:29.417 TRACE:: Log: 2026-08-31 22:55:00 OPEN -1 333000 1.62096 sl=1.62546 tp=1.62056 range=53.2p
+20261102 07:30:29.417 TRACE:: Log: 2026-08-31 23:00:00 CLOSE tp 1.62056 pnl=133.20
+20261102 07:30:29.467 TRACE:: Log: 2026-09-02 22:55:00 OPEN 1 336000 1.61609 sl=1.61159 tp=1.61649 range=94.2p
+20261102 07:30:29.468 TRACE:: Log: 2026-09-02 23:25:00 CLOSE tp 1.61649 pnl=134.40
+20261102 07:30:29.518 TRACE:: Log: 2026-09-03 22:55:00 OPEN 1 336000 1.61442 sl=1.60992 tp=1.61482 range=68.8p
+20261102 07:30:29.518 TRACE:: Log: 2026-09-04 02:00:00 CLOSE tp 1.61482 pnl=134.40
+20261102 07:30:29.640 TRACE:: Log: 2026-09-04 22:55:00 OPEN 1 338000 1.61166 sl=1.60716 tp=1.61206 range=45.6p
+20261102 07:30:29.640 TRACE:: Log: 2026-09-06 04:00:00 CLOSE time 1.61147 pnl=-64.22
+20261102 07:30:29.640 TRACE:: Log: 2026-09-07 22:55:00 OPEN 1 335000 1.60984 sl=1.60534 tp=1.61024 range=39.7p
+20261102 07:30:29.640 TRACE:: Log: 2026-09-08 00:00:00 CLOSE tp 1.61024 pnl=134.00
+20261102 07:30:29.640 TRACE:: Log: 2026-09-08 23:10:00 OPEN 1 333000 1.60876 sl=1.60426 tp=1.60916 range=51.2p
+20261102 07:30:29.640 TRACE:: Log: 2026-09-08 23:25:00 CLOSE tp 1.60916 pnl=133.20
+20261102 07:30:29.690 TRACE:: Log: 2026-09-09 23:05:00 OPEN 1 339000 1.60888 sl=1.60438 tp=1.60928 range=50.7p
+20261102 07:30:29.690 TRACE:: Log: 2026-09-09 23:10:00 CLOSE tp 1.60928 pnl=135.60
+20261102 07:30:29.690 TRACE:: Log: 2026-09-10 22:55:00 OPEN -1 349000 1.62221 sl=1.62671 tp=1.62181 range=120.6p
+20261102 07:30:29.690 TRACE:: Log: 2026-09-10 23:05:00 CLOSE tp 1.62181 pnl=139.60
+20261102 07:30:29.791 TRACE:: Log: 2026-09-14 22:55:00 OPEN 1 353000 1.61759 sl=1.61309 tp=1.61799 range=56.1p
+20261102 07:30:29.791 TRACE:: Log: 2026-09-14 23:15:00 CLOSE tp 1.61799 pnl=141.20
+20261102 07:30:29.791 TRACE:: Log: 2026-09-15 23:00:00 OPEN 1 353000 1.61770 sl=1.61320 tp=1.61810 range=36.2p
+20261102 07:30:29.791 TRACE:: Log: 2026-09-15 23:25:00 CLOSE tp 1.61810 pnl=141.20
+20261102 07:30:29.841 TRACE:: Log: 2026-09-16 23:00:00 OPEN 1 354000 1.61704 sl=1.61254 tp=1.61744 range=45.3p
+20261102 07:30:29.841 TRACE:: Log: 2026-09-16 23:50:00 CLOSE tp 1.61744 pnl=141.60
+20261102 07:30:29.892 TRACE:: Log: 2026-09-17 23:00:00 OPEN 1 350000 1.61312 sl=1.60862 tp=1.61352 range=67.9p
+20261102 07:30:29.892 TRACE:: Log: 2026-09-17 23:20:00 CLOSE tp 1.61352 pnl=140.00
+20261102 07:30:29.942 TRACE:: Log: 2026-09-21 23:00:00 OPEN 1 348000 1.60991 sl=1.60541 tp=1.61031 range=33.8p
+20261102 07:30:29.942 TRACE:: Log: 2026-09-21 23:10:00 CLOSE tp 1.61031 pnl=139.20
+20261102 07:30:29.992 TRACE:: Log: 2026-09-22 22:55:00 OPEN 1 344000 1.60901 sl=1.60451 tp=1.60941 range=65.7p
+20261102 07:30:29.992 TRACE:: Log: 2026-09-23 01:45:00 CLOSE tp 1.60941 pnl=137.60
+20261102 07:30:29.992 TRACE:: Log: 2026-09-23 22:55:00 OPEN -1 346000 1.61681 sl=1.62131 tp=1.61641 range=118.1p
+20261102 07:30:29.992 TRACE:: Log: 2026-09-23 23:00:00 CLOSE tp 1.61641 pnl=138.40
+20261102 07:30:30.042 TRACE:: Log: 2026-09-24 22:55:00 OPEN -1 350000 1.62299 sl=1.62749 tp=1.62259 range=69.5p
+20261102 07:30:30.042 TRACE:: Log: 2026-09-24 23:00:00 CLOSE tp 1.62259 pnl=140.00
+20261102 07:30:30.042 TRACE:: Log: 2026-09-25 23:00:00 OPEN 1 355000 1.62114 sl=1.61664 tp=1.62154 range=52.5p
+20261102 07:30:30.042 TRACE:: Log: 2026-09-27 02:05:00 CLOSE tp 1.62154 pnl=142.00
+20261102 07:30:30.142 TRACE:: Log: 2026-09-28 23:10:00 OPEN 1 357000 1.61655 sl=1.61205 tp=1.61695 range=64.7p
+20261102 07:30:30.143 TRACE:: Log: 2026-09-28 23:15:00 CLOSE tp 1.61695 pnl=142.80
+20261102 07:30:30.193 TRACE:: Log: 2026-09-30 22:55:00 OPEN -1 363000 1.63146 sl=1.63596 tp=1.63106 range=123.9p
+20261102 07:30:30.193 TRACE:: Log: 2026-09-30 23:00:00 CLOSE tp 1.63106 pnl=145.20
+20261102 07:30:30.193 TRACE:: Log: 2026-10-01 22:55:00 OPEN 1 372000 1.62207 sl=1.61757 tp=1.62247 range=114.9p
+20261102 07:30:30.193 TRACE:: Log: 2026-10-01 23:25:00 CLOSE tp 1.62247 pnl=148.80
+20261102 07:30:30.293 TRACE:: Log: 2026-10-05 22:55:00 OPEN 1 375000 1.60938 sl=1.60488 tp=1.60978 range=120.7p
+20261102 07:30:30.293 TRACE:: Log: 2026-10-06 01:00:00 CLOSE tp 1.60978 pnl=150.00
+20261102 07:30:30.293 TRACE:: Log: 2026-10-07 23:10:00 OPEN 1 379000 1.60703 sl=1.60253 tp=1.60743 range=85.1p
+20261102 07:30:30.293 TRACE:: Log: 2026-10-07 23:35:00 CLOSE tp 1.60743 pnl=151.60
+20261102 07:30:30.343 TRACE:: Log: 2026-10-08 22:55:00 OPEN -1 381000 1.61100 sl=1.61550 tp=1.61060 range=47.9p
+20261102 07:30:30.343 TRACE:: Log: 2026-10-08 23:00:00 CLOSE tp 1.61060 pnl=152.40
+20261102 07:30:30.343 TRACE:: Log: 2026-10-09 22:55:00 OPEN 1 383000 1.60314 sl=1.59864 tp=1.60354 range=88.3p
+20261102 07:30:30.343 TRACE:: Log: 2026-10-09 23:00:00 CLOSE tp 1.60354 pnl=153.20
+20261102 07:30:30.394 TRACE:: Log: 2026-10-12 23:00:00 OPEN 1 379000 1.60219 sl=1.59769 tp=1.60259 range=51.3p
+20261102 07:30:30.394 TRACE:: Log: 2026-10-12 23:25:00 CLOSE tp 1.60259 pnl=151.60
+20261102 07:30:30.394 TRACE:: Log: 2026-10-13 23:00:00 OPEN 1 383000 1.60279 sl=1.59829 tp=1.60319 range=48.0p
+20261102 07:30:30.394 TRACE:: Log: 2026-10-13 23:20:00 CLOSE tp 1.60319 pnl=153.20
+20261102 07:30:30.444 TRACE:: Log: 2026-10-15 22:55:00 OPEN -1 387000 1.62106 sl=1.62556 tp=1.62066 range=273.1p
+20261102 07:30:30.444 TRACE:: Log: 2026-10-15 23:00:00 CLOSE tp 1.62066 pnl=154.80
+20261102 07:30:30.544 TRACE:: Log: 2026-10-19 22:55:00 OPEN 1 393000 1.60610 sl=1.60160 tp=1.60650 range=89.0p
+20261102 07:30:30.544 TRACE:: Log: 2026-10-20 00:00:00 CLOSE tp 1.60650 pnl=157.20
+20261102 07:30:30.594 TRACE:: Log: 2026-10-20 22:55:00 OPEN 1 394000 1.60419 sl=1.59969 tp=1.60459 range=61.5p
+20261102 07:30:30.594 TRACE:: Log: 2026-10-20 23:25:00 CLOSE tp 1.60459 pnl=157.60
+20261102 07:30:30.594 TRACE:: Log: 2026-10-21 22:55:00 OPEN 1 392000 1.59811 sl=1.59361 tp=1.59851 range=77.9p
+20261102 07:30:30.594 TRACE:: Log: 2026-10-21 23:50:00 CLOSE tp 1.59851 pnl=156.80
+20261102 07:30:30.645 TRACE:: Log: 2026-10-22 22:55:00 OPEN 1 393000 1.59754 sl=1.59304 tp=1.59794 range=93.3p
+20261102 07:30:30.645 TRACE:: Log: 2026-10-22 23:00:00 CLOSE tp 1.59794 pnl=157.20
+20261102 07:30:30.645 TRACE:: Log: 2026-10-23 22:55:00 OPEN 1 384000 1.59164 sl=1.58714 tp=1.59204 range=100.8p
+20261102 07:30:30.645 TRACE:: Log: 2026-10-23 23:00:00 CLOSE tp 1.59204 pnl=153.60
+20261102 07:30:30.695 TRACE:: Log: 2026-10-26 22:55:00 OPEN 1 385000 1.59247 sl=1.58797 tp=1.59287 range=57.5p
+20261102 07:30:30.695 TRACE:: Log: 2026-10-26 23:40:00 CLOSE tp 1.59287 pnl=154.00
+20261102 07:30:30.733 TRACE:: Synchronizer.GetEnumerator(): Exited thread.
+20261102 07:30:30.734 TRACE:: AlgorithmManager.Run(): Firing On End Of Algorithm...
+20261102 07:30:30.734 TRACE:: Engine.Run(): Exiting Algorithm Manager
+20261102 07:30:30.737 TRACE:: OrderRequestProcessingPool.Dispose(): completed
+20261102 07:30:30.738 TRACE:: StopSafely(): Waiting for 'Isolator Thread' thread to stop...
+20261102 07:30:30.739 TRACE:: FileSystemDataFeed.Exit(): Start. Setting cancellation token...
+20261102 07:30:30.740 TRACE:: FileSystemDataFeed.Exit(): Exit Finished.
+20261102 07:30:30.740 TRACE:: DataMonitor.Exit(): start...
+20261102 07:30:30.740 TRACE:: StopSafely(): Waiting for '' thread to stop...
+20261102 07:30:30.742 TRACE:: DataMonitor.GenerateReport():
+DATA USAGE:: Total data requests 680
+DATA USAGE:: Succeeded data requests 1
+DATA USAGE:: Failed data requests 679
+DATA USAGE:: Failed data requests percentage 100%
+DATA USAGE:: Total universe data requests 0
+DATA USAGE:: Succeeded universe data requests 0
+DATA USAGE:: Failed universe data requests 0
+DATA USAGE:: Failed universe data requests percentage 0%
+20261102 07:30:30.742 TRACE:: DataMonitor.Exit(): end
+20261102 07:30:30.743 TRACE:: BacktestingResultHandler.Exit(): starting...
+20261102 07:30:30.743 TRACE:: BacktestingResultHandler.Exit(): Saving logs...
+20261102 07:30:30.744 TRACE:: StopSafely(): Waiting for 'Result Thread' thread to stop...
+20261102 07:30:30.745 TRACE:: Log: 2026-10-27 22:55:00 OPEN 1 387000 1.58333 sl=1.57883 tp=1.58373 range=111.7p
+20261102 07:30:30.745 TRACE:: Log: 2026-10-28 00:00:00 CLOSE tp 1.58373 pnl=154.80
+20261102 07:30:30.745 TRACE:: Log: 2026-10-29 22:55:00 OPEN -1 384000 1.59082 sl=1.59532 tp=1.59042 range=136.4p
+20261102 07:30:30.745 TRACE:: Log: 2026-10-29 23:00:00 CLOSE tp 1.59042 pnl=153.60
+20261102 07:30:30.745 TRACE:: Log: 2026-10-30 22:55:00 OPEN 1 396000 1.58757 sl=1.58307 tp=1.58797 range=115.9p
+20261102 07:30:30.745 TRACE:: Debug: 2026-10-30 23:00:00 Algorithm Id:(EuraudSessionFade) completed in 16.92 seconds at 10k data points per second. Processing total of 161,878 data points.
+20261102 07:30:30.745 TRACE:: Debug: 2026-10-30 23:00:00 Your log was successfully created and can be retrieved from: /Results/EuraudSessionFade-log.txt
+20261102 07:30:30.745 TRACE:: BacktestingResultHandler.Run(): Ending Thread...
+20261102 07:30:30.878 ERROR:: SubscriptionDataSourceReader.InvalidSource(): File not found: /Lean/Data/equity/usa/daily/spy.zip
+20261102 07:30:31.126 TRACE:: 
+STATISTICS:: Total Orders 731
+STATISTICS:: Average Win 1.02%
+STATISTICS:: Average Loss -2.02%
+STATISTICS:: Compounding Annual Return 43.823%
+STATISTICS:: Drawdown 39.700%
+STATISTICS:: Expectancy 0.111
+STATISTICS:: Start Equity 10000
+STATISTICS:: End Equity 19445.85
+STATISTICS:: Net Profit 94.459%
+STATISTICS:: Sharpe Ratio 1.073
+STATISTICS:: Sortino Ratio 0.763
+STATISTICS:: Probabilistic Sharpe Ratio 44.924%
+STATISTICS:: Loss Rate 26%
+STATISTICS:: Win Rate 74%
+STATISTICS:: Profit-Loss Ratio 0.51
+STATISTICS:: Alpha 0
+STATISTICS:: Beta 0
+STATISTICS:: Annual Standard Deviation 0.327
+STATISTICS:: Annual Variance 0.107
+STATISTICS:: Information Ratio 1.103
+STATISTICS:: Tracking Error 0.327
+STATISTICS:: Treynor Ratio 0
+STATISTICS:: Total Fees $2558.50
+STATISTICS:: Estimated Strategy Capacity $0
+STATISTICS:: Lowest Capacity Asset EURAUD.EuraudM5Bar 2S
+STATISTICS:: Portfolio Turnover 3719.28%
+STATISTICS:: Drawdown Recovery 153
+STATISTICS:: OrderListHash 02eb8b6cf406ad0c9919a4e6c3a9e1f5
+20261102 07:30:31.126 TRACE:: BacktestingResultHandler.SendAnalysisResult(): Processed final packet
+20261102 07:30:31.126 TRACE:: Engine.Run(): Disconnecting from brokerage...
+20261102 07:30:31.126 TRACE:: Engine.Run(): Disposing of setup handler...
+20261102 07:30:31.126 TRACE:: Engine.Main(): Analysis Completed and Results Posted.
+Engine.Main(): Analysis Complete.
+Engine.Main(): Press any key to continue.
+20261102 07:30:31.131 TRACE:: Engine.Main(): Packet removed from queue: EuraudSessionFade
+20261102 07:30:31.132 TRACE:: LeanEngineSystemHandlers.Dispose(): start...
+20261102 07:30:31.132 TRACE:: LeanEngineSystemHandlers.Dispose(): Disposed of system handlers.
+20261102 07:30:31.133 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): start...
+20261102 07:30:31.133 TRACE:: LocalObjectStore.Dispose(): start...
+20261102 07:30:31.133 TRACE:: LocalObjectStore.Dispose(): end
+20261102 07:30:31.133 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): Disposed of algorithm handlers.
+20261102 07:30:31.133 TRACE:: StopSafely(): Waiting for 'CpuPerformance' thread to stop...
+20261102 07:30:31.134 TRACE:: PythonInitializer.Shutdown(): start
+20261102 07:30:31.134 TRACE:: PythonInitializer.Shutdown(): calling engine shutdown...
+20261102 07:30:37.276 TRACE:: PythonInitializer.Shutdown(): ended
+20261102 07:30:37.276 TRACE:: Program.Main(): Exiting Lean...
