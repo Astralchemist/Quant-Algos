@@ -72,7 +72,7 @@ Each edge with enough trades gets the same 101-metric battery: LEAN's own statis
 | Probability of backtest overfitting (CSCV) | median 0.02, worst 0.77 |
 | Max drawdown | median 24.5% |
 
-The 5 that clear the deflated Sharpe are the most useful lesson here. Four are **vendor track records** that were picked from a screen because they already looked good. The fifth is an **in-sample search candidate**. All five still died, from grid and martingale tail risk, from costs, or from decay. A Sharpe ratio, even a deflated one, cannot see those risks.
+The 5 that clear the deflated Sharpe are the most useful lesson here. Four are **vendor track records** that were picked from a screen because they already looked good. The fifth is an **in-sample search candidate** whose own random-direction twin scored almost as well (t 8.23 against 8.62). All five still died: the vendors from grid and martingale tail risk, costs or decay, and the candidate because its edge had no direction. A Sharpe ratio, even a deflated one, cannot see those risks.
 
 ## How every edge is tested
 
