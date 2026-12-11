@@ -1,0 +1,6 @@
+CANDIDATE G AUDCAD cfg (20.056174891994928, 2.434083684674674, 3.0, 0.08941089801059852, 12.598276173319364, 0.0, 288.0)  (search: t 8.62, n 267, N tested 20,000, bar 8.23)
+  AUDCAD: 2026 trades   21  mean R -0.028
+
+2026 HOLDOUT: trades 21  mean R/trade -0.0276  t -0.57
+  by month R: 01:-0.9  02:+0.0  04:+0.0  05:+0.1  06:+0.1  07:+0.0  08:+0.1  09:+0.0  10:+0.1
+VERDICT: INCONCLUSIVE (n < 30)

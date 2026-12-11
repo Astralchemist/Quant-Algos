@@ -1,0 +1,9 @@
+GBPCAD  all n= 847 sumR=   -45.4 | 2025: n=52 sumR=22.7 win=0.50 | 2026H1: n=25 sumR=-5.3 win=0.36 | 2026H2: n=17 sumR=-2.7 win=0.35
+EURAUD  all n=1449 sumR=    43.2 | 2025: n=59 sumR=7.4 win=0.42 | 2026H1: n=26 sumR=5.9 win=0.46 | 2026H2: n=20 sumR=-8.6 win=0.30
+USDCAD  all n=1242 sumR=    23.4 | 2025: n=63 sumR=5.9 win=0.43 | 2026H1: n=33 sumR=22.7 win=0.58 | 2026H2: n=18 sumR=-13.3 win=0.22
+EURCAD  all n= 789 sumR=   -25.6 | 2025: n=56 sumR=-6.1 win=0.38 | 2026H1: n=27 sumR=-4.3 win=0.33 | 2026H2: n=24 sumR=-6.2 win=0.33
+AUDCAD  all n=1128 sumR=    44.2 | 2025: n=69 sumR=18.4 win=0.48 | 2026H1: n=29 sumR=-0.9 win=0.41 | 2026H2: n=28 sumR=-15.3 win=0.29
+XAUUSD  all n= 789 sumR=   -45.2 | 2025: n=103 sumR=-11.7 win=0.35 | 2026H1: n=43 sumR=11.1 win=0.44 | 2026H2: n=40 sumR=27.5 win=0.55
+EURGBP  EXTRA n=  27 sumR=     4.2 meanR=0.156 win=0.44
+EURUSD  EXTRA n=  50 sumR=    -2.5 meanR=-0.049 win=0.38
+NZDCAD  EXTRA n=  53 sumR=    -8.8 meanR=-0.166 win=0.40

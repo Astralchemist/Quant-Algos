@@ -1,0 +1,105 @@
+{
+  "sample_trades": 600,
+  "win_rate": 0.7033,
+  "avg_win_pips": 3.6,
+  "median_win_pips": 3.5,
+  "p95_win_pips": 6.8,
+  "avg_loss_pips": -6.0,
+  "median_loss_pips": -3.9,
+  "worst_loss_pips": -43.9,
+  "max_concurrent": 4,
+  "median_hold_min": 43.0,
+  "p95_hold_min": 198.0,
+  "entry_hours": [
+    [
+      23,
+      479
+    ],
+    [
+      22,
+      102
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "symbols": [
+    [
+      "EURAUD",
+      428
+    ],
+    [
+      "AUDCAD",
+      172
+    ]
+  ],
+  "sides": {
+    "Sell": 327,
+    "Buy": 273
+  },
+  "lots": [
+    [
+      2.4,
+      129
+    ],
+    [
+      2.7,
+      115
+    ],
+    [
+      2.6,
+      82
+    ],
+    [
+      2.45,
+      62
+    ],
+    [
+      3.0,
+      58
+    ],
+    [
+      2.55,
+      54
+    ],
+    [
+      3.1,
+      30
+    ],
+    [
+      2.8,
+      29
+    ]
+  ],
+  "basket_sizes": [
+    [
+      1,
+      593
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "basket_net_pips_median": 2.5,
+  "basket_win_rate": 0.71,
+  "grid_step_pips_median": 3.5,
+  "grid_step_samples": 4
+}

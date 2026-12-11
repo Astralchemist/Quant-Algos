@@ -10,8 +10,8 @@ Each strategy is self-contained, documented, and deployable. Grab a folder, run 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/arbiterlabs.git
-cd arbiterlabs
+git clone https://github.com/Astralchemist/Quant-Algos.git
+cd Quant-Algos
 
 # Install base dependencies
 pip install -r requirements-base.txt
@@ -129,10 +129,14 @@ python backtest.py
 
 ---
 
+### 📉 Failed Edges
+92 edges we tested at real retail costs that did not survive, each with its numbers, failure mode, evidence and a 3D chart. Cross-checked on three engines: our simulators, QuantConnect LEAN, and LEAN-V (custom-made model), our own Rust variant of LEAN. [Browse the index](failed_edges/README.md) · [failure codes](docs/FAILURE_MODES.md)
+
 ## 📖 Documentation
 
 - [Strategy Development Guide](docs/STRATEGY_GUIDE.md)
 - [Mathematical Foundations](docs/MATHEMATICAL_FOUNDATIONS.md)
+- [Failure Modes](docs/FAILURE_MODES.md)
 - [Backtesting Best Practices](docs/BACKTESTING_BEST_PRACTICES.md)
 - [Deployment Guide](docs/DEPLOYMENT.md)
 
@@ -184,8 +188,8 @@ If you find this project useful, please consider giving it a star! ⭐
 
 ## 📬 Contact
 
-- GitHub Issues: [Report bugs or request features](https://github.com/yourusername/arbiterlabs/issues)
-- Discussions: [Join the community](https://github.com/yourusername/arbiterlabs/discussions)
+- GitHub Issues: [Report bugs or request features](https://github.com/Astralchemist/Quant-Algos/issues)
+- Discussions: [Join the community](https://github.com/Astralchemist/Quant-Algos/discussions)
 
 ---
 
