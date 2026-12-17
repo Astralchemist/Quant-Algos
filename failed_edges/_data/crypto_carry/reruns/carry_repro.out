@@ -1,0 +1,860 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected ~/failed-edges/.venv, got ~/failed-edges/reruns/crypto_carry/../../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ~/failed-edges/.venv, got ~/failed-edges/reruns/crypto_carry/../../.venv
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+~/failed-edges/reruns/crypto_carry/carry.py:29: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  r = pd.concat({k: coin(df, fees, None if switches is None else switches[k]) for k, df in D.items()}, axis=1)
+~/failed-edges/reruns/crypto_carry/carry.py:30: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  daily = r.where(r.notna()).mean(1) / CAP
+=== PRE-REGISTERED crypto funding carry (PREREGISTERED_carry.md) ===
+  ADAUSDT   2020-02-01 .. 2026-10-31  days 2464
+  AVAXUSDT  2020-09-24 .. 2026-10-31  days 2228
+  BNBUSDT   2020-02-11 .. 2026-10-31  days 2454
+  BTCUSDT   2020-01-02 .. 2026-10-31  days 2494
+  DOGEUSDT  2020-07-11 .. 2026-10-31  days 2303
+  DOTUSDT   2020-08-23 .. 2026-10-31  days 2260
+  ETHUSDT   2020-01-02 .. 2026-10-31  days 2494
+  LINKUSDT  2020-01-18 .. 2026-10-31  days 2478
+  LTCUSDT   2020-01-10 .. 2026-10-31  days 2481
+  SOLUSDT   2020-09-15 .. 2026-10-31  days 2232
+  XRPUSDT   2020-01-07 .. 2026-10-31  days 2484
+
+A always-on, PRIOR fees: +6.55%/yr on capital  NW t +4.08  halves +9.16 / +3.80 %/yr  worst day -2.73%  maxDD 4.84%
+   by year %: 2020:+11.0  2021:+24.1  2022:-4.3  2023:+3.7  2024:+7.7  2025:+1.9  2026:+0.8
+A always-on, no fees  : +6.58%/yr on capital  NW t +4.09  halves +9.23 / +3.80 %/yr  worst day -2.73%  maxDD 4.84%
+   by year %: 2020:+11.3  2021:+24.1  2022:-4.3  2023:+3.7  2024:+7.7  2025:+1.9  2026:+0.8
+
+B switched, PRIOR fees: +6.92%/yr on capital  NW t +4.63  halves +10.56 / +3.09 %/yr  worst day -0.59%  maxDD 1.40%
+   by year %: 2020:+11.6  2021:+24.0  2022:-0.0  2023:+3.9  2024:+7.6  2025:+0.7  2026:-0.3
+B switched, no fees   : +8.18%/yr on capital  NW t +5.67  halves +11.76 / +4.41 %/yr  worst day -0.59%  maxDD 0.59%
+   by year %: 2020:+12.8  2021:+24.8  2022:+1.8  2023:+4.8  2024:+8.2  2025:+2.3  2026:+1.4
+   B share of days on: ADA:0.81  AVAX:0.68  BNB:0.47  BTC:0.90  DOGE:0.89  DOT:0.64  ETH:0.90  LINK:0.91  LTC:0.92  SOL:0.72  XRP:0.81
+
+per coin, A, PRIOR fees, %/yr on capital:
+   ADAUSDT   +8.72  funding part +8.90  basis part -0.14
+   AVAXUSDT  +4.43  funding part +4.63  basis part -0.28
+   BNBUSDT   -0.24  funding part -0.04  basis part -0.07
+   BTCUSDT   +7.66  funding part +7.76  basis part -0.09
+   DOGEUSDT  +8.25  funding part +8.21  basis part +0.04
+   DOTUSDT   +4.91  funding part +5.12  basis part -0.11
+   ETHUSDT   +8.96  funding part +9.14  basis part -0.17
+   LINKUSDT  +8.94  funding part +9.04  basis part -0.06
+   LTCUSDT   +9.60  funding part +9.79  basis part -0.17
+   SOLUSDT   -1.70  funding part +0.17  basis part -1.86
+   XRPUSDT   +9.30  funding part +9.59  basis part -0.23
+
+B timing null (200 shifts): median +4.26, 95th pct +4.84 %/yr -> B BEATS the null
+
+A: P1 mean>0 & t>2 PASS | P2 both halves >0 PASS | P3 worst day > -5% PASS  => PASS
+reported: A >= 5%/yr on capital? yes
+[heavy.py] slots=1 rc=0 wall=17.8s cmd=../../.venv/bin/python carry.py

@@ -1,0 +1,18 @@
+[heavy.py] slots=1 rc=0 wall=44.5s cmd=./run_repro.sh
+validate GBPCAD: orig n=883 mean R=+0.06286  gsim n=883 mean R=+0.06286 same entries=True max|dR|=2.64e-14
+validate EURCAD: orig n=790 mean R=+0.06175  gsim n=790 mean R=+0.06175 same entries=True max|dR|=2.35e-14
+validate AUDCAD: orig n=739 mean R=+0.08054  gsim n=739 mean R=+0.08054 same entries=True max|dR|=2.40e-14
+selected 2011-2025: n=2297 mean R=+0.0620 (ledger pre-2026 subset of results/true_r_trades.csv: n=2297, +0.0620; ledger headline 2011-2026-10: n=2419 +0.067)
+timing null (200 circular shifts): median -0.0326 p95 -0.0193
+mrz+mrz2 done 1320 45s
+existing variants done 1871 59s
+lhs 0 67s
+lhs 250 84s
+lhs 750 96s
+lhs 1000 102s
+lhs 1250 108s
+LHS: 1500 sampled of full space 4,180,377,600
+PBO existing mrz/mrz2 grid (1320 cfgs): 0.248; all 3489 variants: 0.000
+battery net Sharpe 0.6890380521522508 DSR 2.2326517849885746e-29 PBO(all) 0.0 maxDD% -5.916316112233977
+done 143s
+[heavy.py] slots=1 rc=0 wall=146.1s cmd=~/failed-edges/.venv/bin/python run_wmr.py

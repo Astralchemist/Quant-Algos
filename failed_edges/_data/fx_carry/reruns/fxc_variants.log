@@ -1,0 +1,292 @@
+fxc 1 0.0 20 W voltarget 5s
+fxc 1 0.0 20 W fixed1x 5s
+fxc 1 0.0 20 M voltarget 6s
+fxc 1 0.0 20 M fixed1x 6s
+fxc 1 0.0 60 W voltarget 7s
+fxc 1 0.0 60 W fixed1x 7s
+fxc 1 0.0 60 M voltarget 8s
+fxc 1 0.0 60 M fixed1x 9s
+fxc 1 0.0 120 W voltarget 9s
+fxc 1 0.0 120 W fixed1x 10s
+fxc 1 0.0 120 M voltarget 10s
+fxc 1 0.0 120 M fixed1x 11s
+fxc 1 0.25 20 W voltarget 11s
+fxc 1 0.25 20 W fixed1x 12s
+fxc 1 0.25 20 M voltarget 12s
+fxc 1 0.25 20 M fixed1x 13s
+fxc 1 0.25 60 W voltarget 13s
+fxc 1 0.25 60 W fixed1x 14s
+fxc 1 0.25 60 M voltarget 14s
+fxc 1 0.25 60 M fixed1x 15s
+fxc 1 0.25 120 W voltarget 16s
+fxc 1 0.25 120 W fixed1x 16s
+fxc 1 0.25 120 M voltarget 17s
+fxc 1 0.25 120 M fixed1x 17s
+fxc 1 0.5 20 W voltarget 18s
+fxc 1 0.5 20 W fixed1x 18s
+fxc 1 0.5 20 M voltarget 19s
+fxc 1 0.5 20 M fixed1x 19s
+fxc 1 0.5 60 W voltarget 20s
+fxc 1 0.5 60 W fixed1x 20s
+fxc 1 0.5 60 M voltarget 21s
+fxc 1 0.5 60 M fixed1x 22s
+fxc 1 0.5 120 W voltarget 22s
+fxc 1 0.5 120 W fixed1x 23s
+fxc 1 0.5 120 M voltarget 23s
+fxc 1 0.5 120 M fixed1x 24s
+fxc 1 1.0 20 W voltarget 24s
+fxc 1 1.0 20 W fixed1x 25s
+fxc 1 1.0 20 M voltarget 25s
+fxc 1 1.0 20 M fixed1x 26s
+fxc 1 1.0 60 W voltarget 26s
+fxc 1 1.0 60 W fixed1x 27s
+fxc 1 1.0 60 M voltarget 27s
+fxc 1 1.0 60 M fixed1x 28s
+fxc 1 1.0 120 W voltarget 28s
+fxc 1 1.0 120 W fixed1x 29s
+fxc 1 1.0 120 M voltarget 30s
+fxc 1 1.0 120 M fixed1x 30s
+fxc 2 0.0 20 W voltarget 31s
+fxc 2 0.0 20 W fixed1x 31s
+fxc 2 0.0 20 M voltarget 32s
+fxc 2 0.0 20 M fixed1x 32s
+fxc 2 0.0 60 W voltarget 33s
+fxc 2 0.0 60 W fixed1x 33s
+fxc 2 0.0 60 M voltarget 34s
+fxc 2 0.0 60 M fixed1x 34s
+fxc 2 0.0 120 W voltarget 35s
+fxc 2 0.0 120 W fixed1x 36s
+fxc 2 0.0 120 M voltarget 36s
+fxc 2 0.0 120 M fixed1x 37s
+fxc 2 0.25 20 W voltarget 37s
+fxc 2 0.25 20 W fixed1x 38s
+fxc 2 0.25 20 M voltarget 38s
+fxc 2 0.25 20 M fixed1x 39s
+fxc 2 0.25 60 W voltarget 39s
+fxc 2 0.25 60 W fixed1x 40s
+fxc 2 0.25 60 M voltarget 40s
+fxc 2 0.25 60 M fixed1x 41s
+fxc 2 0.25 120 W voltarget 41s
+fxc 2 0.25 120 W fixed1x 42s
+fxc 2 0.25 120 M voltarget 42s
+fxc 2 0.25 120 M fixed1x 43s
+fxc 2 0.5 20 W voltarget 44s
+fxc 2 0.5 20 W fixed1x 44s
+fxc 2 0.5 20 M voltarget 45s
+fxc 2 0.5 20 M fixed1x 45s
+fxc 2 0.5 60 W voltarget 46s
+fxc 2 0.5 60 W fixed1x 46s
+fxc 2 0.5 60 M voltarget 47s
+fxc 2 0.5 60 M fixed1x 47s
+fxc 2 0.5 120 W voltarget 48s
+fxc 2 0.5 120 W fixed1x 48s
+fxc 2 0.5 120 M voltarget 49s
+fxc 2 0.5 120 M fixed1x 49s
+fxc 2 1.0 20 W voltarget 50s
+fxc 2 1.0 20 W fixed1x 50s
+fxc 2 1.0 20 M voltarget 51s
+fxc 2 1.0 20 M fixed1x 52s
+fxc 2 1.0 60 W voltarget 52s
+fxc 2 1.0 60 W fixed1x 53s
+fxc 2 1.0 60 M voltarget 53s
+fxc 2 1.0 60 M fixed1x 54s
+fxc 2 1.0 120 W voltarget 54s
+fxc 2 1.0 120 W fixed1x 55s
+fxc 2 1.0 120 M voltarget 55s
+fxc 2 1.0 120 M fixed1x 56s
+fxc 3 0.0 20 W voltarget 56s
+fxc 3 0.0 20 W fixed1x 57s
+fxc 3 0.0 20 M voltarget 57s
+fxc 3 0.0 20 M fixed1x 58s
+fxc 3 0.0 60 W voltarget 59s
+fxc 3 0.0 60 W fixed1x 59s
+fxc 3 0.0 60 M voltarget 59s
+fxc 3 0.0 60 M fixed1x 60s
+fxc 3 0.0 120 W voltarget 61s
+fxc 3 0.0 120 W fixed1x 61s
+fxc 3 0.0 120 M voltarget 62s
+fxc 3 0.0 120 M fixed1x 62s
+fxc 3 0.25 20 W voltarget 63s
+fxc 3 0.25 20 W fixed1x 63s
+fxc 3 0.25 20 M voltarget 64s
+fxc 3 0.25 20 M fixed1x 64s
+fxc 3 0.25 60 W voltarget 65s
+fxc 3 0.25 60 W fixed1x 65s
+fxc 3 0.25 60 M voltarget 66s
+fxc 3 0.25 60 M fixed1x 66s
+fxc 3 0.25 120 W voltarget 67s
+fxc 3 0.25 120 W fixed1x 68s
+fxc 3 0.25 120 M voltarget 68s
+fxc 3 0.25 120 M fixed1x 69s
+fxc 3 0.5 20 W voltarget 69s
+fxc 3 0.5 20 W fixed1x 70s
+fxc 3 0.5 20 M voltarget 70s
+fxc 3 0.5 20 M fixed1x 71s
+fxc 3 0.5 60 W voltarget 71s
+fxc 3 0.5 60 W fixed1x 72s
+fxc 3 0.5 60 M voltarget 72s
+fxc 3 0.5 60 M fixed1x 73s
+fxc 3 0.5 120 W voltarget 74s
+fxc 3 0.5 120 W fixed1x 74s
+fxc 3 0.5 120 M voltarget 75s
+fxc 3 0.5 120 M fixed1x 75s
+fxc 3 1.0 20 W voltarget 76s
+fxc 3 1.0 20 W fixed1x 76s
+fxc 3 1.0 20 M voltarget 77s
+fxc 3 1.0 20 M fixed1x 77s
+fxc 3 1.0 60 W voltarget 78s
+fxc 3 1.0 60 W fixed1x 79s
+fxc 3 1.0 60 M voltarget 79s
+fxc 3 1.0 60 M fixed1x 80s
+fxc 3 1.0 120 W voltarget 80s
+fxc 3 1.0 120 W fixed1x 81s
+fxc 3 1.0 120 M voltarget 81s
+fxc 3 1.0 120 M fixed1x 82s
+FXC sharpe 0.0038205455428673473 dsr 0.14025274467382243 pbo 0.7718725718725719 dd -14.686868188779467
+idx 21-63-252 20 W voltarget 140s
+idx 21-63-252 20 W fixed1x 140s
+idx 21-63-252 20 D voltarget 141s
+idx 21-63-252 20 D fixed1x 141s
+idx 21-63-252 20 M voltarget 141s
+idx 21-63-252 20 M fixed1x 142s
+idx 21-63-252 60 W voltarget 142s
+idx 21-63-252 60 W fixed1x 142s
+idx 21-63-252 60 D voltarget 143s
+idx 21-63-252 60 D fixed1x 143s
+idx 21-63-252 60 M voltarget 143s
+idx 21-63-252 60 M fixed1x 144s
+idx 21-63-252 120 W voltarget 144s
+idx 21-63-252 120 W fixed1x 144s
+idx 21-63-252 120 D voltarget 145s
+idx 21-63-252 120 D fixed1x 145s
+idx 21-63-252 120 M voltarget 145s
+idx 21-63-252 120 M fixed1x 146s
+idx 21 20 W voltarget 146s
+idx 21 20 W fixed1x 146s
+idx 21 20 D voltarget 147s
+idx 21 20 D fixed1x 147s
+idx 21 20 M voltarget 147s
+idx 21 20 M fixed1x 148s
+idx 21 60 W voltarget 148s
+idx 21 60 W fixed1x 148s
+idx 21 60 D voltarget 149s
+idx 21 60 D fixed1x 149s
+idx 21 60 M voltarget 150s
+idx 21 60 M fixed1x 150s
+idx 21 120 W voltarget 150s
+idx 21 120 W fixed1x 151s
+idx 21 120 D voltarget 151s
+idx 21 120 D fixed1x 151s
+idx 21 120 M voltarget 152s
+idx 21 120 M fixed1x 152s
+idx 63 20 W voltarget 152s
+idx 63 20 W fixed1x 153s
+idx 63 20 D voltarget 153s
+idx 63 20 D fixed1x 154s
+idx 63 20 M voltarget 154s
+idx 63 20 M fixed1x 154s
+idx 63 60 W voltarget 155s
+idx 63 60 W fixed1x 155s
+idx 63 60 D voltarget 155s
+idx 63 60 D fixed1x 156s
+idx 63 60 M voltarget 156s
+idx 63 60 M fixed1x 156s
+idx 63 120 W voltarget 157s
+idx 63 120 W fixed1x 157s
+idx 63 120 D voltarget 157s
+idx 63 120 D fixed1x 158s
+idx 63 120 M voltarget 158s
+idx 63 120 M fixed1x 158s
+idx 126 20 W voltarget 159s
+idx 126 20 W fixed1x 159s
+idx 126 20 D voltarget 159s
+idx 126 20 D fixed1x 160s
+idx 126 20 M voltarget 160s
+idx 126 20 M fixed1x 160s
+idx 126 60 W voltarget 161s
+idx 126 60 W fixed1x 161s
+idx 126 60 D voltarget 161s
+idx 126 60 D fixed1x 162s
+idx 126 60 M voltarget 162s
+idx 126 60 M fixed1x 162s
+idx 126 120 W voltarget 163s
+idx 126 120 W fixed1x 163s
+idx 126 120 D voltarget 163s
+idx 126 120 D fixed1x 164s
+idx 126 120 M voltarget 164s
+idx 126 120 M fixed1x 164s
+idx 252 20 W voltarget 165s
+idx 252 20 W fixed1x 165s
+idx 252 20 D voltarget 166s
+idx 252 20 D fixed1x 166s
+idx 252 20 M voltarget 166s
+idx 252 20 M fixed1x 167s
+idx 252 60 W voltarget 167s
+idx 252 60 W fixed1x 167s
+idx 252 60 D voltarget 167s
+idx 252 60 D fixed1x 168s
+idx 252 60 M voltarget 168s
+idx 252 60 M fixed1x 169s
+idx 252 120 W voltarget 169s
+idx 252 120 W fixed1x 170s
+idx 252 120 D voltarget 170s
+idx 252 120 D fixed1x 170s
+idx 252 120 M voltarget 171s
+idx 252 120 M fixed1x 171s
+idx 63-252 20 W voltarget 172s
+idx 63-252 20 W fixed1x 172s
+idx 63-252 20 D voltarget 173s
+idx 63-252 20 D fixed1x 173s
+idx 63-252 20 M voltarget 173s
+idx 63-252 20 M fixed1x 174s
+idx 63-252 60 W voltarget 174s
+idx 63-252 60 W fixed1x 175s
+idx 63-252 60 D voltarget 175s
+idx 63-252 60 D fixed1x 176s
+idx 63-252 60 M voltarget 176s
+idx 63-252 60 M fixed1x 176s
+idx 63-252 120 W voltarget 177s
+idx 63-252 120 W fixed1x 177s
+idx 63-252 120 D voltarget 177s
+idx 63-252 120 D fixed1x 178s
+idx 63-252 120 M voltarget 178s
+idx 63-252 120 M fixed1x 178s
+idx 10-21-63 20 W voltarget 179s
+idx 10-21-63 20 W fixed1x 179s
+idx 10-21-63 20 D voltarget 179s
+idx 10-21-63 20 D fixed1x 180s
+idx 10-21-63 20 M voltarget 180s
+idx 10-21-63 20 M fixed1x 181s
+idx 10-21-63 60 W voltarget 181s
+idx 10-21-63 60 W fixed1x 181s
+idx 10-21-63 60 D voltarget 182s
+idx 10-21-63 60 D fixed1x 182s
+idx 10-21-63 60 M voltarget 182s
+idx 10-21-63 60 M fixed1x 183s
+idx 10-21-63 120 W voltarget 183s
+idx 10-21-63 120 W fixed1x 184s
+idx 10-21-63 120 D voltarget 184s
+idx 10-21-63 120 D fixed1x 184s
+idx 10-21-63 120 M voltarget 185s
+idx 10-21-63 120 M fixed1x 185s
+idx 21-63-126-252 20 W voltarget 185s
+idx 21-63-126-252 20 W fixed1x 186s
+idx 21-63-126-252 20 D voltarget 186s
+idx 21-63-126-252 20 D fixed1x 186s
+idx 21-63-126-252 20 M voltarget 187s
+idx 21-63-126-252 20 M fixed1x 187s
+idx 21-63-126-252 60 W voltarget 188s
+idx 21-63-126-252 60 W fixed1x 188s
+idx 21-63-126-252 60 D voltarget 188s
+idx 21-63-126-252 60 D fixed1x 189s
+idx 21-63-126-252 60 M voltarget 189s
+idx 21-63-126-252 60 M fixed1x 189s
+idx 21-63-126-252 120 W voltarget 190s
+idx 21-63-126-252 120 W fixed1x 190s
+idx 21-63-126-252 120 D voltarget 191s
+idx 21-63-126-252 120 D fixed1x 191s
+idx 21-63-126-252 120 M voltarget 191s
+idx 21-63-126-252 120 M fixed1x 192s
+IDX sharpe 0.2745917404357776 dsr 0.011319413280019144 pbo 0.5400932400932401 dd -15.234394812537932
+done 1728 5184 221s
+[heavy.py] slots=1 rc=0 wall=223.9s cmd=~/failed-edges/.venv/bin/python fxc_variants.py

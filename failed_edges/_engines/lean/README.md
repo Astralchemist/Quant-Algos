@@ -45,7 +45,7 @@ They depend on the risk per trade, which differs between strategies. Mean R per 
 - **Where this changes the answer:** the 02:00 fade. Its edge (+0.05 to +0.06 R) is smaller than the stop overshoot. Only an M5 or M1 replay can say which bound is closer to real fills.
 - Everywhere else the sign does not change. Losing rules lose more in LEAN.
 
-OtheVendor-F8s checked: entry at the signal bar's close quote vs the next open, bid/ask vs mid stop triggers, spread model, commission, swap, sizing, server-time alignment and look-ahead.
+Other factors checked: entry at the signal bar's close quote vs the next open, bid/ask vs mid stop triggers, spread model, commission, swap, sizing, server-time alignment and look-ahead.
 None changes a sign. The rollover spread at 00:00 server matters only for entries decided on that bar (fade `hour1`, see `fade-0200/COMPARE.md`).
 
 ## What could not be ported

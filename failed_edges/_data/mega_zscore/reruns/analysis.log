@@ -1,0 +1,4 @@
+[mega_zscore] configs real 61236 null 61236; frozen-rule survivors real 0 null 0; best disc t real +1.93 null +1.58
+selected {'L': 336.0, 'ez': 3.0, 'xz': 0.0, 'sl': 2.0, 'hold': 168.0, 'be': 1.0, 'tp': 2.0, 'gate': 1.0, 'dir': 1.0} disc t 0.4340391756651985
+PBO prior 0.000 data 0.000 (12870 combos)  57s
+[heavy.py] slots=1 rc=-9 wall=92.9s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_zscore

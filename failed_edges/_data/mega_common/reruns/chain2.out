@@ -1,0 +1,7 @@
+[heavy.py] slots=1 rc=0 wall=524.1s cmd=~/failed-edges/.venv/bin/python extend_variants.py mega_grid 10000
+[heavy.py] slots=1 rc=0 wall=54.5s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_grid
+[heavy.py] slots=1 rc=0 wall=377.9s cmd=~/failed-edges/.venv/bin/python extend_variants.py mega_zscore 10000
+[heavy.py] slots=1 rc=-9 wall=92.9s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_zscore
+[heavy.py] slots=1 rc=0 wall=381.4s cmd=~/failed-edges/.venv/bin/python extend_variants.py mega_zscore_sweep2 10000
+[heavy.py] slots=1 rc=0 wall=89.5s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_zscore_sweep2
+CHAIN2_DONE Thu Nov 12 14:03:26 UTC 2026

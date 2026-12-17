@@ -58,6 +58,13 @@ It is a night-session mean-reversion scalp. It comes from the Vendor-F1-EURAUD v
 ## What would revive it
 A clearly lower all-in cost (commission + swap well under 1 pip) on a venue with the same night spreads. Or a pre-registered filter that cuts stop-outs, passed on fresh data. DK-002 and DK-003 tried both and failed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_night_fade`](../../../failed_edges/_data/duka_night_fade/): [reruns](../../../failed_edges/_data/duka_night_fade/reruns/), [models3d](../../../failed_edges/_data/duka_night_fade/models3d/)
+- [`duka_night_fade_books`](../../../failed_edges/_data/duka_night_fade_books/): [metrics](../../../failed_edges/_data/duka_night_fade_books/metrics/)
+
 ## Evidence
 - ~/duka/full_test.out, ~/duka/diagnosis.csv, ~/duka/candle_results.csv (stress run), ~/duka/sim_candles.py, ~/duka/diagnose_years.py, ~/duka/RUNS.md §3 and §11
 - copies: evidence/DK-001/full_test.out, evidence/DK-001/diagnosis.csv, evidence/DK-001/candle_results.csv

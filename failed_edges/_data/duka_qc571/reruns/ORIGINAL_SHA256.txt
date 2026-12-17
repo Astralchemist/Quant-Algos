@@ -1,0 +1,4 @@
+7a0a981cc49593bc5b825b1ded3e92ddecdd239c6ec83e92f8c61fdf896d6243  ~/duka/strategy_kit.py
+2f9eb9af4aadbd1ccd793d442b9f7e08498c977586709f543c51bb08ef8f4ca2  ~/duka/kit_explore_571.py
+aea877c5480c5ddfd9fdacad17ef5b7e941eeef146fb094be9c015f3e10c9373  ~/duka/kit_null_571.py
+ded8bb55b143dfec3576fa8b26b27382b70a2d3fb47ad0c1aa89ae37583f7aaf  ~/duka/sim_571.py

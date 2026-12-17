@@ -1,0 +1,8 @@
+cost 0.0 6.906565427780151
+cost 0.5 8.069294929504395
+cost 1.0 9.064059495925903
+cost 1.5 10.3079833984375
+cost 2.0 11.577162504196167
+cost 3.0 12.882726907730103
+combo done {'base': 0.0, 'stress': 0.0} 14.80195927619934
+[heavy.py] slots=1 rc=0 wall=17.1s cmd=~/failed-edges/.venv/bin/python misc_analysis.py combo

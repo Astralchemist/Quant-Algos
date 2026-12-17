@@ -73,6 +73,12 @@ No signal beyond the market. The market's log loss is far lower than the model's
 ## What would revive it
 Nothing for this rule; it was dropped, not tuned (`RUNS.md: line 41`). A new forecast would need its own pre-registration and to beat the market's log loss first.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_forecast`](../../../failed_edges/_data/kalshi_forecast/): [metrics](../../../failed_edges/_data/kalshi_forecast/metrics/), [reruns](../../../failed_edges/_data/kalshi_forecast/reruns/), [models3d](../../../failed_edges/_data/kalshi_forecast/models3d/)
+
 ## Evidence
 - ~/kalshi/forecast/PREREGISTERED_forecast_vs_market.md, compare.py, prereg.sha256
 - ~/kalshi/04-raw-outputs/forecast_vs_market_20261109_1317.txt

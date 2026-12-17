@@ -1,0 +1,125 @@
+20261112 14:27:20.760 TRACE:: Using ~/failed-edges/lean/mr-weekly/variants/s3_L168_z2.5_h72/config.json as configuration file
+20261112 14:27:20.898 TRACE:: Composer(): Loading Assemblies from ~/lean-engine/Lean/Launcher/bin/Release/
+20261112 14:27:23.466 TRACE:: Python for .NET Assembly: Python.Runtime, Version=2.0.69.0, Culture=neutral, PublicKeyToken=5000fea6cba702dd
+20261112 14:27:24.899 TRACE:: Engine.Main(): LEAN ALGORITHMIC TRADING ENGINE v2.5.0.0 Mode: RELEASE (64bit) Host: the research server
+20261112 14:27:24.902 TRACE:: Engine.Main(): Started 14:27
+20261112 14:27:24.924 TRACE:: JobQueue.NextJob(): Selected ~/failed-edges/lean/build/bin/FailedEdges.dll
+20261112 14:27:24.959 TRACE:: AlgorithmManager.CreateTokenBucket(): Initializing LeakyBucket: Capacity: 120 RefillAmount: 18 TimeInterval: 1440
+20261112 14:27:24.974 TRACE:: Engine.Run(): Resource limits '0' CPUs. 2147483647 MB RAM.
+20261112 14:27:24.981 TRACE:: TextSubscriptionDataSourceReader.SetCacheSize(): Setting cache size to 71582788 items
+20261112 14:27:25.757 TRACE:: Loader.TryCreateILAlgorithm(): Loading debug information with algorithm
+20261112 14:27:25.972 TRACE:: Loader.TryCreateILAlgorithm(): Loaded MrWeekly
+20261112 14:27:25.973 TRACE:: LocalObjectStore.Initialize(): Storage Root: ~/failed-edges/lean/mr-weekly/variants/s3_L168_z2.5_h72/storage. StorageFileCount 10000. StorageLimit 10240MB. StoragePermissions Read=True Write=True Delete=True
+20261112 14:27:25.987 TRACE:: HistoryProviderManager.Initialize(): history providers [SubscriptionDataReaderHistoryProvider]
+20261112 14:27:25.990 TRACE:: BaseSetupHandler.Setup(LocalPlatform): UID: 0, PID: 0, Version: 2.5.0.0, Source: WebIDE
+20261112 14:27:26.102 TRACE:: Extensions.IsDirectoryEmpty(): directory '~/failed-edges/lean/data/obs/equity/usa/map_files' not found or empty
+20261112 14:27:26.103 ERROR:: LocalDiskMapFileProvider.GetMapFileResolver(usa): The specified directory does not exist: ~/failed-edges/lean/data/obs/equity/usa/map_files
+20261112 14:27:26.130 TRACE:: WeightedWorkScheduler(): will use 1 workers and MaxWorkWeight is 400
+20261112 14:27:26.164 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding USDCAD oanda for cash CAD currency feed
+20261112 14:27:26.169 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding GBPUSD oanda for cash GBP currency feed
+20261112 14:27:26.171 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding EURUSD oanda for cash EUR currency feed
+20261112 14:27:26.173 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding AUDUSD oanda for cash AUD currency feed
+20261112 14:27:30.198 TRACE:: BaseSetupHandler.SetupCurrencyConversions():
+Account Type: Margin
+
+Symbol      Quantity    Conversion = Value in USD
+USD: $      100000.00 @       1.00 = $100000
+CAD: $           0.00 @       0.00 = $0
+GBP: ₤           0.00 @       0.00 = $0
+EUR: €           0.00 @       0.00 = $0
+AUD: $           0.00 @       0.00 = $0
+-------------------------------------------------
+CashBook Total Value:                $100000
+
+20261112 14:27:30.199 TRACE:: Total margin information: TotalMarginUsed: 0.00, MarginRemaining: 100000.00
+20261112 14:27:30.200 TRACE:: SetUp Backtesting: User: 0 ProjectId: 0 AlgoId: FailedEdges.MrWeekly
+20261112 14:27:30.200 TRACE:: Dates: Start: 01/01/2006 End: 12/31/2025 Cash: ¤100,000.00 MaximumRuntime: 100.00:00:00 MaxOrders: 2147483647
+20261112 14:27:30.205 TRACE:: BacktestingResultHandler(): Sample Period Set: 2629.80
+20261112 14:27:30.205 TRACE:: JOB HANDLERS:
+         DataFeed:             QuantConnect.Lean.Engine.DataFeeds.FileSystemDataFeed
+         Setup:                QuantConnect.Lean.Engine.Setup.BacktestingSetupHandler
+         RealTime:             QuantConnect.Lean.Engine.RealTime.BacktestingRealTimeHandler
+         Results:              QuantConnect.Lean.Engine.Results.BacktestingResultHandler
+         Transactions:         QuantConnect.Lean.Engine.TransactionHandlers.BacktestingTransactionHandler
+         Object Store:         QuantConnect.Lean.Engine.Storage.LocalObjectStore
+         History Provider:     QuantConnect.Lean.Engine.HistoricalData.HistoryProviderManager
+         Brokerage:            QuantConnect.Brokerages.Backtesting.BacktestingBrokerage
+         Data Provider:        QuantConnect.Lean.Engine.DataFeeds.DefaultDataProvider
+
+20261112 14:27:30.221 TRACE:: Event Name "Daily Sampling", scheduled to run.
+20261112 14:27:30.222 TRACE:: AlgorithmManager.Run(): Begin DataStream - Start: 01/01/2006 00:00:00 Stop: 12/31/2025 23:59:59 Time: 01/01/2006 00:00:00 Warmup: False
+20261112 14:27:30.498 TRACE:: Debug: 2006-01-01 00:00:00 Launching analysis for FailedEdges.MrWeekly with LEAN Engine v2.5.0.0
+20261112 14:27:33.201 TRACE:: UniverseSelection.AddPendingInternalDataFeeds(): Adding internal benchmark data feed SPY,#0,SPY,Hour,TradeBar,Trade,Adjusted,OpenInterest,Internal
+20261112 14:27:33.203 TRACE:: Extensions.IsDirectoryEmpty(): directory '~/failed-edges/lean/data/obs/equity/usa/factor_files' not found or empty
+20261112 14:27:33.448 TRACE:: Log: 2006-01-01 00:00:00 MrWeekly L=168 zth=2.5 exitz=0.1 stop=3.5 hold=72 atrpct=0 zmax=0 follow=False
+20261112 14:27:33.448 TRACE:: Log: 2006-01-01 00:00:00 FE params: pairs=GBPCAD|EURCAD|AUDCAD risk=0.002 slip=0 swap=source comm=3.5 stopfill=lean sweep=True trade-start=2007-01-01 trade-end=2026-01-01
+20261112 14:27:34.120 ERROR:: 2007-01-26 11:00:00 Warning: To meet brokerage precision requirements, order StopPrice was rounded to 2.35141 from 2.35140875
+20261112 14:28:08.511 TRACE:: Synchronizer.GetEnumerator(): Exited thread.
+20261112 14:28:08.512 TRACE:: AlgorithmManager.Run(): Firing On End Of Algorithm...
+20261112 14:28:08.516 TRACE:: Engine.Run(): Exiting Algorithm Manager
+20261112 14:28:08.518 TRACE:: OrderRequestProcessingPool.Dispose(): completed
+20261112 14:28:08.519 TRACE:: StopSafely(): Waiting for 'Isolator Thread' thread to stop...
+20261112 14:28:08.522 TRACE:: FileSystemDataFeed.Exit(): Start. Setting cancellation token...
+20261112 14:28:08.523 TRACE:: FileSystemDataFeed.Exit(): Exit Finished.
+20261112 14:28:08.523 TRACE:: DataMonitor.Exit(): start...
+20261112 14:28:08.523 TRACE:: StopSafely(): Waiting for '' thread to stop...
+20261112 14:28:08.527 TRACE:: DataMonitor.GenerateReport():
+DATA USAGE:: Total data requests 13
+DATA USAGE:: Succeeded data requests 8
+DATA USAGE:: Failed data requests 5
+DATA USAGE:: Failed data requests percentage 38%
+DATA USAGE:: Total universe data requests 0
+DATA USAGE:: Succeeded universe data requests 0
+DATA USAGE:: Failed universe data requests 0
+DATA USAGE:: Failed universe data requests percentage 0%
+20261112 14:28:08.527 TRACE:: DataMonitor.Exit(): end
+20261112 14:28:08.527 TRACE:: BacktestingResultHandler.Exit(): starting...
+20261112 14:28:08.527 TRACE:: BacktestingResultHandler.Exit(): Saving logs...
+20261112 14:28:08.531 TRACE:: StopSafely(): Waiting for 'Result Thread' thread to stop...
+20261112 14:28:11.781 TRACE:: Log: 2026-01-01 00:00:00 FE end: open trades not logged 0, skipped entries 0
+20261112 14:28:11.781 TRACE:: Debug: 2026-01-01 00:00:00 Algorithm Id:(FailedEdges.MrWeekly) completed in 38.31 seconds at 25k data points per second. Processing total of 975,888 data points.
+20261112 14:28:11.781 TRACE:: Debug: 2026-01-01 00:00:00 Your log was successfully created and can be retrieved from: ~/failed-edges/lean/mr-weekly/variants/s3_L168_z2.5_h72/FailedEdges.MrWeekly-log.txt
+20261112 14:28:11.781 TRACE:: BacktestingResultHandler.Run(): Ending Thread...
+20261112 14:28:15.669 TRACE:: 
+STATISTICS:: Total Orders 5957
+STATISTICS:: Average Win 0.24%
+STATISTICS:: Average Loss -0.19%
+STATISTICS:: Compounding Annual Return 0.633%
+STATISTICS:: Drawdown 8.000%
+STATISTICS:: Expectancy 0.040
+STATISTICS:: Start Equity 100000
+STATISTICS:: End Equity 113456.91
+STATISTICS:: Net Profit 13.457%
+STATISTICS:: Sharpe Ratio -0.755
+STATISTICS:: Sortino Ratio -0.727
+STATISTICS:: Probabilistic Sharpe Ratio 0.000%
+STATISTICS:: Loss Rate 53%
+STATISTICS:: Win Rate 47%
+STATISTICS:: Profit-Loss Ratio 1.24
+STATISTICS:: Alpha 0
+STATISTICS:: Beta 0
+STATISTICS:: Annual Standard Deviation 0.024
+STATISTICS:: Annual Variance 0.001
+STATISTICS:: Information Ratio 0.192
+STATISTICS:: Tracking Error 0.024
+STATISTICS:: Treynor Ratio 0
+STATISTICS:: Total Fees $6435.66
+STATISTICS:: Estimated Strategy Capacity $3600000.00
+STATISTICS:: Lowest Capacity Asset AUDCAD 8G
+STATISTICS:: Portfolio Turnover 25.05%
+STATISTICS:: Drawdown Recovery 2006
+STATISTICS:: OrderListHash 89ce6d566ca0d38127dbd5286d96b8ba
+20261112 14:28:15.670 TRACE:: BacktestingResultHandler.SendAnalysisResult(): Processed final packet
+20261112 14:28:15.670 TRACE:: Engine.Run(): Disconnecting from brokerage...
+20261112 14:28:15.670 TRACE:: Engine.Run(): Disposing of setup handler...
+20261112 14:28:15.670 TRACE:: Engine.Main(): Analysis Completed and Results Posted.
+Engine.Main(): Analysis Complete.
+20261112 14:28:15.671 TRACE:: Engine.Main(): Packet removed from queue: FailedEdges.MrWeekly
+20261112 14:28:15.672 TRACE:: LeanEngineSystemHandlers.Dispose(): start...
+20261112 14:28:15.674 TRACE:: LeanEngineSystemHandlers.Dispose(): Disposed of system handlers.
+20261112 14:28:15.674 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): start...
+20261112 14:28:15.674 TRACE:: LocalObjectStore.Dispose(): start...
+20261112 14:28:15.674 TRACE:: LocalObjectStore.Dispose(): end
+20261112 14:28:15.674 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): Disposed of algorithm handlers.
+20261112 14:28:15.675 TRACE:: StopSafely(): Waiting for 'CpuPerformance' thread to stop...
+20261112 14:28:15.675 TRACE:: Program.Main(): Exiting Lean...

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Builds every ported strategy (../*/*.cs) against the locally built LEAN DLLs. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>FailedEdges</AssemblyName>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <OutputPath>bin</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>CS1591;CS0618</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../common/FeBase.cs;../mr-weekly/MrWeekly.cs;../scan-bracket/ScanBracket.cs;../continuation/Continuation.cs;../ict/Ict.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="QuantConnect.Common"><HintPath>$(HOME)/lean-engine/Lean/Launcher/bin/Release/QuantConnect.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="QuantConnect.Algorithm"><HintPath>$(HOME)/lean-engine/Lean/Launcher/bin/Release/QuantConnect.Algorithm.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="QuantConnect.Indicators"><HintPath>$(HOME)/lean-engine/Lean/Launcher/bin/Release/QuantConnect.Indicators.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Python.Runtime"><HintPath>$(HOME)/lean-engine/Lean/Launcher/bin/Release/Python.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="NodaTime"><HintPath>$(HOME)/lean-engine/Lean/Launcher/bin/Release/NodaTime.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

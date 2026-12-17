@@ -51,6 +51,12 @@ IC Markets (Vendor-F2) is a 7.2-year real MyFxBook account, +39 %/yr with 20 % D
 ## What would revive it
 A pre-registered holdout of "ICM 23h" on untouched data at real IC costs, plus the forward demo (account <redacted>, books A/B/C per `~/duka/DATA_LEDGER.md`) staying net positive after costs.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`vf1_icm_grid`](../../../failed_edges/_data/vf1_icm_grid/): [metrics](../../../failed_edges/_data/vf1_icm_grid/metrics/), [models3d](../../../failed_edges/_data/vf1_icm_grid/models3d/)
+
 ## Evidence
 - ~/vendor-F1-research/icm_research.py, ~/vendor-F1-research/icm_grid.csv, ~/vendor-F1-research/sim_ticks.py
 - ~/duka/full_test.out, ~/duka/sim_candles.py, ~/duka/DATA_LEDGER.md

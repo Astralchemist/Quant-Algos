@@ -82,6 +82,12 @@ A broad search for scalping edges, the kind retail scalping EAs claim. It was bu
 ## What would revive it
 All-in cost below ~0.5 pip per round trip (AGENT_NOTES_CLAUDE.md: section 6). FX-038 and FX-039 test the same idea again.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`atlas_m1`](../../../failed_edges/_data/atlas_m1/): [metrics](../../../failed_edges/_data/atlas_m1/metrics/), [reruns](../../../failed_edges/_data/atlas_m1/reruns/), [models3d](../../../failed_edges/_data/atlas_m1/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/atlas/PLAN.md, `atlas/atlas.py`, `atlas/atlas.out` (`atlas_keys.csv` 1.2 MB, not copied)
 - copies under [evidence/](evidence/)

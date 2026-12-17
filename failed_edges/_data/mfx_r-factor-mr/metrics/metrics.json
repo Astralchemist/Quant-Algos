@@ -1,0 +1,83 @@
+{
+ "net": {
+  "label": "Vendor-F8-MR vendor trades (R = profit / median losing trade, account ccy)",
+  "risk_pct_per_trade": 0.01,
+  "notes": [],
+  "n_trades": 354,
+  "period_start": "2026-09-14",
+  "period_end": "2026-11-02",
+  "years": 0.13352916571602402,
+  "exposure_pct": 99.62694536600647,
+  "avg_holding_hours": 22.153719397363467,
+  "turnover_trades_per_year": 2651.1062066608765,
+  "win_rate_pct": 66.94915254237289,
+  "avg_win_R": 2.202458018293546,
+  "avg_loss_R": -3.495221705959961,
+  "payoff_ratio": 0.6301339953737332,
+  "expectancy_R": 0.31932658400637004,
+  "expectancy_pct_equity": 0.31932658400637004,
+  "profit_factor": 1.2764252726801264,
+  "sum_R": 113.041610738255,
+  "total_return_pct": -21.65220400711193,
+  "cagr_pct": -83.91701999247756,
+  "max_dd_R": -86.97046979865772,
+  "max_dd_pct": -77.68033844576696,
+  "max_dd_duration_days": 7.0,
+  "ulcer_index_pct": 32.219736507783935,
+  "time_under_water_pct": 31.57894736842105,
+  "daily_var95_pct": 33.78221476510064,
+  "daily_cvar95_pct": 63.271140939597316,
+  "worst_day_pct": -72.9248322147651,
+  "omega0_daily": 1.5998034272039656,
+  "tail_ratio_daily": 1.2752052173656443,
+  "skew_trade_R": 2.207066856343737,
+  "excess_kurtosis_trade_R": 58.51255989007031,
+  "skew_monthly": 1.6919067559621694,
+  "excess_kurtosis_monthly": null,
+  "n_months": 3,
+  "ann_vol_pct_from_monthly": 258.97930541339383,
+  "sharpe_ann_monthly": 1.7459558872136616,
+  "sortino_ann_monthly": 21.046107709608894,
+  "calmar": -1.0802864878229743,
+  "worst_month_pct": -10.742281879194628,
+  "pct_positive_months": 33.33333333333333,
+  "pct_positive_years": 100.0,
+  "yearly_return_pct": {
+   "2026": 113.041610738255
+  },
+  "yearly_R": {
+   "2026": 113.041610738255
+  },
+  "nw_t_monthly": 2.6055197144251183,
+  "nw_lag_months": 3,
+  "mean_monthly_R": 37.68053691275167,
+  "boot95_mean_monthly_R": [
+   null,
+   null
+  ],
+  "boot_block_months": 6,
+  "boot95_mean_trade_R": [
+   -0.58811445417662,
+   1.270243430781481
+  ],
+  "boot_block_trades": 20,
+  "psr_vs0_monthly": 0.9539758835633059,
+  "dsr": 2.4058007221639362e-05,
+  "dsr_sr0_monthly": 1.7200311050662456,
+  "dsr_n_trials": 76,
+  "dsr_trials_source": "64 public systems screened (candidates.csv 11 + pull2/screen.csv 53) + 12 variants run here",
+  "dsr_sr_variance_source": "null variance 1/(T-1) (Lo 2002) - no grid of trial Sharpes available",
+  "split_time": "2026-10-21",
+  "first_half_mean_R": 0.234650478847749,
+  "second_half_mean_R": 0.40496491763270287,
+  "first_half_n": 178,
+  "second_half_n": 176,
+  "first_half_sharpe_monthly": null,
+  "second_half_sharpe_monthly": 2.058292871607313
+ },
+ "provenance": {
+  "source file": "~/myfxbook-algos/systems/Vendor-F8-MR/trades.csv",
+  "R unit (median losing trade, account ccy)": 7.45,
+  "label": "vendor's live/claimed trades; costs inside vendor P&L, gross not separable"
+ }
+}

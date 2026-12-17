@@ -73,6 +73,12 @@ It passed. These caveats could still make it fail live:
 ## What would revive it
 Not dead. A live forward record after 2026-11-07 with liquidation-safe margin (>= 1x notional) would confirm or kill it.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`crypto_carry`](../../../failed_edges/_data/crypto_carry/): [metrics](../../../failed_edges/_data/crypto_carry/metrics/), [reruns](../../../failed_edges/_data/crypto_carry/reruns/), [models3d](../../../failed_edges/_data/crypto_carry/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_carry.md, carry.sha256, carry.py, carry_daily.py, carry_clean.out, carry.out; STRUCTURAL.md; `code/carry.py`
 - copies under evidence/FX-PASS/

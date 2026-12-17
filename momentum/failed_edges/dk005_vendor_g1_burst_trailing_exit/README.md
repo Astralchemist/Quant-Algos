@@ -76,6 +76,12 @@ The vendor's 2025-2026 trades show every loss at exactly -$2.40, 19 % closed at 
 ## What would revive it
 Nothing on this entry; closed. The vendor's own fills or broker would need to be shown to differ in a measurable way.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_Vendor-G1`](../../../failed_edges/_data/duka_Vendor-G1/): [metrics](../../../failed_edges/_data/duka_Vendor-G1/metrics/), [reruns](../../../failed_edges/_data/duka_Vendor-G1/reruns/), [models3d](../../../failed_edges/_data/duka_Vendor-G1/models3d/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_Vendor-G1_trail.md, ~/duka/prereg_gold_trail.sha256, ~/duka/gold_trail_eval.py, ~/duka/gold_trail.out
 - copies: evidence/DK-005/PREREGISTERED_Vendor-G1_trail.md, evidence/DK-005/prereg_gold_trail.sha256, evidence/DK-005/gold_trail.out

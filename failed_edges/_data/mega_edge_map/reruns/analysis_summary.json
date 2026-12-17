@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "signal": "zfade L24 z2.5",
+  "H": 168
+ },
+ "repro": {
+  "disc_edge_cost": 0.0,
+  "chk_edge_cost": 0.0,
+  "disc_t": 0.0,
+  "per_year": 0.0,
+  "null_edge_cost_note": "null uses a different RNG draw order here (new cells interleaved) - not compared",
+  "n_cells_matched": 306,
+  "n_cells_stored": 306
+ },
+ "pbo": 0.05384615384615385,
+ "pbo_all": 0.007148407148407148,
+ "n_cells": 960,
+ "n_new": 654,
+ "runtime_s": 44.10804557800293
+}

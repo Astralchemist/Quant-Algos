@@ -47,6 +47,13 @@ No signal. The best of 150 calendar configs did not reach fit t 2.0, and its val
 ## What would revive it
 Nothing; closed. FX-037 covers the full hour x weekday grid.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+- [`scan_1105_season`](../../../failed_edges/_data/scan_1105_season/): [metrics](../../../failed_edges/_data/scan_1105_season/metrics/), [reruns](../../../failed_edges/_data/scan_1105_season/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `code/scan_daily.py`, `results/scan_season.csv`, `results/daily/daily_dseason.csv`
 - copies under [evidence/](evidence/)

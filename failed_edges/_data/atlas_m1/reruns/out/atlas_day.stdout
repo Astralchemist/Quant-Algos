@@ -1,0 +1,3 @@
+~/failed-edges/reruns/atlas_m1/run_grids.py:277: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = new.join(old, rsuffix="_old", how="inner")
+atlas_day {'disc_n': 0.0, 'disc_net': 0.0, 'disc_t': 0.0, 'val_net': 0.0, 'test_net': 0.0, 'test_t': 0.0} PBO 0.0 Sharpe 0.2573864239649891 DSR 0.0

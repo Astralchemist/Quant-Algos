@@ -1,0 +1,27 @@
+{
+ "repro": {
+  "n": 8748,
+  "max_abs_d_mean": 0.0,
+  "max_abs_c_mean": 0.0
+ },
+ "summary": [
+  {
+   "cost": "real",
+   "median_disc": -0.019871243631820856,
+   "median_chk": -0.02227393155710261,
+   "pct_both_pos": 0.0
+  },
+  {
+   "cost": "worst",
+   "median_disc": -0.05073289142042693,
+   "median_chk": -0.057751774147668175,
+   "pct_both_pos": 0.0
+  },
+  {
+   "cost": "zero",
+   "median_disc": 0.00037876012904921566,
+   "median_chk": 0.00279603402305522,
+   "pct_both_pos": 44.51303155006859
+  }
+ ]
+}

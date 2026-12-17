@@ -71,6 +71,12 @@ Time-series momentum, the core of CTA trend-following and of Moskowitz, Ooi and 
 ## What would revive it
 "the same rule on fresh data (2026+) or on more asset classes (indices, commodities) clearing t > 2 and the null" (PROTOCOL_REPORT.md: trend section). Indices and commodities then failed too (FX-034).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`trend_xasset`](../../../failed_edges/_data/trend_xasset/): [metrics](../../../failed_edges/_data/trend_xasset/metrics/), [reruns](../../../failed_edges/_data/trend_xasset/reruns/), [models3d](../../../failed_edges/_data/trend_xasset/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_trend.md, trend.sha256, trend.py, crypto_daily.py, trend.out
 - copies under [evidence/](evidence/)

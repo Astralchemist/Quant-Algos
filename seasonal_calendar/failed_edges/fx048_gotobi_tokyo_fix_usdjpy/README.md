@@ -47,6 +47,12 @@ A known Tokyo market folklore about corporate settlement flows. It comes from pu
 ## What would revive it
 M1 USDJPY for a narrow window before 00:55 UTC with measured sd <= ~9 bp (`gotobi_2026-11-09/RESULT.md`: Claims). A redesign needs weekday-matched controls.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`gotobi`](../../../failed_edges/_data/gotobi/): [metrics](../../../failed_edges/_data/gotobi/metrics/), [reruns](../../../failed_edges/_data/gotobi/reruns/), [models3d](../../../failed_edges/_data/gotobi/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/gotobi_2026-11-09/ (PREREGISTERED_gotobi.md, prereg.sha256, gt_lib.py, power.py, power.out, feasibility.py, feasibility.out, RESULT.md)
 - copies under [evidence/](evidence/)

@@ -1,0 +1,60 @@
+{
+"title": "HTF zones hold no more often than random twins: every cell within +-1.5 pts, liquidity levels worse",
+"subtitle": "Copied from protocol_2026-11-08/htf.out (run #54); cells with n < 100 blank. Not P&L.",
+"x": [
+"FVG",
+"SR",
+"SD",
+"OB",
+"LIQ_EQ",
+"LIQ_PREV"
+],
+"y": [
+"D",
+"W",
+"M",
+"Y"
+],
+"Z": [
+[
+0.2,
+-0.8999999999999999,
+1.4000000000000001,
+0.1,
+-4.9,
+-2.1999999999999997
+],
+[
+0.7000000000000001,
+-1.7000000000000002,
+null,
+0.1,
+-6.3,
+-2.9000000000000004
+],
+[
+-2.3,
+0.5,
+null,
+1.0,
+-4.9,
+-3.4000000000000004
+],
+[
+null,
+null,
+null,
+null,
+null,
+-6.5
+]
+],
+"xlabel": "zone type",
+"ylabel": "timeframe",
+"zlabel": "held real - held twin (pct points)",
+"mark": [
+"SR",
+"M"
+],
+"note": ""
+}

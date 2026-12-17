@@ -72,6 +72,12 @@ Pseudo-replication, then too little data. Trades within one city-date event shar
 ## What would revive it
 Study 2: the pre-registered 7-day capture with a sealed holdout ending 2026-11-13, scored once with event-clustered intervals (`06-prereg/PREREGISTERED_yes_side.md: "Pass criteria"`). It is pending and not scored here.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_orderflow_24h`](../../../failed_edges/_data/kalshi_orderflow_24h/): [metrics](../../../failed_edges/_data/kalshi_orderflow_24h/metrics/), [reruns](../../../failed_edges/_data/kalshi_orderflow_24h/reruns/), [models3d](../../../failed_edges/_data/kalshi_orderflow_24h/models3d/)
+
 ## Evidence
 - ~/kalshi/03-findings/02-segmentation.md
 - ~/kalshi/data/final/leaks2.txt

@@ -47,6 +47,12 @@ A power gate ran first, on data with the real pairing destroyed. The real test c
 ## What would revive it
 "Order-of-magnitude more events (e.g. daily fix flows) or a much lower-noise window" (`month_end_2026-11-09/RESULT.md`: Claims).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`month_end`](../../../failed_edges/_data/month_end/): [metrics](../../../failed_edges/_data/month_end/metrics/), [reruns](../../../failed_edges/_data/month_end/reruns/), [models3d](../../../failed_edges/_data/month_end/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/month_end_2026-11-09/ (PREREGISTERED_month_end.md, prereg.sha256, me_lib.py, power.py, power.out, diag_posthoc.py, diag_posthoc.out, RESULT.md)
 - copies under [evidence/](evidence/)

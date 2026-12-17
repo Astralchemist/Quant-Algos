@@ -1,0 +1,39 @@
+{
+"title": "Vendor-F1 prior-range fade: No plateau around the selected cell; Sharpe > 0 on 67% of cells",
+"subtitle": "IC M1 2025-2026, EURAUD+AUDCAD pooled; EXPLORATORY",
+"x": [
+"0.2",
+"0.3",
+"0.4"
+],
+"y": [
+"1320",
+"1375",
+"1380"
+],
+"Z": [
+[
+-0.485312120605219,
+-0.42784876249329684,
+-0.6144508908702744
+],
+[
+1.7961389302896564,
+1.1877762549816937,
+1.4222588934560692
+],
+[
+0.6306123599007607,
+0.3939023634383824,
+0.4765192995254855
+]
+],
+"xlabel": "zone",
+"ylabel": "entry",
+"zlabel": "net Sharpe (ann.)",
+"mark": [
+"0.3",
+"1375"
+],
+"note": ""
+}

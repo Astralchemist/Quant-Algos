@@ -1,0 +1,5 @@
+[mega_zscore_sweep2] configs real 93312 null 93312; frozen-rule survivors real 0 null 0; best disc t real +1.93 null +1.48
+selected {'L': 720.0, 'ez': 2.5, 'xz': 0.0, 'sl': 5.0, 'hold': 168.0, 'be': 1.0, 'tp': 0.0, 'ptp': 0.0, 'trail': 1.0, 'gate': 1.0, 'dir': -1.0} disc t -0.01673514736825937
+PBO prior 0.000 data 0.003 (12870 combos)  50s
+done mega_zscore_sweep2 in 86s; net sharpe -0.33694921086143753, dsr 1.8751138643546454e-163, pbo 7.77000777000777e-05
+[heavy.py] slots=1 rc=0 wall=89.5s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_zscore_sweep2

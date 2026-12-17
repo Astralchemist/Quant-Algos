@@ -47,6 +47,12 @@ Fresh, untouched D1 pivot levels reject price. A wick through the level and a cl
 ## What would revive it
 Nothing as a mechanical rule; closed. The file keeps it only as a discretionary checklist (SNR_STRATEGY.md: "Verdict").
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`snr_levels`](../../../failed_edges/_data/snr_levels/): [metrics](../../../failed_edges/_data/snr_levels/metrics/), [reruns](../../../failed_edges/_data/snr_levels/reruns/), [models3d](../../../failed_edges/_data/snr_levels/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/SNR_STRATEGY.md, `code/snr.py`, `results/snr_scan.csv`, `results/snr/`
 - copies under [evidence/](evidence/)

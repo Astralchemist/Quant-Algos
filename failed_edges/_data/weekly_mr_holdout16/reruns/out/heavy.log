@@ -1,0 +1,14 @@
+[heavy.py] slots=1 rc=0 wall=45.3s cmd=./run.sh
+REPRO V1: n=15169 mean R=-0.0459  ledger mp_holdout.out n=15169 mean -0.046
+  V1 stress n=15292 mean -0.1028
+  V1 Dukascopy raw spread n=15233 mean -0.0668
+REPRO V2: n=12415 mean R=-0.0294  ledger mp_holdout.out n=12415 mean -0.029
+  V2 stress n=12487 mean -0.0770
+  V2 Dukascopy raw spread n=12459 mean -0.0490
+REPRO 19-pair exploratory V1 2011-2025: n=14366 mean -0.0267 (mp_holdout.out: 14366, -0.027)
+LHS 400 of 419,904; 78s
+PBO all 629 variants: 0.000
+V1 Sharpe -0.9346874907484233 DSR 7.283176201929388e-160 maxDD% -99.98774052061498
+V2 Sharpe -0.5591328396717232 DSR 8.849157919679534e-142 maxDD% -99.71118132387575
+done 101s
+[heavy.py] slots=1 rc=0 wall=103.5s cmd=~/failed-edges/.venv/bin/python run_h16.py

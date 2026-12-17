@@ -75,6 +75,13 @@ The grid or "martingale-lite" basket is one of the most sold retail EA designs. 
 ## What would revive it
 Nothing; closed. With good power, "no effect" here is a real negative.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+- [`mega_grid`](../../../failed_edges/_data/mega_grid/): [metrics](../../../failed_edges/_data/mega_grid/metrics/), [reruns](../../../failed_edges/_data/mega_grid/reruns/), [models3d](../../../failed_edges/_data/mega_grid/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/families.py, families_grid_fixed.log, score_any.out; protocol_2026-11-08/audit.out, breakeven2.out
 - copies under [evidence/](evidence/)

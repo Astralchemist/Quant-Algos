@@ -1,0 +1,1 @@
+brkall {'pairs': 'GBPCAD,EURAUD,USDCAD,EURCAD,AUDCAD', 'cfg': '(12, 0.25, 0, 0)'}: trades 30549 mean R -0.0535 sum R -1634.4 win 0.328

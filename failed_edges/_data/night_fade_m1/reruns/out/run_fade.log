@@ -1,0 +1,8 @@
+proto_prior: cfg order identical to mega_sweep: False
+data: cfg order identical to mega_sweep: False
+gross: cfg order identical to mega_sweep: False
+selected (best 2007-16 mean R/trade at prior cost, >=100 discovery trades; frozen ranking rule): (np.float64(0.2), np.float64(3.0), np.float64(60.0), np.float64(1320.0), np.float64(360.0), np.float64(0.0), np.float64(3.0), np.float64(0.0)) disc mean -0.1456, check 2017-25 mean -0.1249
+existing grid rows: 21600  35s
+new variants: 518 (LHS 400 of full 4,128,768)
+loaded GBPCAD 6313678 39s
+validate GBPCAD: orig n=2957 sumR=-550.4683; fade_k n=2957 sumR=-550.4683 same entries=True

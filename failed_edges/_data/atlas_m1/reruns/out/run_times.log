@@ -1,0 +1,4 @@
+== 2026-11-12T13:13:16Z /usr/bin/python3 ../atlas.py (cwd out/)
+rc=0 wall=195s
+== 2026-11-12T13:16:31Z .venv/bin/python run_grids.py atlas_day
+rc=0 wall=31s

@@ -53,6 +53,27 @@ MyFxBook leaderboards are full of short, lucky or tiny accounts. The screen trie
 ## What would revive it
 A system that passes every hard check on full history. Then a reconstruction tested on held-back Dukascopy data with a random-direction null (`PULL_BRIEF.md` §4). The 23 unpulled histories are the open lead.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../_data/mfx/): [reruns](../_data/mfx/reruns/)
+- [`mfx_Vendor-G4`](../_data/mfx_Vendor-G4/): [metrics](../_data/mfx_Vendor-G4/metrics/), [models3d](../_data/mfx_Vendor-G4/models3d/)
+- [`mfx_Vendor-C2`](../_data/mfx_Vendor-C2/): [metrics](../_data/mfx_Vendor-C2/metrics/), [models3d](../_data/mfx_Vendor-C2/models3d/)
+- [`mfx_Vendor-G5`](../_data/mfx_Vendor-G5/): [metrics](../_data/mfx_Vendor-G5/metrics/), [models3d](../_data/mfx_Vendor-G5/models3d/)
+- [`mfx_Vendor-G1`](../_data/mfx_Vendor-G1/): [metrics](../_data/mfx_Vendor-G1/metrics/), [models3d](../_data/mfx_Vendor-G1/models3d/)
+- [`mfx_Vendor-F10`](../_data/mfx_Vendor-F10/): [metrics](../_data/mfx_Vendor-F10/metrics/), [models3d](../_data/mfx_Vendor-F10/models3d/)
+- [`mfx_Vendor-G6`](../_data/mfx_Vendor-G6/): [metrics](../_data/mfx_Vendor-G6/metrics/), [models3d](../_data/mfx_Vendor-G6/models3d/)
+- [`mfx_Vendor-F4`](../_data/mfx_Vendor-F4/): [metrics](../_data/mfx_Vendor-F4/metrics/), [models3d](../_data/mfx_Vendor-F4/models3d/)
+- [`mfx_nopain`](../_data/mfx_nopain/): [metrics](../_data/mfx_nopain/metrics/), [models3d](../_data/mfx_nopain/models3d/)
+- [`mfx_nostress`](../_data/mfx_nostress/): [metrics](../_data/mfx_nostress/metrics/), [models3d](../_data/mfx_nostress/models3d/)
+- [`mfx_Vendor-F7`](../_data/mfx_Vendor-F7/): [metrics](../_data/mfx_Vendor-F7/metrics/), [models3d](../_data/mfx_Vendor-F7/models3d/)
+- [`mfx_p2_Vendor-C2`](../_data/mfx_p2_Vendor-C2/): [metrics](../_data/mfx_p2_Vendor-C2/metrics/), [models3d](../_data/mfx_p2_Vendor-C2/models3d/)
+- [`mfx_r-factor-jm`](../_data/mfx_r-factor-jm/): [metrics](../_data/mfx_r-factor-jm/metrics/), [models3d](../_data/mfx_r-factor-jm/models3d/)
+- [`mfx_r-factor-mr`](../_data/mfx_r-factor-mr/): [metrics](../_data/mfx_r-factor-mr/metrics/), [models3d](../_data/mfx_r-factor-mr/models3d/)
+- [`mfx_Vendor-F1-EURAUD`](../_data/mfx_Vendor-F1-EURAUD/): [metrics](../_data/mfx_Vendor-F1-EURAUD/metrics/), [models3d](../_data/mfx_Vendor-F1-EURAUD/models3d/)
+- [`mfx_Vendor-G2`](../_data/mfx_Vendor-G2/): [metrics](../_data/mfx_Vendor-G2/metrics/), [models3d](../_data/mfx_Vendor-G2/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/PULL_BRIEF.md, PULL2_RUN.md, screen_pull2.py, pull2_browser.js, pull2_unpack.py, pull2/screen.csv, pull2/screen_priorFX.csv, pull2/screen_dataFX.out, pull2/SCREEN_RESULT_2026-11-08.md, DATA_VALIDATION.md, RUNS.md
 - copies: evidence/MB-003/SCREEN_RESULT_2026-11-08.md, evidence/MB-003/screen.csv, evidence/MB-003/PULL_BRIEF.md

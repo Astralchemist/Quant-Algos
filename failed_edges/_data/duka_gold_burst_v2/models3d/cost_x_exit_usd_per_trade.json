@@ -1,0 +1,33 @@
+{
+"title": "Negative at both cost levels; doubling spread barely moves it (signal, not cost)",
+"subtitle": "",
+"x": [
+"E4",
+"E5",
+"E6",
+"E7"
+],
+"y": [
+"1.0",
+"2.0"
+],
+"Z": [
+[
+-39.87,
+-39.61,
+-44.5,
+-38.23
+],
+[
+-41.58,
+-46.61,
+-48.2,
+-46.12
+]
+],
+"xlabel": "exit",
+"ylabel": "spread multiplier (x2 = stress, 1000 ms)",
+"zlabel": "net $/lot per trade",
+"mark": null,
+"note": ""
+}

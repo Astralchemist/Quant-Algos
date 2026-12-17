@@ -1,0 +1,18 @@
+$ LEAN-V config set commission_bps 0.7522; LEAN-V config set slippage_bps 0.1372
+$ an automated rule search --data .leanv/data/algoscan/USDJPY-mid/1h.csv --class technical --templates --translated
+190 candidates scored on the first 94888 of 118610 bars (151 new trials recorded), 97.8 independent;
+the best, with their Deflated Sharpe Ratio over the whole search (survivors need 0.95):
+    evolved-67478d7f0d5e   score   14.95  Sharpe  0.54  DSR 0.015  trades 1183  Bollinger Band Breakout (tuned) (tuned) (tuned) (tuned) × Bollinger Band Breakout × Prior-day break continuation long (2R) × Bollinger Band Breakout × Bollinger Band Breakout (tuned) (tuned) × Bollinger Band Breakout (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned)
+    evolved-4d12240286c9   score    5.27  Sharpe  0.19  DSR 0.000  trades 2522  Prior-day break continuation long (2R) × Bollinger Band Breakout × Bollinger Band Breakout (tuned) (tuned) × Bollinger Band Breakout (tuned) (tuned) (tuned) (tuned)
+    ema_crossover          score    3.34  Sharpe  0.15  DSR 0.000  trades 1995  EMA Crossover
+    evolved-a353a15dbaf4   score    2.25  Sharpe  0.20  DSR 0.000  trades  252  Weekly z MR long, z<-3.0, stop 2.5 ATR (tuned)
+    evolved-390411c70417   score    2.08  Sharpe  0.16  DSR 0.000  trades  222  Weekly z MR long, z<-3.0, stop 5.0 ATR × Bollinger Band Breakout (tuned) (tuned)
+    evolved-f30da95a2d13   score    0.12  Sharpe  0.05  DSR 0.000  trades   73  Weekly z MR long, z<-3.0, stop 3.5 ATR × Prior-day break continuation long (2R)
+    fx006_ema120_480       score    0.10  Sharpe  0.01  DSR 0.000  trades  121  Trend long: EMA(120) crosses above EMA(480) (5d/20d)
+    vwap_reversion         score   -0.00  Sharpe -1.46  DSR 0.000  trades 6781  VWAP Reversion
+    fx003_brk24_fade       score   -0.00  Sharpe -1.17  DSR 0.000  trades 4093  Close at a new 24-bar low, fade (long)
+    fx004_bb20             score   -0.00  Sharpe -1.11  DSR 0.000  trades 2402  Bollinger(20,2) lower-band reversion long
+    fx004_z24_e15          score   -0.00  Sharpe -1.31  DSR 0.000  trades 2825  Short z-band MR long, L24, z<-1.5
+    evolved-07e497546bd9   score   -0.00  Sharpe -1.53  DSR 0.000  trades 5874  Prior-day break continuation long (2R) × Weekly z MR long, z<-3.0, stop 5.0 ATR
+No survivors: nothing the search found beats what its own size would find by luck.
+exit=0 seconds=20

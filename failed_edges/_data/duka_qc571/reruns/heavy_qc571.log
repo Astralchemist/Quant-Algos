@@ -1,0 +1,6 @@
+adapters 6.899969816207886
+grid 45.75200843811035
+cost+session 70.90434551239014
+null 152.78167271614075 0.045
+PBO 0.12301587301587301 null p 0.045 n_trials 117
+[heavy.py] slots=1 rc=0 wall=163.2s cmd=~/failed-edges/.venv/bin/python qc571_run.py

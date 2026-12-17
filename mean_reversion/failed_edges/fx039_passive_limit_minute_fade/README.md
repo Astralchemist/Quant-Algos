@@ -47,6 +47,12 @@ Entering the minute fade with a limit order, instead of crossing the spread, rem
 ## What would revive it
 "tick or order-book data (the broker's MT5 tick export) showing passive fills with < 0.5 pip of adverse selection" (PROTOCOL_REPORT.md: passive section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`passive_fade`](../../../failed_edges/_data/passive_fade/): [metrics](../../../failed_edges/_data/passive_fade/metrics/), [reruns](../../../failed_edges/_data/passive_fade/reruns/), [models3d](../../../failed_edges/_data/passive_fade/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/passive_fade.py, passive_fade.sha256, passive_fade.out, passive_fade_cells.csv
 - copies under [evidence/](evidence/)

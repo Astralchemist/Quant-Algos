@@ -8,7 +8,7 @@ low drawdown, 7.8-year real track record.**
 | | |
 |---|---|
 | MyFxBook | <vendor page>|
-| Vendor | vf1_v4.0, `vf1-traders.com/tradingrobot` |
+| Vendor | vf1_v4.0, `<vendor site>` |
 | Broker / leverage | IronFX, 1:200 |
 | Started | 2019-01-22 (7.8 years) |
 | Gain / max DD | +351.7 % / **6.03 %** |

@@ -1,0 +1,27 @@
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+~/failed-edges/reruns/mega_grid/grid_costs.py:49: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out.append(dict(cost=lvl, null=nl, median_R_trade=g[["d_mean","c_mean"]].mean(1).median(),
+ cost  null  median_R_trade  pct_pos_both  best_disc_R  its_chk_R  its_tpy
+ zero False          0.0017       44.5130       0.0163     0.0034 501.0000
+ zero  True          0.0018       41.5638       0.0438    -0.0306 154.7895
+ real False         -0.0216        0.0000      -0.0047    -0.0109 405.7368
+ real  True         -0.0209        0.0000       0.0134    -0.0723 153.6842
+worst False         -0.0540        0.0000      -0.0159    -0.0278 398.4211
+worst  True         -0.0530        0.0000      -0.0115    -0.0350 512.8947
+
+Top 5 real @ realistic cost, picked on 2007-16 -> graded 2017-25:
+                          cfg       tpy  d_mean  c_mean
+(2, 1.5, 5, 0.3, 8.0, 0, 240)  405.7368 -0.0047 -0.0109
+(2, 1.5, 8, 0.3, 8.0, 0, 240)  405.8421 -0.0047 -0.0114
+(2, 1.0, 5, 0.3, 8.0, 0, 240)  414.0526 -0.0047 -0.0106
+(2, 1.0, 8, 0.3, 8.0, 0, 240)  414.1579 -0.0047 -0.0094
+(1, 1.0, 8, 0.3, 8.0, 0, 240) 1237.5789 -0.0051 -0.0082

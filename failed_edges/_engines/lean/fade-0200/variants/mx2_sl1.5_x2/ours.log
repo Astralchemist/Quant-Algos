@@ -1,0 +1,1 @@
+fade {'pairs': 'GBPCAD,EURAUD,USDCAD,EURCAD,AUDCAD', 'cfg': '(2, 3, 0.5, 2, 0, 2.5, 1.5, 72)', 'spread_mult': '2', 'slip': '0.5'}: trades 5089 mean R +0.0117 sum R +59.7 win 0.399

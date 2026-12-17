@@ -1,0 +1,83 @@
+{
+ "net": {
+  "label": "Vendor-G6 vendor trades (R = profit / median losing trade, account ccy)",
+  "risk_pct_per_trade": 0.01,
+  "notes": [],
+  "n_trades": 10,
+  "period_start": "2026-10-27",
+  "period_end": "2026-10-30",
+  "years": 0.009481709635713742,
+  "exposure_pct": 95.3679566873872,
+  "avg_holding_hours": 15.594999999999995,
+  "turnover_trades_per_year": 1054.6621215159416,
+  "win_rate_pct": 100.0,
+  "avg_win_R": 2.1307692307692307,
+  "avg_loss_R": null,
+  "payoff_ratio": null,
+  "expectancy_R": 2.1307692307692307,
+  "expectancy_pct_equity": 2.1307692307692307,
+  "profit_factor": null,
+  "sum_R": 21.307692307692307,
+  "total_return_pct": 23.228079055709404,
+  "cagr_pct": 368812981634.7688,
+  "max_dd_R": 0.0,
+  "max_dd_pct": 0.0,
+  "max_dd_duration_days": 0.0,
+  "ulcer_index_pct": 0.0,
+  "time_under_water_pct": 0.0,
+  "daily_var95_pct": -0.0,
+  "daily_cvar95_pct": -0.0,
+  "worst_day_pct": 0.0,
+  "omega0_daily": null,
+  "tail_ratio_daily": null,
+  "skew_trade_R": 1.873193305422499,
+  "excess_kurtosis_trade_R": 3.1987228757432487,
+  "skew_monthly": null,
+  "excess_kurtosis_monthly": null,
+  "n_months": 1,
+  "ann_vol_pct_from_monthly": null,
+  "sharpe_ann_monthly": null,
+  "sortino_ann_monthly": null,
+  "calmar": null,
+  "worst_month_pct": 21.307692307692307,
+  "pct_positive_months": 100.0,
+  "pct_positive_years": 100.0,
+  "yearly_return_pct": {
+   "2026": 21.307692307692307
+  },
+  "yearly_R": {
+   "2026": 21.307692307692307
+  },
+  "nw_t_monthly": null,
+  "nw_lag_months": 3,
+  "mean_monthly_R": 21.307692307692307,
+  "boot95_mean_monthly_R": [
+   null,
+   null
+  ],
+  "boot_block_months": 6,
+  "boot95_mean_trade_R": [
+   null,
+   null
+  ],
+  "boot_block_trades": 20,
+  "psr_vs0_monthly": null,
+  "dsr": null,
+  "dsr_sr0_monthly": null,
+  "dsr_n_trials": 76,
+  "dsr_trials_source": "64 public systems screened (candidates.csv 11 + pull2/screen.csv 53) + 12 variants run here",
+  "dsr_sr_variance_source": "null variance 1/(T-1) (Lo 2002) - no grid of trial Sharpes available",
+  "split_time": "2026-10-30",
+  "first_half_mean_R": 1.5807692307692305,
+  "second_half_mean_R": 2.4974358974358974,
+  "first_half_n": 4,
+  "second_half_n": 6,
+  "first_half_sharpe_monthly": null,
+  "second_half_sharpe_monthly": null
+ },
+ "provenance": {
+  "source file": "~/myfxbook-algos/systems/Vendor-G6/trades.csv",
+  "R unit (median losing trade, account ccy)": 0.65,
+  "label": "vendor's live/claimed trades; costs inside vendor P&L, gross not separable"
+ }
+}

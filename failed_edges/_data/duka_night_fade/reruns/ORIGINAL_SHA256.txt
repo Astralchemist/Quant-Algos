@@ -1,0 +1,6 @@
+9abcff728ae470010c5312af7ea38a1f3f0c3db0bd4ba21c76d3e0c8eec4e1db  ~/duka/sim_candles.py
+2c9b132e6e8093f78d9d7d1f1131de5506cad6b48053a45c68d8f6694d01b64b  ~/duka/cost_eval.py
+5c40d747de81374dd3c7a9101fd9f7282158146c1db52de2bd3656efdbbf1174  ~/duka/holdout_eval.py
+dcfbcd335bdfbf9e89ba3557599c0e5c2d2b34ff596cf8d40d33ddba7470f0ed  ~/duka/criterion6_eval.py
+2557367fa0210207f2331a8c1a1dcf6f1890f10a1678a4663329de9a6c1a8776  ~/duka/diagnose_years.py
+71e197601f9396ddf9668980bb1fffcd1dfaa29d6857b509764c4a84343dd4a0  ~/duka/night_conditions.py

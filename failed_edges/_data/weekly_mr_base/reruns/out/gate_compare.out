@@ -1,0 +1,8 @@
+none               base   n= 2297 /mo 12.1 meanR +0.062 t  2.99 R/mo +0.75 mo mean/sd 0.20 maxDD  31.1R posY 11/15
+none               stress n= 2306 /mo 12.1 meanR +0.013 t  0.65 R/mo +0.16 mo mean/sd 0.04 maxDD  50.1R posY 9/15
+ATR/price>=0.12%   base   n= 1822 /mo  9.6 meanR +0.102 t  4.65 R/mo +0.98 mo mean/sd 0.30 maxDD  17.0R posY 13/15
+ATR/price>=0.12%   stress n= 1828 /mo  9.6 meanR +0.061 t  2.79 R/mo +0.59 mo mean/sd 0.18 maxDD  21.2R posY 12/15
+cost/ATR<=0.13     base   n= 2112 /mo 11.1 meanR +0.078 t  3.68 R/mo +0.87 mo mean/sd 0.24 maxDD  24.6R posY 12/15
+cost/ATR<=0.13     stress n= 2119 /mo 11.2 meanR +0.033 t  1.55 R/mo +0.36 mo mean/sd 0.10 maxDD  42.3R posY 10/15
+both               base   n= 1774 /mo  9.3 meanR +0.108 t  4.86 R/mo +1.00 mo mean/sd 0.32 maxDD  17.8R posY 14/15
+both               stress n= 1779 /mo  9.4 meanR +0.067 t  3.03 R/mo +0.62 mo mean/sd 0.20 maxDD  20.0R posY 12/15

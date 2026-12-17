@@ -45,6 +45,13 @@ The Donchian channel breakout, the core of the "Turtle" trend system. It is clas
 ## What would revive it
 Nothing at H1; closed. Slow (weekly) trend was tested separately in FX-030.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+- [`scan_1105_brkall`](../../../failed_edges/_data/scan_1105_brkall/): [metrics](../../../failed_edges/_data/scan_1105_brkall/metrics/), [reruns](../../../failed_edges/_data/scan_1105_brkall/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_brkall.csv`, `results/brk.log`
 - copies under [evidence/](evidence/)

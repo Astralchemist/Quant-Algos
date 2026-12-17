@@ -1,0 +1,36 @@
+Total Orders 148943
+Average Win 0.01%
+Average Loss -0.01%
+Compounding Annual Return -9.490%
+Drawdown 86.400%
+Expectancy -0.176
+Start Equity 100000
+End Equity 13593.35
+Net Profit -86.407%
+Sharpe Ratio -5.541
+Sortino Ratio -6.873
+Probabilistic Sharpe Ratio 0%
+Loss Rate 59%
+Win Rate 41%
+Profit-Loss Ratio 1.00
+Alpha 0
+Beta 0
+Annual Standard Deviation 0.016
+Annual Variance 0
+Information Ratio -4.117
+Tracking Error 0.016
+Treynor Ratio 0
+Total Fees $6914.77
+Estimated Strategy Capacity $14000000.00
+Lowest Capacity Asset EURCHF 8G
+Portfolio Turnover 69.05%
+Drawdown Recovery 0
+runtime: Equity $13,592.53
+runtime: Fees -$6,914.77
+runtime: Holdings $9,665.26
+runtime: Net Profit $-77,538.30
+runtime: Probabilistic Sharpe Ratio 0%
+runtime: Return -86.41%
+runtime: Unrealized $0.25
+runtime: Volume $216,090,258.51
+runtime_s 363

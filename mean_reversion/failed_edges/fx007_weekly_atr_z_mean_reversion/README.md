@@ -85,6 +85,12 @@ It was the single survivor of this repo's first brute-force scan. It was meant t
 Nothing for the general rule. The prereg says failing variants are "dropped, not tuned" (prereg: "Rules after the run").
 A CAD-cross-only effect is not ruled out. It would need a new prereg and new data (AGENT_NOTES_CLAUDE.md: section 8).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`weekly_mr_holdout16`](../../../failed_edges/_data/weekly_mr_holdout16/): [metrics](../../../failed_edges/_data/weekly_mr_holdout16/metrics/), [reruns](../../../failed_edges/_data/weekly_mr_holdout16/reruns/), [models3d](../../../failed_edges/_data/weekly_mr_holdout16/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/holdout_mp/ (PREREGISTERED_weekly_mr_multipair.md, prereg_mp.sha256, mp_holdout.out, hashcheck.txt, mp_eval.py)
 - ~/Development/algo-scan/CORRECTION_2026-11-06.md, `results/final_eval_fixed.txt`, `code/mr_engine.py`, `code/gate_compare.py`

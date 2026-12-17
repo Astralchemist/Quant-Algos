@@ -80,6 +80,14 @@ It is the same idea as retail "night scalper" EAs sold for MT4/MT5 (inference). 
 ## What would revive it
 A fresh, pre-registered test using real rollover-minute spreads (tick data) that stays net positive at 2x cost.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+- [`scan_1105_fade`](../../../failed_edges/_data/scan_1105_fade/): [reruns](../../../failed_edges/_data/scan_1105_fade/reruns/)
+- [`scan_1105_fade0200`](../../../failed_edges/_data/scan_1105_fade0200/): [metrics](../../../failed_edges/_data/scan_1105_fade0200/metrics/), [reruns](../../../failed_edges/_data/scan_1105_fade0200/reruns/), [models3d](../../../failed_edges/_data/scan_1105_fade0200/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/REPORT.md, `code/scan.py`, `results/fade.log`, `results/stress/`, `results/stress2.txt`, `results/stress3.txt`
 - ~/Development/algo-scan/CORRECTION_2026-11-06.md, AGENT_NOTES.md, AGENT_NOTES_CLAUDE.md

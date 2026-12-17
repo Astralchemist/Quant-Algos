@@ -1,0 +1,2 @@
+[heavy.py] slots=1 rc=0 wall=88.8s cmd=bash -c python3 portfolio.py > portfolio_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=241.2s cmd=bash -c python3 pockets.py > pockets_rerun.out 2>&1

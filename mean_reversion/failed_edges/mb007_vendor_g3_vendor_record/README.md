@@ -73,6 +73,13 @@ Full history parsed and scored by `screen_pull2.py`; drawdown recomputed from ou
 ## What would revive it
 Nothing; closed. A grid needs a hard basket stop, and then this record no longer describes it.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../../../failed_edges/_data/mfx/): [reruns](../../../failed_edges/_data/mfx/reruns/)
+- [`mfx_p2_Vendor-G3`](../../../failed_edges/_data/mfx_p2_Vendor-G3/): [metrics](../../../failed_edges/_data/mfx_p2_Vendor-G3/metrics/), [models3d](../../../failed_edges/_data/mfx_p2_Vendor-G3/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/pull2/Vendor-G3/, ~/myfxbook-algos/pull2/screen.csv, ~/myfxbook-algos/pull2/SCREEN_RESULT_2026-11-08.md
 - copies: see evidence/MB-003/

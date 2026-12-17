@@ -1,0 +1,35 @@
+tests 4392  expected false at t>=3: ~6
+discovery pass 4  validation pass 0  test pass 0
+
+DISCOVERY PASSES (net pips per trade):
+                       key  disc_n  disc_gross  disc_cost  disc_net  disc_t  pairs_pos  val_n  val_net  val_t  test_n  test_net  test_t
+SEASON 675 240 fade EURCAD    2075        4.34       1.58      2.77    3.67         -1   1039    -1.42  -1.60     778     -2.76   -3.39
+SEASON 675 240 fade EURAUD    2076        4.48       1.60      2.89    3.53         -1   1039    -0.51  -0.45     778     -3.37   -3.02
+SEASON 660 240 fade EURAUD    2076        4.43       1.60      2.83    3.52         -1   1039     0.29   0.24     778     -2.97   -2.59
+SEASON 660 240 fade EURCAD    2074        4.05       1.58      2.48    3.36         -1   1039    -0.13  -0.15     778     -2.28   -2.74
+
+GROSS EDGE vs COST, discovery, best pattern per family x horizon (by gross t):
+  BREAK  h=  5: best gross  +0.35 pips vs cost 1.59  (BREAK 4 asia 5 fade; n=75107, net t -51.9)  share of patterns with gross>cost 0.0%
+  BREAK  h= 15: best gross  +0.67 pips vs cost 1.59  (BREAK 4 asia 15 fade; n=55842, net t -22.7)  share of patterns with gross>cost 0.0%
+  BREAK  h= 60: best gross  +1.05 pips vs cost 1.59  (BREAK 8 asia 60 fade; n=22240, net t -4.2)  share of patterns with gross>cost 0.0%
+  BREAK  h=240: best gross  +1.68 pips vs cost 1.59  (BREAK 24 asia 240 fade; n=5953, net t +0.2)  share of patterns with gross>cost 4.2%
+  GAP    h=  5: best gross  +3.33 pips vs cost 14.39  (GAP 2 5 fade; n=248, net t -14.3)  share of patterns with gross>cost 0.0%
+  GAP    h= 15: best gross  +7.91 pips vs cost 13.75  (GAP 2 15 fade; n=248, net t -5.7)  share of patterns with gross>cost 0.0%
+  GAP    h= 60: best gross  +9.39 pips vs cost 8.72  (GAP 2 60 fade; n=249, net t +0.5)  share of patterns with gross>cost 25.0%
+  GAP    h=240: best gross +13.41 pips vs cost 8.20  (GAP 2 240 fade; n=249, net t +2.3)  share of patterns with gross>cost 50.0%
+  MOVE   h=  5: best gross  +1.17 pips vs cost 1.72  (MOVE 240 4 all 5 fade; n=1182, net t -1.3)  share of patterns with gross>cost 0.0%
+  MOVE   h= 15: best gross  +1.51 pips vs cost 1.76  (MOVE 240 4 all 15 fade; n=886, net t -0.3)  share of patterns with gross>cost 0.0%
+  MOVE   h= 60: best gross  +4.14 pips vs cost 1.73  (MOVE 240 4 all 60 fade; n=592, net t +1.5)  share of patterns with gross>cost 5.4%
+  MOVE   h=240: best gross  +5.45 pips vs cost 1.60  (MOVE 60 4 asia 240 follow; n=401, net t +0.9)  share of patterns with gross>cost 12.2%
+  SEASON h=  5: best gross  +0.60 pips vs cost 1.68  (SEASON 660 5 follow GBPCAD; n=2076, net t -7.8)  share of patterns with gross>cost 0.0%
+  SEASON h= 15: best gross  +1.26 pips vs cost 1.58  (SEASON 1080 15 follow EURCAD; n=2074, net t -1.4)  share of patterns with gross>cost 0.0%
+  SEASON h= 60: best gross  +2.08 pips vs cost 12.40  (SEASON 0 60 follow EURAUD; n=1973, net t -37.7)  share of patterns with gross>cost 1.3%
+  SEASON h=240: best gross  +4.48 pips vs cost 1.60  (SEASON 675 240 fade EURAUD; n=2076, net t +3.5)  share of patterns with gross>cost 9.2%
+  TRI    h=  5: best gross  +0.46 pips vs cost 10.59  (TRI 4 5 fade; n=9703, net t -61.7)  share of patterns with gross>cost 0.0%
+  TRI    h= 15: best gross  +0.48 pips vs cost 9.44  (TRI 4 15 fade; n=7112, net t -50.1)  share of patterns with gross>cost 0.0%
+  TRI    h= 60: best gross  +0.67 pips vs cost 5.73  (TRI 4 60 fade; n=4251, net t -13.8)  share of patterns with gross>cost 0.0%
+  TRI    h=240: best gross  +0.44 pips vs cost 3.98  (TRI 2 240 follow; n=8308, net t -8.5)  share of patterns with gross>cost 0.0%
+  VOLX   h=  5: best gross  +0.49 pips vs cost 1.92  (VOLX 2 5 fade; n=80575, net t -36.2)  share of patterns with gross>cost 0.0%
+  VOLX   h= 15: best gross  +0.62 pips vs cost 1.94  (VOLX 2 15 fade; n=71451, net t -20.9)  share of patterns with gross>cost 0.0%
+  VOLX   h= 60: best gross  +1.37 pips vs cost 1.98  (VOLX 4 60 follow; n=6244, net t -1.1)  share of patterns with gross>cost 0.0%
+  VOLX   h=240: best gross  +1.24 pips vs cost 2.05  (VOLX 3 240 fade; n=10514, net t -1.5)  share of patterns with gross>cost 0.0%

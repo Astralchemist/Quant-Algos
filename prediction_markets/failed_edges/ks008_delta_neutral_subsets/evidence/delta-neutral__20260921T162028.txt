@@ -1,0 +1,20 @@
+DELTA-NEUTRAL SUBSET: only hedge the legs carrying real probability mass
+  tails are near-worthless -> cheap to TAKE (fee = 0.07*p*(1-p) collapses at p->0)
+
+event                       live legs  dead legs   margin  take-dead cost       NET  viable
+KXHIGHCHI -26SEP21                  3          3  +0.0100         0.0341$   -0.0241      no
+KXHIGHCHI -26SEP22                  3          3  -0.0200         0.0354$   -0.0554      no
+KXHIGHLAX -26SEP21                  2          4  -0.0100         0.0474$   -0.0574      no
+KXHIGHLAX -26SEP22                  4          2  -0.0100         0.0227$   -0.0327      no
+KXHIGHMIA -26SEP21                  2          4  +0.0500         0.0554$   -0.0054      no
+KXHIGHMIA -26SEP22                  3          3  +0.0700         0.0354$   +0.0346     YES
+KXHIGHNY -26SEP21                   2          4  +0.0100         0.0548$   -0.0448      no
+KXHIGHNY -26SEP22                   4          2  +0.0300         0.0221$   +0.0079      no
+KXHIGHTATL -26SEP21                 3          3  +0.0300         0.0321$   -0.0021      no
+KXHIGHTATL -26SEP22                 4          2  +0.2100         0.0753$   +0.1347     YES
+KXHIGHTDAL -26SEP21                 3          3  -0.0100         0.0434$   -0.0534      no
+KXHIGHTDAL -26SEP22                 4          2  +0.0600         0.0234$   +0.0366     YES
+
+  live = mid >= 5c (carries real mass) | dead = mid < 5c (tail)
+  strategy: MAKE the live legs, TAKE the dead ones to complete the set.
+Shell cwd was reset to /Users/bob

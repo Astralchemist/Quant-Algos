@@ -1,0 +1,11 @@
+e5d70e57b55ed227428d9bec5ccf7376b172f68f51c3cec4c569216548a3627a  ~/Development/algo-scan/code/scan.py
+b8f5bed1e75afa685a3e6208b793b79d2c302e2775b87f4e170a5d12cc49b663  ~/Development/algo-scan/code/mr_engine.py
+bb0281d1f9bbc8467cc541ec35a2dce1b521cf4e70ea9ae5fa1b3ce3becebf65  ~/Development/algo-scan/code/snr.py
+dc8a9623f470e3ec564e5b517fd47b5ada27fbabe1c976d5ff4394806ed2dbee  ~/Development/algo-scan/code/env_scan.py
+65a64e27693e5d5c7b16ad2ae7e46bd5fefbc3c9b8c019da20d94a6246c2aec4  ~/Development/algo-scan/code/true_r_report.py
+8846d663266010d7caf789c6059c9ba9671c578899c8eac1946ef0bf88afbe1a  ~/Development/algo-scan/code/final_eval.py
+8086f0a9ec887ffe0230f089163e46a45d752a8c036d7fe48443db5eaed08dc1  ~/Development/algo-scan/code/gate_compare.py
+04507383f8859d17ef660b928706dff1c09ab04b666f3a3532ca5c17bf50f111  ~/Development/algo-scan/code/exit_study.py
+ca918b072145c8fcf694fd44a6cba7edc07c3739d6af9558ac6aecc32cc90c84  ~/Development/algo-scan/code/null_signal.py
+e2d9126600e932e775967b1ae6d848cc68edcc98c14462edd1130d86d86596c3  ~/Development/algo-scan/code/null_day.py
+b0b71e496b979b6c3aa85f6f648445d01bb83af4dde54a95afef2bf6d2489fba  ~/Development/algo-scan/code/scan_daily.py

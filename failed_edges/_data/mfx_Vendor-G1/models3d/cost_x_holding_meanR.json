@@ -1,0 +1,47 @@
+{
+"title": "Vendor-G1: mean R +45.533/trade as traded; breaks even at +356.2 extra pips",
+"subtitle": "EXPLORATORY: vendor trades re-costed; holding is observed, not a parameter",
+"x": [
+"0.0-0.0h",
+"0.0-0.5h"
+],
+"y": [
+"0",
+"0.5",
+"1",
+"1.5",
+"2",
+"3"
+],
+"Z": [
+[
+68.5590062111801,
+-16.721417069243156
+],
+[
+68.49508281573497,
+-16.785340464688286
+],
+[
+68.43115942028986,
+-16.849263860133426
+],
+[
+68.36723602484471,
+-16.913187255578556
+],
+[
+68.30331262939958,
+-16.977110651023697
+],
+[
+68.17546583850933,
+-17.104957441913957
+]
+],
+"xlabel": "holding-time bucket (quintiles)",
+"ylabel": "extra cost (pips/trade)",
+"zlabel": "mean net R/trade",
+"mark": null,
+"note": ""
+}

@@ -46,6 +46,12 @@ Swing-trading rules on daily charts: "buy strength" and N-day breakouts. They ar
 ## What would revive it
 Nothing; closed. Slow weekly trend was tested separately (FX-030).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/scan_daily.py`, `results/daily/` (dmom CSV is 1.3 MB, not copied)
 - copies under [evidence/](evidence/)

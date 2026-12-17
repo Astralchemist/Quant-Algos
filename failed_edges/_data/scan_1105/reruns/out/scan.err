@@ -1,0 +1,26 @@
+loaded GBPCAD 113877
+loaded EURAUD 122097
+loaded USDCAD 124844
+loaded EURCAD 93522
+loaded AUDCAD 93518
+loaded XAUUSD 66012
+fade 58320
+fade 5000
+fade 10000
+fade 15000
+fade 20000
+fade 25000
+fade 30000
+fade 35000
+fade 40000
+fade 45000
+fade 50000
+done fade 54432
+brk 4050
+done brk 4050
+brkall 20
+done brkall 20
+mr 240
+done mr 240
+season 120
+done season 120

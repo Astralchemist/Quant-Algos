@@ -1,0 +1,30 @@
+{
+"title": "Fading silver bursts loses in all 6 cells; longer holds lose less, none reaches zero",
+"subtitle": "",
+"x": [
+"30",
+"60",
+"120"
+],
+"y": [
+"0.12",
+"0.2"
+],
+"Z": [
+[
+-15.14,
+-14.6,
+-13.12
+],
+[
+-10.73,
+-10.01,
+-5.29
+]
+],
+"xlabel": "hold (s)",
+"ylabel": "burst X (% of price)",
+"zlabel": "net $/lot per trade",
+"mark": null,
+"note": ""
+}

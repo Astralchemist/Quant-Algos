@@ -46,6 +46,12 @@ A second, stricter round of the open search after round 1's candidate showed no 
 ## What would revive it
 "a different kind of edge, not more draws from this space" (PROTOCOL_REPORT.md: round 2 section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_grid_search_r2`](../../../failed_edges/_data/mega_grid_search_r2/): [metrics](../../../failed_edges/_data/mega_grid_search_r2/metrics/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_search_r2.md, search_r2.sha256, search_r2.py, search_r2.log, search_r2/NO_CANDIDATE.json
 - copies under [evidence/](evidence/)

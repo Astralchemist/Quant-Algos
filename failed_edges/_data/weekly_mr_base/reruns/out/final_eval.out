@@ -1,0 +1,12 @@
+base                       n= 2412 win=0.51 meanR=+0.068 CAGR=  1.7% DD= 5.9% Sh=1.25 posY=15/19 top5%= 25%
+vol_filter                 n= 2339 win=0.51 meanR=+0.066 CAGR=  1.6% DD= 5.5% Sh=1.20 posY=14/19 top5%= 25%
+lowvol x0.7                n= 2771 win=0.44 meanR=+0.064 CAGR=  1.9% DD= 9.3% Sh=0.95 posY=13/19 top5%= 28%
+delay 1h                   n= 2283 win=0.50 meanR=+0.053 CAGR=  1.3% DD= 7.6% Sh=1.02 posY=13/19 top5%= 25%
+cost x2 +0.5               n= 2349 win=0.49 meanR=+0.032 CAGR=  0.8% DD= 7.6% Sh=0.58 posY=14/19 top5%= 26%
+cost x3 +0.8               n= 2361 win=0.48 meanR=-0.003 CAGR= -0.1% DD=12.1% Sh=-0.05 posY=10/19 top5%= 27%
+lowvol + x2                n= 2602 win=0.46 meanR=+0.024 CAGR=  0.6% DD=11.8% Sh=0.38 posY=11/19 top5%= 28%
+delay2 + x3                n= 2274 win=0.48 meanR=-0.025 CAGR= -0.6% DD=16.2% Sh=-0.49 posY=8/19 top5%= 26%
+highvol x1.5               n= 2016 win=0.53 meanR=+0.056 CAGR=  1.2% DD= 4.2% Sh=1.37 posY=13/19 top5%= 24%
+vol>1                      n= 1944 win=0.53 meanR=+0.073 CAGR=  1.5% DD= 3.4% Sh=1.42 posY=16/19 top5%= 24%
+vol>1 cost x2              n= 1951 win=0.51 meanR=+0.046 CAGR=  0.9% DD= 3.9% Sh=0.88 posY=14/19 top5%= 24%
+vol>1 cost x3              n= 1961 win=0.50 meanR=+0.016 CAGR=  0.3% DD= 5.7% Sh=0.31 posY=11/19 top5%= 25%

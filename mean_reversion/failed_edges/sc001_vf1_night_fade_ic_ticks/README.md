@@ -82,6 +82,14 @@ Vendor-F1-EURAUD is a 7.8-year real MyFxBook account with 6 % drawdown (`~/myfxb
 ## What would revive it
 Nothing at IC Markets costs; closed. See DK-003 for the break-even commission ($3.43/lot on the 2006-2010 holdout).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`vf1_momo`](../../../failed_edges/_data/vf1_momo/): [metrics](../../../failed_edges/_data/vf1_momo/metrics/), [models3d](../../../failed_edges/_data/vf1_momo/models3d/)
+- [`vendor-F1-research`](../../../failed_edges/_data/vendor-F1-research/): [metrics](../../../failed_edges/_data/vendor-F1-research/metrics/), [reruns](../../../failed_edges/_data/vendor-F1-research/reruns/), [models3d](../../../failed_edges/_data/vendor-F1-research/models3d/)
+- [`vf1_tick_grid`](../../../failed_edges/_data/vf1_tick_grid/): [metrics](../../../failed_edges/_data/vf1_tick_grid/metrics/), [models3d](../../../failed_edges/_data/vf1_tick_grid/models3d/)
+
 ## Evidence
 - ~/vendor-F1-research/research.py, research_momo.py, sim_ticks.py, grid_results.csv, momo_results.csv, tick_grid.csv (6.2 MB, not copied), run.out, sim.out, sim.err, RUNS.md, DATA_VALIDATION.md
 - ~/duka/PREREGISTERED_cost_variants.md (cost arithmetic)

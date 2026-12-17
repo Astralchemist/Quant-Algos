@@ -75,6 +75,13 @@ Stacking "confluences" is common retail advice: only take the trade when several
 ## What would revive it
 Nothing; closed. A filter needs a base rule that works out of sample first.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+- [`weekly_mr_base`](../../../failed_edges/_data/weekly_mr_base/): [metrics](../../../failed_edges/_data/weekly_mr_base/metrics/), [reruns](../../../failed_edges/_data/weekly_mr_base/reruns/), [models3d](../../../failed_edges/_data/weekly_mr_base/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/ENVIRONMENT.md, `code/env_scan.py`, `results/env_scan.csv`, `results/pattern_trades.csv`
 - copies under [evidence/](evidence/)

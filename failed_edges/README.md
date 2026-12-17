@@ -8,6 +8,7 @@ The other categories in this repo show how a strategy is built; this one shows w
 **Vendors are anonymised.** Third-party MyFxBook systems appear as `Vendor-G1`, `Vendor-F1` and so on (G gold, F forex, C crypto, T trend).
 
 **Layout.** Each edge lives in the strategy category it belongs to, under `<category>/failed_edges/<edge>/` (for example `mean_reversion/failed_edges/`), next to that category's templates. This index links all 92; edges that fit no single category (simulator bugs, the vendor screen, cost claims) stay in this folder. Each edge folder has `README.md` (the profile), `evidence/` (verbatim outputs it cites), `metrics/` and `reproduce/` where a study exists, and `chart.png` (one 3D surface). Raw market data is not in the repo; each profile names its source. Shared helpers for the `reproduce/` scripts are in [_common](_common/); the metric battery is in [_shared/metrics](../_shared/metrics/).
+Result data for every study (trade lists, variant tables, rerun outputs, 3D model data) is in [_data](_data/README.md); each profile's **Data** section links its own. LEAN variant outputs are under [_engines/lean](_engines/lean/README.md), LEAN-V results under [_engines/leanv/results](_engines/leanv/results/).
 Paths starting with `~/` refer to our private research tree and are kept so each number stays traceable.
 
 

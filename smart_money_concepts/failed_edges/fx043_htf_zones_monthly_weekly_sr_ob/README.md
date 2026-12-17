@@ -48,6 +48,12 @@ Monthly S/R (primary), weekly S/R, monthly OB and weekly OB zones hold more ofte
 ## What would revive it
 Nothing; closed. Stacking zones made it worse (FX-044).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`htf_zones`](../../../failed_edges/_data/htf_zones/): [metrics](../../../failed_edges/_data/htf_zones/metrics/), [reruns](../../../failed_edges/_data/htf_zones/reruns/), [models3d](../../../failed_edges/_data/htf_zones/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_htf.md, htf.sha256, htf.py, htf_build_crypto.py, htf.out
 - copies under [evidence/](evidence/)

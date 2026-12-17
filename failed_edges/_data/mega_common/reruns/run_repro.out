@@ -1,0 +1,4 @@
+[heavy.py] slots=2 rc=0 wall=1311.6s cmd=python3 sweep.py
+[heavy.py] slots=2 rc=0 wall=1558.6s cmd=python3 sweep2.py
+[heavy.py] slots=2 rc=0 wall=42.3s cmd=python3 families.py grid
+REPRO_DONE Thu Nov 12 13:21:46 UTC 2026

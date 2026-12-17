@@ -1,0 +1,26 @@
+selected {'rsi_i': 2.0, 'step': 1.0, 'legs': 8.0, 'tpb': 0.3, 'stop': 8.0, 'gate': 0.0, 'hold': 240.0}
+prepped 19 pairs 13s
+cost grid done 14s
+OFAT 59 done 17s
+  LHS 0/10000 17s
+  LHS 500/10000 41s
+  LHS 1000/10000 66s
+  LHS 1500/10000 91s
+  LHS 2000/10000 116s
+  LHS 2500/10000 142s
+  LHS 3000/10000 168s
+  LHS 3500/10000 194s
+  LHS 4000/10000 220s
+  LHS 4500/10000 246s
+  LHS 5000/10000 270s
+  LHS 5500/10000 295s
+  LHS 6000/10000 320s
+  LHS 6500/10000 344s
+  LHS 7000/10000 370s
+  LHS 7500/10000 396s
+  LHS 8000/10000 421s
+  LHS 8500/10000 444s
+  LHS 9000/10000 470s
+  LHS 9500/10000 496s
+done 10121 new variants in 521s
+[heavy.py] slots=1 rc=0 wall=524.1s cmd=~/failed-edges/.venv/bin/python extend_variants.py mega_grid 10000

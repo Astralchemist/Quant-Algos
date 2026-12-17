@@ -1,0 +1,26 @@
+BREAKEVEN EDGE — how mispriced must a contract be before a TAKER profits?
+
+ price  fee/side(c)  half-spread  breakeven edge  as % of price
+  0.50        1.75c        0.50c           2.25c          4.50%
+  0.75        1.31c        0.50c           1.81c          2.42%
+  0.90        0.63c        0.50c           1.13c          1.26%
+  0.95        0.33c        0.50c           0.83c          0.88%
+  0.99        0.07c        0.50c           0.57c          0.58%
+
+
+MAKER (fee=0, EARNS the tick) — edge needed just to break even on adverse selection:
+
+  p=0.5: captures 1c/share round trip, pays 0 fee.  Loses if filled flow is right >0.5c more often than wrong.
+  p=0.95: captures 1c/share round trip, pays 0 fee.  Loses if filled flow is right >0.5c more often than wrong.
+
+
+CROSS-VENUE ARB — YES(venue A) + NO(venue B) must cost < $1.00 net of costs
+
+ YES px   NO px    sum  gross edge  costs both legs      net
+   0.52    0.46   0.98       2.00c            4.49c   -2.49c
+   0.60    0.38   0.98       2.00c            4.33c   -2.33c
+   0.95    0.04   0.99       1.00c            1.60c   -0.60c
+   0.97    0.02   0.99       1.00c            1.34c   -0.34c
+
+NOTE: 'costs both legs' assumes taker on both sides at the documented 0.07 crypto rate.
+Kalshi perps fees are ~100x lower (sub-basis-point), so the arb threshold there is far tighter.

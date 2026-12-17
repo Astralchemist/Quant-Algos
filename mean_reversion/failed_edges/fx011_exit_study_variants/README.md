@@ -74,6 +74,13 @@ Exit tuning is a standard retail tip: "let winners run, cut losers, take partial
 ## What would revive it
 Nothing; closed. "Breakeven, take-profit, trailing stops and overlays change the shape of the losses, not the sign" (mega_sweep/CONCLUSIONS.md: "Why it fails").
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+- [`weekly_mr_base`](../../../failed_edges/_data/weekly_mr_base/): [metrics](../../../failed_edges/_data/weekly_mr_base/metrics/), [reruns](../../../failed_edges/_data/weekly_mr_base/reruns/), [models3d](../../../failed_edges/_data/weekly_mr_base/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/exit_study.py`, `results/exit_study.log`, `results/exit_study.csv`, AGENT_NOTES.md
 - copies under [evidence/](evidence/)

@@ -48,6 +48,13 @@ It is a staple of retail trading courses and many commercial EAs (inference). It
 ## What would revive it
 Nothing on H1 FX at retail cost; closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+- [`scan_1105_brk`](../../../failed_edges/_data/scan_1105_brk/): [metrics](../../../failed_edges/_data/scan_1105_brk/metrics/), [reruns](../../../failed_edges/_data/scan_1105_brk/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_brk.csv` (1.99 MB, not copied), `results/rest.log`
 - copies under [evidence/](evidence/)

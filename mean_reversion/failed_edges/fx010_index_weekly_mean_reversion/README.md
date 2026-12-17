@@ -72,6 +72,12 @@ A transplant of the FX weekly MR to equity indices. "Buy the dip" on indices is 
 ## What would revive it
 Nothing; closed. The opposite (index trend) was tested separately in FX-034.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`index_weekly_mr`](../../../failed_edges/_data/index_weekly_mr/): [metrics](../../../failed_edges/_data/index_weekly_mr/metrics/), [reruns](../../../failed_edges/_data/index_weekly_mr/reruns/), [models3d](../../../failed_edges/_data/index_weekly_mr/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/index_mr.py`, `results/index_scan.csv`, AGENT_NOTES.md
 - copies under [evidence/](evidence/)

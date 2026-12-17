@@ -1,0 +1,6 @@
+2006-01-01 00:00:00 Launching analysis for FailedEdges.Ict with LEAN Engine v2.5.0.0
+2006-01-01 00:00:00 Ict cell=IFVG rr=2 hold=48 min-risk=0.25 gap=0.25 fade=False
+2006-01-01 00:00:00 FE params: pairs=AUDCAD|AUDJPY|AUDNZD|AUDUSD|EURCAD|EURCHF|EURGBP|EURJPY|EURNZD|EURUSD|GBPAUD|GBPCAD|GBPCHF|GBPJPY|GBPUSD|NZDCAD|NZDUSD|USDCHF|USDJPY risk=0.0001 slip=0 swap=off comm=3.5 stopfill=lean sweep=True trade-start=2007-01-01 trade-end=2026-01-01
+2007-01-02 06:00:00 Warning: To meet brokerage precision requirements, order StopPrice was rounded to 233.144 from 233.1435
+2026-01-01 00:00:00 FE end: open trades not logged 5, skipped entries 0
+2026-01-01 00:00:00 Algorithm Id:(FailedEdges.Ict) completed in 323.30 seconds at 7k data points per second. Processing total of 2,372,425 data points.

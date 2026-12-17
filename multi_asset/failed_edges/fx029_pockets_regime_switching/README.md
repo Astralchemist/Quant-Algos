@@ -66,6 +66,12 @@ Equity-curve trading: "turn the system off when it is losing". It is common reta
 ## What would revive it
 "a switch whose positive share beats the scrambled 95th percentile on fresh 2026+ data" (PROTOCOL_REPORT.md: pockets section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`protocol_pockets_portfolio`](../../../failed_edges/_data/protocol_pockets_portfolio/): [metrics](../../../failed_edges/_data/protocol_pockets_portfolio/metrics/), [reruns](../../../failed_edges/_data/protocol_pockets_portfolio/reruns/), [models3d](../../../failed_edges/_data/protocol_pockets_portfolio/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_pockets.md, pockets.sha256, pockets.py, pockets.out
 - copies under [evidence/](evidence/)

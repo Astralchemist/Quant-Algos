@@ -82,6 +82,12 @@ It reconstructs the entry of the "Vendor-G1" vendor EA on MyFxBook (+2,936 %, se
 ## What would revive it
 A target several times the cost ($1.5-2+/oz) with a positive gross on fresh data. DK-006 tried that and failed, so this line is closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_Vendor-G1`](../../../failed_edges/_data/duka_Vendor-G1/): [metrics](../../../failed_edges/_data/duka_Vendor-G1/metrics/), [reruns](../../../failed_edges/_data/duka_Vendor-G1/reruns/), [models3d](../../../failed_edges/_data/duka_Vendor-G1/models3d/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_Vendor-G1.md, ~/duka/prereg_gold.sha256, ~/duka/gold_burst_eval.py, ~/duka/gold_trigger.sh
 - ~/duka/gold_holdout.out (729 KB, not copied: over 500 KB)

@@ -1,0 +1,36 @@
+Total Orders 3080
+Average Win 0.23%
+Average Loss -0.19%
+Compounding Annual Return 0.354%
+Drawdown 10.500%
+Expectancy 0.043
+Start Equity 100000
+End Equity 107335.35
+Net Profit 7.335%
+Sharpe Ratio -1.238
+Sortino Ratio -0.994
+Probabilistic Sharpe Ratio 0%
+Loss Rate 53%
+Win Rate 47%
+Profit-Loss Ratio 1.24
+Alpha 0
+Beta 0
+Annual Standard Deviation 0.016
+Annual Variance 0
+Information Ratio 0.157
+Tracking Error 0.016
+Treynor Ratio 0
+Total Fees $2877.51
+Estimated Strategy Capacity $2400000.00
+Lowest Capacity Asset EURCAD 8G
+Portfolio Turnover 12.12%
+Drawdown Recovery 3221
+runtime: Equity $107,335.35
+runtime: Fees -$2,877.51
+runtime: Holdings $0.00
+runtime: Net Profit $10,005.75
+runtime: Probabilistic Sharpe Ratio 0%
+runtime: Return 7.34%
+runtime: Unrealized $0.00
+runtime: Volume $87,748,971.27
+runtime_s 44

@@ -1,0 +1,592 @@
+$ LEAN-V config set commission_bps 0.9436
+commission_bps = 0.9436
+$ LEAN-V config set slippage_bps 0.1564
+slippage_bps = 0.1564
+$ LEAN-V backtest mean_reversion_rsi --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+mean_reversion_rsi [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         881
+  total return   -41.75%
+  sharpe         -0.61
+  sortino        -0.83
+  max drawdown   42.35%
+  win rate       60.4%
+  profit factor  0.76
+  class metric   excess_psr = 0.005: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy mean_reversion_rsi`.
+exit=0
+$ LEAN-V backtest ema_crossover --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+ema_crossover [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2627
+  total return   -64.03%
+  sharpe         -0.74
+  sortino        -1.08
+  max drawdown   64.78%
+  win rate       27.1%
+  profit factor  0.81
+  class metric   excess_psr = 0.006: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy ema_crossover`.
+exit=0
+$ LEAN-V backtest bbands_breakout --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+bbands_breakout [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2450
+  total return   -62.17%
+  sharpe         -0.93
+  sortino        -1.38
+  max drawdown   62.83%
+  win rate       32.9%
+  profit factor  0.77
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy bbands_breakout`.
+exit=0
+$ LEAN-V backtest macd_momentum --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+macd_momentum [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2507
+  total return   -54.28%
+  sharpe         -0.91
+  sortino        -1.30
+  max drawdown   54.46%
+  win rate       31.8%
+  profit factor  0.78
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy macd_momentum`.
+exit=0
+$ LEAN-V backtest vwap_reversion --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+vwap_reversion [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         8762
+  total return   -78.12%
+  sharpe         -1.89
+  sortino        -2.58
+  max drawdown   78.17%
+  win rate       51.0%
+  profit factor  0.73
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy vwap_reversion`.
+exit=0
+$ LEAN-V backtest fx001_0200_fade --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx001_0200_fade [astrological] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         746
+  total return   -8.22%
+  sharpe         -0.23
+  sortino        -0.32
+  max drawdown   11.97%
+  win rate       38.9%
+  profit factor  0.92
+  class metric   phase_placebo_p = 0.020: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx001_0200_fade`.
+exit=0
+$ LEAN-V backtest fx002_h7_L24_fade --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx002_h7_L24_fade [astrological] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         252
+  total return   -3.99%
+  sharpe         -0.16
+  sortino        -0.22
+  max drawdown   8.50%
+  win rate       56.7%
+  profit factor  0.91
+  class metric   phase_placebo_p = 0.170: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx002_h7_L24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_fade --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk168_fade [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1988
+  total return   -32.31%
+  sharpe         -0.61
+  sortino        -0.84
+  max drawdown   33.64%
+  win rate       33.5%
+  profit factor  0.88
+  class metric   excess_psr = 0.011: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_follow --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk168_follow [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1425
+  total return   -37.28%
+  sharpe         -0.88
+  sortino        -1.23
+  max drawdown   37.28%
+  win rate       31.5%
+  profit factor  0.80
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk24_fade --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk24_fade [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         5092
+  total return   -64.76%
+  sharpe         -1.01
+  sortino        -1.39
+  max drawdown   65.85%
+  win rate       33.4%
+  profit factor  0.88
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk24_follow --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk24_follow [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         3951
+  total return   -75.88%
+  sharpe         -1.62
+  sortino        -2.27
+  max drawdown   76.13%
+  win rate       31.0%
+  profit factor  0.79
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk96_fade --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk96_fade [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2613
+  total return   -44.29%
+  sharpe         -0.80
+  sortino        -1.11
+  max drawdown   44.59%
+  win rate       33.1%
+  profit factor  0.86
+  class metric   excess_psr = 0.001: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk96_follow --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_brk96_follow [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1946
+  total return   -48.15%
+  sharpe         -1.06
+  sortino        -1.48
+  max drawdown   48.23%
+  win rate       31.3%
+  profit factor  0.80
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_follow`.
+exit=0
+$ LEAN-V backtest fx003_dch168_upper --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx003_dch168_upper [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         0
+  total return   +0.00%
+  sharpe         0.00
+  sortino        0.00
+  max drawdown   0.00%
+  win rate       0.0%
+  profit factor  0.00
+  class metric   excess_psr = NaN: not enough data (0 trades)
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_dch168_upper`.
+exit=0
+$ LEAN-V backtest fx004_bb20 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_bb20 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         3084
+  total return   -38.36%
+  sharpe         -0.60
+  sortino        -0.87
+  max drawdown   40.46%
+  win rate       51.0%
+  profit factor  0.89
+  class metric   excess_psr = 0.011: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_bb20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e15 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z24_e15 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         3482
+  total return   -45.51%
+  sharpe         -0.73
+  sortino        -1.05
+  max drawdown   46.83%
+  win rate       51.7%
+  profit factor  0.88
+  class metric   excess_psr = 0.003: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e15`.
+exit=0
+$ LEAN-V backtest fx004_z24_e20 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z24_e20 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2612
+  total return   -37.50%
+  sharpe         -0.62
+  sortino        -0.88
+  max drawdown   39.02%
+  win rate       49.3%
+  profit factor  0.89
+  class metric   excess_psr = 0.011: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z24_e25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1687
+  total return   -31.71%
+  sharpe         -0.61
+  sortino        -0.87
+  max drawdown   33.14%
+  win rate       47.4%
+  profit factor  0.86
+  class metric   excess_psr = 0.009: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e25`.
+exit=0
+$ LEAN-V backtest fx004_z48_e15 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z48_e15 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2274
+  total return   -27.02%
+  sharpe         -0.38
+  sortino        -0.55
+  max drawdown   33.61%
+  win rate       44.8%
+  profit factor  0.92
+  class metric   excess_psr = 0.096: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e15`.
+exit=0
+$ LEAN-V backtest fx004_z48_e20 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z48_e20 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1664
+  total return   -24.97%
+  sharpe         -0.38
+  sortino        -0.55
+  max drawdown   26.50%
+  win rate       41.0%
+  profit factor  0.91
+  class metric   excess_psr = 0.094: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e20`.
+exit=0
+$ LEAN-V backtest fx004_z48_e25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z48_e25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1053
+  total return   -24.86%
+  sharpe         -0.47
+  sortino        -0.66
+  max drawdown   25.25%
+  win rate       38.5%
+  profit factor  0.86
+  class metric   excess_psr = 0.037: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e25`.
+exit=0
+$ LEAN-V backtest fx004_z96_e15 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z96_e15 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1483
+  total return   -16.41%
+  sharpe         -0.22
+  sortino        -0.31
+  max drawdown   22.15%
+  win rate       37.1%
+  profit factor  0.94
+  class metric   excess_psr = 0.281: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e15`.
+exit=0
+$ LEAN-V backtest fx004_z96_e20 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z96_e20 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1146
+  total return   -24.13%
+  sharpe         -0.38
+  sortino        -0.54
+  max drawdown   26.13%
+  win rate       31.8%
+  profit factor  0.89
+  class metric   excess_psr = 0.119: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e20`.
+exit=0
+$ LEAN-V backtest fx004_z96_e25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx004_z96_e25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         745
+  total return   -17.31%
+  sharpe         -0.30
+  sortino        -0.43
+  max drawdown   19.72%
+  win rate       29.4%
+  profit factor  0.89
+  class metric   excess_psr = 0.151: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e25`.
+exit=0
+$ LEAN-V backtest fx005_dow_fri_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx005_dow_fri_long [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         989
+  total return   -31.69%
+  sharpe         -0.42
+  sortino        -0.59
+  max drawdown   33.48%
+  win rate       47.1%
+  profit factor  0.84
+  class metric   yearly_hit_p = 0.820: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_fri_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_mon_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx005_dow_mon_long [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         992
+  total return   -22.19%
+  sharpe         -0.32
+  sortino        -0.46
+  max drawdown   26.52%
+  win rate       48.5%
+  profit factor  0.87
+  class metric   yearly_hit_p = 0.676: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_mon_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_thu_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx005_dow_thu_long [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         991
+  total return   -33.04%
+  sharpe         -0.34
+  sortino        -0.42
+  max drawdown   41.62%
+  win rate       49.3%
+  profit factor  0.86
+  class metric   yearly_hit_p = 0.820: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_thu_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_tue_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx005_dow_tue_long [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         992
+  total return   -6.03%
+  sharpe         -0.05
+  sortino        -0.08
+  max drawdown   18.60%
+  win rate       50.4%
+  profit factor  0.98
+  class metric   yearly_hit_p = 0.010: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_tue_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_wed_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx005_dow_wed_long [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         991
+  total return   -46.05%
+  sharpe         -0.73
+  sortino        -0.99
+  max drawdown   49.42%
+  win rate       47.6%
+  profit factor  0.75
+  class metric   yearly_hit_p = 0.916: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_wed_long`.
+exit=0
+$ LEAN-V backtest fx006_dbrk20 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx006_dbrk20 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         133
+  total return   -46.26%
+  sharpe         -0.50
+  sortino        -0.68
+  max drawdown   47.28%
+  win rate       41.4%
+  profit factor  0.69
+  class metric   excess_psr = 0.084: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dbrk20`.
+exit=0
+$ LEAN-V backtest fx006_dmom120 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx006_dmom120 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         167
+  total return   -22.27%
+  sharpe         -0.15
+  sortino        -0.22
+  max drawdown   29.58%
+  win rate       47.9%
+  profit factor  0.90
+  class metric   excess_psr = 0.559: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dmom120`.
+exit=0
+$ LEAN-V backtest fx006_ema120_480 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx006_ema120_480 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         170
+  total return   -35.67%
+  sharpe         -0.28
+  sortino        -0.36
+  max drawdown   39.39%
+  win rate       22.4%
+  profit factor  0.68
+  class metric   excess_psr = 0.189: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_ema120_480`.
+exit=0
+$ LEAN-V backtest fx007_v2_atrgate --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_v2_atrgate [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         357
+  total return   +2.32%
+  sharpe         0.05
+  sortino        0.08
+  max drawdown   10.75%
+  win rate       37.8%
+  profit factor  1.03
+  class metric   excess_psr = 0.672: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_v2_atrgate`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e20_sl25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         750
+  total return   -10.27%
+  sharpe         -0.13
+  sortino        -0.19
+  max drawdown   17.11%
+  win rate       32.7%
+  profit factor  0.95
+  class metric   excess_psr = 0.411: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl35 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e20_sl35 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         655
+  total return   -13.02%
+  sharpe         -0.16
+  sortino        -0.23
+  max drawdown   18.30%
+  win rate       40.6%
+  profit factor  0.94
+  class metric   excess_psr = 0.368: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl50 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e20_sl50 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         578
+  total return   -6.14%
+  sharpe         -0.05
+  sortino        -0.08
+  max drawdown   18.47%
+  win rate       52.2%
+  profit factor  0.98
+  class metric   excess_psr = 0.569: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e25_sl25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         483
+  total return   -1.11%
+  sharpe         -0.00
+  sortino        -0.00
+  max drawdown   13.17%
+  win rate       31.5%
+  profit factor  1.00
+  class metric   excess_psr = 0.598: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl35 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e25_sl35 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         434
+  total return   -0.90%
+  sharpe         0.00
+  sortino        0.01
+  max drawdown   11.22%
+  win rate       39.4%
+  profit factor  1.00
+  class metric   excess_psr = 0.616: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl50 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e25_sl50 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         398
+  total return   +1.94%
+  sharpe         0.05
+  sortino        0.07
+  max drawdown   13.18%
+  win rate       50.3%
+  profit factor  1.02
+  class metric   excess_psr = 0.696: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl25 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e30_sl25 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         265
+  total return   -7.88%
+  sharpe         -0.17
+  sortino        -0.24
+  max drawdown   13.18%
+  win rate       29.8%
+  profit factor  0.89
+  class metric   excess_psr = 0.303: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl35 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e30_sl35 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         242
+  total return   +4.45%
+  sharpe         0.10
+  sortino        0.15
+  max drawdown   7.89%
+  win rate       40.1%
+  profit factor  1.07
+  class metric   excess_psr = 0.727: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl50 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx007_wz168_e30_sl50 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         227
+  total return   +0.99%
+  sharpe         0.03
+  sortino        0.05
+  max drawdown   10.50%
+  win rate       49.8%
+  profit factor  1.02
+  class metric   excess_psr = 0.642: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl50`.
+exit=0
+$ LEAN-V backtest fx008_rsi14_dip --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx008_rsi14_dip [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1280
+  total return   -24.11%
+  sharpe         -0.43
+  sortino        -0.61
+  max drawdown   24.63%
+  win rate       50.1%
+  profit factor  0.89
+  class metric   excess_psr = 0.059: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi14_dip`.
+exit=0
+$ LEAN-V backtest fx008_rsi50_stoch_cross --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx008_rsi50_stoch_cross [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         773
+  total return   -17.90%
+  sharpe         -0.72
+  sortino        -0.95
+  max drawdown   18.55%
+  win rate       48.9%
+  profit factor  0.79
+  class metric   excess_psr = 0.002: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi50_stoch_cross`.
+exit=0
+$ LEAN-V backtest fx012_thursday --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx012_thursday [seasonal] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         117
+  total return   +1.42%
+  sharpe         0.05
+  sortino        0.07
+  max drawdown   8.39%
+  win rate       43.6%
+  profit factor  1.05
+  class metric   yearly_hit_p = 0.180: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_thursday`.
+exit=0
+$ LEAN-V backtest fx012_trend_sma1000 --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx012_trend_sma1000 [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         91
+  total return   +3.39%
+  sharpe         0.13
+  sortino        0.18
+  max drawdown   7.20%
+  win rate       47.3%
+  profit factor  1.14
+  class metric   excess_psr = 0.763: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_trend_sma1000`.
+exit=0
+$ LEAN-V backtest fx030_tsmom21d --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx030_tsmom21d [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         1016
+  total return   -42.48%
+  sharpe         -0.36
+  sortino        -0.47
+  max drawdown   44.23%
+  win rate       24.4%
+  profit factor  0.72
+  class metric   excess_psr = 0.103: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx030_tsmom21d`.
+exit=0
+$ LEAN-V backtest fx037_tue_1000_long --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx037_tue_1000_long [astrological] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         990
+  total return   -10.77%
+  sharpe         -0.32
+  sortino        -0.79
+  max drawdown   13.64%
+  win rate       42.1%
+  profit factor  0.82
+  class metric   phase_placebo_p = 0.140: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx037_tue_1000_long`.
+exit=0
+$ LEAN-V backtest fx045_dbreak_2r --data .leanv/data/algoscan/USDCHF-mid/1h.csv
+fx045_dbreak_2r [technical] on 118602 bars of .leanv/data/algoscan/USDCHF-mid/1h.csv
+  trades         2315
+  total return   -61.31%
+  sharpe         -0.80
+  sortino        -1.13
+  max drawdown   62.25%
+  win rate       31.6%
+  profit factor  0.85
+  class metric   excess_psr = 0.002: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx045_dbreak_2r`.
+exit=0

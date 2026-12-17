@@ -1,0 +1,55 @@
+{
+"title": "Maker edge ~0 to negative in the centre buckets; 0% of cells > 0",
+"subtitle": "0.5c half tick minus taker-view markout; 24h seen data, no maker fee",
+"x": [
+"<0.10",
+"0.10-0.35",
+"0.35-0.65",
+"0.65-0.90",
+">0.90"
+],
+"y": [
+"30",
+"60",
+"120",
+"300"
+],
+"Z": [
+[
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null
+]
+],
+"xlabel": "mid-price bucket",
+"ylabel": "markout horizon (s)",
+"zlabel": "maker P&L (c/contract)",
+"mark": [
+"0.35-0.65",
+"300"
+],
+"note": ""
+}

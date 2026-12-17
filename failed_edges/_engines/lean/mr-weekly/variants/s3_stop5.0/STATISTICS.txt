@@ -1,0 +1,36 @@
+Total Orders 5957
+Average Win 0.12%
+Average Loss -0.12%
+Compounding Annual Return 0.996%
+Drawdown 4.700%
+Expectancy 0.088
+Start Equity 100000
+End Equity 121943.15
+Net Profit 21.943%
+Sharpe Ratio -1.104
+Sortino Ratio -0.947
+Probabilistic Sharpe Ratio 0%
+Loss Rate 46%
+Win Rate 54%
+Profit-Loss Ratio 1.02
+Alpha 0
+Beta 0
+Annual Standard Deviation 0.014
+Annual Variance 0
+Information Ratio 0.481
+Tracking Error 0.014
+Treynor Ratio 0
+Total Fees $4327.17
+Estimated Strategy Capacity $3200000.00
+Lowest Capacity Asset AUDCAD 8G
+Portfolio Turnover 15.93%
+Drawdown Recovery 1626
+runtime: Equity $121,943.15
+runtime: Fees -$4,327.17
+runtime: Holdings $0.00
+runtime: Net Profit $25,232.98
+runtime: Probabilistic Sharpe Ratio 0%
+runtime: Return 21.94%
+runtime: Unrealized $0.00
+runtime: Volume $130,510,237.72
+runtime_s 55

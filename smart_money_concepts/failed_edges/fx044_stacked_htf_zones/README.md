@@ -46,6 +46,12 @@ Stacking zones from several timeframes is common SMC/ICT and S/R advice. It is a
 ## What would revive it
 Nothing; closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`htf_zones`](../../../failed_edges/_data/htf_zones/): [metrics](../../../failed_edges/_data/htf_zones/metrics/), [reruns](../../../failed_edges/_data/htf_zones/reruns/), [models3d](../../../failed_edges/_data/htf_zones/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/htf_stack.py, htf_stack.sha256, htf_stack.out
 - copies under [evidence/](evidence/)

@@ -68,6 +68,12 @@ The sign runs the other way in both captures: small prints hurt the maker more. 
 ## What would revive it
 A multi-day capture with event-clustered intervals in which 100+ lots show markout clearly above small lots. Until then, do not import the filter.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_orderflow_24h`](../../../failed_edges/_data/kalshi_orderflow_24h/): [metrics](../../../failed_edges/_data/kalshi_orderflow_24h/metrics/), [reruns](../../../failed_edges/_data/kalshi_orderflow_24h/reruns/), [models3d](../../../failed_edges/_data/kalshi_orderflow_24h/models3d/)
+
 ## Evidence
 - ~/kalshi/03-findings/02-segmentation.md
 - ~/kalshi/04-raw-outputs/markout__20260921T170743.txt

@@ -1,0 +1,33 @@
+{
+"title": "EURCAD: fit winners reverse out of sample",
+"subtitle": "",
+"x": [
+"3",
+"4",
+"6"
+],
+"y": [
+"fit Jan-Jun 2026",
+"test Jul-Oct 2026"
+],
+"Z": [
+[
+54.9782493209465,
+47.50250948037027,
+44.08728055958096
+],
+[
+-9.0,
+-8.596415968403804,
+-5.58111107518377
+]
+],
+"xlabel": "TP (pips)",
+"ylabel": "period",
+"zlabel": "annualised return (%)",
+"mark": [
+"3",
+"fit Jan-Jun 2026"
+],
+"note": ""
+}

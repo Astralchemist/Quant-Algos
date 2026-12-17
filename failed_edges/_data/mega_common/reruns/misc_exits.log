@@ -1,0 +1,2 @@
+exits done {'base': 0.0, 'stress': 0.0} 46.67231869697571
+[heavy.py] slots=1 rc=0 wall=48.5s cmd=~/failed-edges/.venv/bin/python misc_analysis.py exits

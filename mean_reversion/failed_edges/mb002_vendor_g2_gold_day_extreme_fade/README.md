@@ -46,6 +46,13 @@ Vendor-G2 is a MyFxBook real account at FBS, 1:1000 leverage, started 2025-08-28
 ## What would revive it
 A longer vendor record that passes the pull-2 screen, then a pre-registered test on fresh gold data. Otherwise closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx_Vendor-G2`](../../../failed_edges/_data/mfx_Vendor-G2/): [metrics](../../../failed_edges/_data/mfx_Vendor-G2/metrics/), [models3d](../../../failed_edges/_data/mfx_Vendor-G2/models3d/)
+- [`vf1_gold_grid_Vendor-G2`](../../../failed_edges/_data/vf1_gold_grid_Vendor-G2/): [metrics](../../../failed_edges/_data/vf1_gold_grid_Vendor-G2/metrics/), [models3d](../../../failed_edges/_data/vf1_gold_grid_Vendor-G2/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/sim_gold.py, ~/myfxbook-algos/systems/Vendor-G1/gold_grid.csv, ~/myfxbook-algos/systems/Vendor-G2/info.md, ~/Development/opencode-systems/Vendor-G2/ (page snapshot)
 - copies: evidence/MB-002/gold_grid.csv, evidence/MB-002/info.md

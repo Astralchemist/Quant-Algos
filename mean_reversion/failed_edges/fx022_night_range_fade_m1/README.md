@@ -47,6 +47,13 @@ The "night scalper" EA idea sold widely to retail traders: many tiny wins in the
 ## What would revive it
 All-in cost well below the ~1.3 pip gross edge, shown on a raw-spread venue. Not available here.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+- [`night_fade_m1`](../../../failed_edges/_data/night_fade_m1/): [reruns](../../../failed_edges/_data/night_fade_m1/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/families.py, families.log, score_any.out, CONCLUSIONS.md; protocol_2026-11-08/audit.out
 - copies under [evidence/](evidence/)

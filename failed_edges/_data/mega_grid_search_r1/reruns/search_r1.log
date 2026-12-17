@@ -1,0 +1,3 @@
+repro {'n': 267, 'n_stored': 267, 't': 8.623960358260334, 't_stored': 8.623960358260334, 'meanR': 0.021145902855254105, 'meanR_stored': 0.0211459028552541, 'identical_to_grid_sim': True}
+done 13.668307542800903 {'n_configs': 1000000, 't_max': 11.205729205376812, 't_diff_max': 12.18400866818237, 't_diff_median': 0.062222748040840145, 'share_meanR_pos': 0.118832, 'share_both_halves_pos': 0.056742, 'n_t_gt_5_33': 634, 'n_tdiff_gt_5_33': 2090, 'bar': '5.33 (NO_CANDIDATE.json)'}
+[heavy.py] slots=1 rc=0 wall=16.9s cmd=~/failed-edges/.venv/bin/python search_r1.py

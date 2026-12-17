@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/mega_common/misc_analysis.py", line 218, in <module>
+    import audit as A
+ModuleNotFoundError: No module named 'audit'
+[heavy.py] slots=1 rc=1 wall=1.7s cmd=~/failed-edges/.venv/bin/python misc_analysis.py pockets
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/mega_common/misc_analysis.py", line 218, in <module>
+    import audit as A
+ModuleNotFoundError: No module named 'audit'
+[heavy.py] slots=1 rc=1 wall=2.3s cmd=~/failed-edges/.venv/bin/python misc_analysis.py pockets

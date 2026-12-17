@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/mega_common/misc_analysis.py", line 191, in <module>
+    rows.append(dict(variant_id=f"E_{mode}_K{K}_{tag}", source="existing", cost=mode, K=K, group=tag, **key_row(m),
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     cagr_check=m["cagr_pct"], max_dd_pct=m["max_dd_pct"]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'max_dd_pct'
+[heavy.py] slots=1 rc=1 wall=2.2s cmd=~/failed-edges/.venv/bin/python misc_analysis.py portfolio

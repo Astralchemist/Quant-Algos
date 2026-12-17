@@ -73,6 +73,13 @@ Full history parsed and scored by `screen_pull2.py` against `PULL_BRIEF.md` §2.
 ## What would revive it
 Nothing; closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../_data/mfx/): [reruns](../_data/mfx/reruns/)
+- [`mfx_p2_Vendor-C1`](../_data/mfx_p2_Vendor-C1/): [metrics](../_data/mfx_p2_Vendor-C1/metrics/), [models3d](../_data/mfx_p2_Vendor-C1/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/pull2/Vendor-C1/, ~/myfxbook-algos/pull2/screen.csv, ~/myfxbook-algos/pull2/SCREEN_RESULT_2026-11-08.md
 - copies: see evidence/MB-003/

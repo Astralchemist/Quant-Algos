@@ -79,6 +79,12 @@ Support and resistance trading is the core of retail technical analysis. Pivots 
 ## What would revive it
 Nothing on H1 FX levels. Per the prereg, Stage 2 is not run on them (`levels/RESULT.md`: line 3).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`level_map`](../../../failed_edges/_data/level_map/): [metrics](../../../failed_edges/_data/level_map/metrics/), [reruns](../../../failed_edges/_data/level_map/reruns/), [models3d](../../../failed_edges/_data/level_map/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/levels/ (PREREGISTERED_level_map.md, prereg.sha256, level_map.py, level_map.out, RESULT.md, level_map_real.csv, level_map_null.csv)
 - ~/Development/algo-scan/protocol_2026-11-08/level_audit.out

@@ -1,0 +1,11 @@
+== 2026-11-12T12:32:33Z /usr/bin/python3 true_r_report.py
+rc=0 wall=23s
+== 2026-11-12T12:32:56Z /usr/bin/python3 final_eval.py 3
+rc=0 wall=2s
+== 2026-11-12T12:32:58Z /usr/bin/python3 gate_compare.py
+rc=0 wall=3s
+== 2026-11-12T12:33:01Z /usr/bin/python3 env_scan.py
+rc=1 wall=1s
+== 2026-11-12T12:33:02Z /usr/bin/python3 exit_study.py
+rc=0 wall=15s
+== env_scan rerun rc ok

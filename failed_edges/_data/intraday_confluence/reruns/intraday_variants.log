@@ -1,0 +1,14 @@
+loaded 3s
+| cell | JUDGED ledger disc / val (intraday.out) | rerun disc / val | n disc/val | FX ledger all | FX rerun |
+|---|---|---|---|---|---|
+| C1 W-bias+PWH retest | -0.008 / -0.014 | -0.008 / -0.014 | 7006/2710 | -0.162 | -0.162 |
+| C2 W-bias+PDH break | -0.034 / +0.001 | -0.034 / +0.001 | 7856/2944 | -0.151 | -0.151 |
+| C3 D-bias+PDH retest | -0.071 / -0.021 | -0.071 / -0.021 | 17147/6575 | -0.158 | -0.158 |
+| C4 PDH break (no HTF) | -0.052 / -0.001 | -0.052 / -0.001 | 19384/7231 | -0.171 | -0.171 |
+grid 664 70s
+C1 W-bias+PWH retest E -0.009674972843369104 sh -0.14457571950974343 dsr 1.250412969885717e-19 pbo 0.005 dd -95.14694028443108
+C2 W-bias+PDH break E -0.024547217917841275 sh -0.39736930698476247 dsr 1.8306240152673374e-24 pbo 0.005 dd -99.21521702469724
+C3 D-bias+PDH retest E -0.057480543314943414 sh -1.3148548470823263 dsr 2.3213731440004502e-55 pbo 0.005 dd -99.99999865483369
+C4 PDH break (no HTF) E -0.038288385304763195 sh -0.869969114066625 dsr 4.80622406027884e-37 pbo 0.005 dd -99.99998745757432
+done 748 97s
+[heavy.py] slots=1 rc=0 wall=99.9s cmd=~/failed-edges/.venv/bin/python intraday_variants.py

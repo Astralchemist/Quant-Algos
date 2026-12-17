@@ -1,0 +1,592 @@
+$ LEAN-V config set commission_bps 0.0
+commission_bps = 0.0
+$ LEAN-V config set slippage_bps 0.0
+slippage_bps = 0.0
+$ LEAN-V backtest mean_reversion_rsi --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+mean_reversion_rsi [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         906
+  total return   -15.14%
+  sharpe         -0.13
+  sortino        -0.18
+  max drawdown   28.81%
+  win rate       64.6%
+  profit factor  0.94
+  class metric   excess_psr = 0.201: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy mean_reversion_rsi`.
+exit=0
+$ LEAN-V backtest ema_crossover --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+ema_crossover [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2538
+  total return   +53.02%
+  sharpe         0.32
+  sortino        0.45
+  max drawdown   20.04%
+  win rate       31.4%
+  profit factor  1.10
+  class metric   excess_psr = 0.853: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy ema_crossover`.
+exit=0
+$ LEAN-V backtest bbands_breakout --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+bbands_breakout [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2212
+  total return   +46.33%
+  sharpe         0.36
+  sortino        0.51
+  max drawdown   18.32%
+  win rate       39.8%
+  profit factor  1.11
+  class metric   excess_psr = 0.922: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy bbands_breakout`.
+exit=0
+$ LEAN-V backtest macd_momentum --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+macd_momentum [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2555
+  total return   +46.32%
+  sharpe         0.43
+  sortino        0.61
+  max drawdown   13.27%
+  win rate       36.4%
+  profit factor  1.12
+  class metric   excess_psr = 0.954: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy macd_momentum`.
+exit=0
+$ LEAN-V backtest vwap_reversion --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+vwap_reversion [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         8426
+  total return   +14.27%
+  sharpe         0.16
+  sortino        0.22
+  max drawdown   19.14%
+  win rate       60.5%
+  profit factor  1.03
+  class metric   excess_psr = 0.696: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy vwap_reversion`.
+exit=0
+$ LEAN-V backtest fx001_0200_fade --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx001_0200_fade [astrological] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1218
+  total return   +33.49%
+  sharpe         0.67
+  sortino        0.97
+  max drawdown   8.45%
+  win rate       41.4%
+  profit factor  1.19
+  class metric   phase_placebo_p = 0.010: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx001_0200_fade`.
+exit=0
+$ LEAN-V backtest fx002_h7_L24_fade --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx002_h7_L24_fade [astrological] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         330
+  total return   -3.15%
+  sharpe         -0.11
+  sortino        -0.15
+  max drawdown   11.44%
+  win rate       54.8%
+  profit factor  0.95
+  class metric   phase_placebo_p = 0.410: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx002_h7_L24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_fade --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk168_fade [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2103
+  total return   +11.53%
+  sharpe         0.19
+  sortino        0.27
+  max drawdown   12.76%
+  win rate       34.3%
+  profit factor  1.04
+  class metric   excess_psr = 0.742: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_follow --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk168_follow [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1649
+  total return   +6.94%
+  sharpe         0.13
+  sortino        0.20
+  max drawdown   12.08%
+  win rate       34.0%
+  profit factor  1.03
+  class metric   excess_psr = 0.646: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk24_fade --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk24_fade [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         5743
+  total return   -10.85%
+  sharpe         -0.08
+  sortino        -0.11
+  max drawdown   27.71%
+  win rate       33.2%
+  profit factor  0.99
+  class metric   excess_psr = 0.241: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk24_follow --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk24_follow [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         4404
+  total return   +41.56%
+  sharpe         0.40
+  sortino        0.59
+  max drawdown   20.46%
+  win rate       34.6%
+  profit factor  1.06
+  class metric   excess_psr = 0.924: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk96_fade --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk96_fade [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2833
+  total return   -3.81%
+  sharpe         -0.03
+  sortino        -0.05
+  max drawdown   21.46%
+  win rate       33.4%
+  profit factor  0.99
+  class metric   excess_psr = 0.358: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk96_follow --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_brk96_follow [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2166
+  total return   +26.86%
+  sharpe         0.39
+  sortino        0.57
+  max drawdown   13.77%
+  win rate       35.1%
+  profit factor  1.08
+  class metric   excess_psr = 0.927: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_follow`.
+exit=0
+$ LEAN-V backtest fx003_dch168_upper --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx003_dch168_upper [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         0
+  total return   +0.00%
+  sharpe         0.00
+  sortino        0.00
+  max drawdown   0.00%
+  win rate       0.0%
+  profit factor  0.00
+  class metric   excess_psr = NaN: not enough data (0 trades)
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_dch168_upper`.
+exit=0
+$ LEAN-V backtest fx004_bb20 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_bb20 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         3073
+  total return   -28.03%
+  sharpe         -0.37
+  sortino        -0.53
+  max drawdown   33.34%
+  win rate       45.8%
+  profit factor  0.93
+  class metric   excess_psr = 0.036: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_bb20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e15 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z24_e15 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         3561
+  total return   -25.79%
+  sharpe         -0.31
+  sortino        -0.44
+  max drawdown   33.52%
+  win rate       45.8%
+  profit factor  0.95
+  class metric   excess_psr = 0.059: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e15`.
+exit=0
+$ LEAN-V backtest fx004_z24_e20 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z24_e20 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2665
+  total return   -20.82%
+  sharpe         -0.26
+  sortino        -0.38
+  max drawdown   32.60%
+  win rate       43.7%
+  profit factor  0.95
+  class metric   excess_psr = 0.092: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z24_e25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1542
+  total return   -0.59%
+  sharpe         0.01
+  sortino        0.01
+  max drawdown   14.11%
+  win rate       43.2%
+  profit factor  1.00
+  class metric   excess_psr = 0.443: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e25`.
+exit=0
+$ LEAN-V backtest fx004_z48_e15 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z48_e15 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2296
+  total return   -0.17%
+  sharpe         0.02
+  sortino        0.03
+  max drawdown   13.65%
+  win rate       38.9%
+  profit factor  1.00
+  class metric   excess_psr = 0.443: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e15`.
+exit=0
+$ LEAN-V backtest fx004_z48_e20 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z48_e20 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1807
+  total return   -11.13%
+  sharpe         -0.13
+  sortino        -0.18
+  max drawdown   19.00%
+  win rate       35.4%
+  profit factor  0.97
+  class metric   excess_psr = 0.224: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e20`.
+exit=0
+$ LEAN-V backtest fx004_z48_e25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z48_e25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1140
+  total return   -17.16%
+  sharpe         -0.26
+  sortino        -0.37
+  max drawdown   21.88%
+  win rate       32.4%
+  profit factor  0.92
+  class metric   excess_psr = 0.100: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e25`.
+exit=0
+$ LEAN-V backtest fx004_z96_e15 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z96_e15 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1522
+  total return   +12.01%
+  sharpe         0.15
+  sortino        0.23
+  max drawdown   13.62%
+  win rate       32.6%
+  profit factor  1.04
+  class metric   excess_psr = 0.671: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e15`.
+exit=0
+$ LEAN-V backtest fx004_z96_e20 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z96_e20 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1189
+  total return   +10.64%
+  sharpe         0.15
+  sortino        0.22
+  max drawdown   16.01%
+  win rate       29.2%
+  profit factor  1.05
+  class metric   excess_psr = 0.666: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e20`.
+exit=0
+$ LEAN-V backtest fx004_z96_e25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx004_z96_e25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         773
+  total return   +0.97%
+  sharpe         0.03
+  sortino        0.05
+  max drawdown   12.05%
+  win rate       26.6%
+  profit factor  1.01
+  class metric   excess_psr = 0.484: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e25`.
+exit=0
+$ LEAN-V backtest fx005_dow_fri_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx005_dow_fri_long [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         989
+  total return   -29.24%
+  sharpe         -0.29
+  sortino        -0.40
+  max drawdown   36.47%
+  win rate       49.5%
+  profit factor  0.89
+  class metric   yearly_hit_p = 0.916: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_fri_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_mon_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx005_dow_mon_long [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         992
+  total return   -2.97%
+  sharpe         -0.01
+  sortino        -0.01
+  max drawdown   43.14%
+  win rate       53.4%
+  profit factor  1.00
+  class metric   yearly_hit_p = 0.324: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_mon_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_thu_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx005_dow_thu_long [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         991
+  total return   +17.61%
+  sharpe         0.18
+  sortino        0.25
+  max drawdown   18.57%
+  win rate       52.2%
+  profit factor  1.07
+  class metric   yearly_hit_p = 0.820: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_thu_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_tue_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx005_dow_tue_long [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         992
+  total return   +19.49%
+  sharpe         0.21
+  sortino        0.30
+  max drawdown   21.17%
+  win rate       51.9%
+  profit factor  1.09
+  class metric   yearly_hit_p = 0.324: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_tue_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_wed_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx005_dow_wed_long [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         991
+  total return   +23.96%
+  sharpe         0.25
+  sortino        0.34
+  max drawdown   15.27%
+  win rate       53.1%
+  profit factor  1.11
+  class metric   yearly_hit_p = 0.676: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_wed_long`.
+exit=0
+$ LEAN-V backtest fx006_dbrk20 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx006_dbrk20 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         152
+  total return   +3.37%
+  sharpe         0.07
+  sortino        0.09
+  max drawdown   26.51%
+  win rate       51.3%
+  profit factor  1.04
+  class metric   excess_psr = 0.431: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dbrk20`.
+exit=0
+$ LEAN-V backtest fx006_dmom120 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx006_dmom120 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         219
+  total return   -35.40%
+  sharpe         -0.23
+  sortino        -0.31
+  max drawdown   54.39%
+  win rate       46.6%
+  profit factor  0.87
+  class metric   excess_psr = 0.066: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dmom120`.
+exit=0
+$ LEAN-V backtest fx006_ema120_480 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx006_ema120_480 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         153
+  total return   +9.63%
+  sharpe         0.13
+  sortino        0.18
+  max drawdown   23.09%
+  win rate       35.3%
+  profit factor  1.12
+  class metric   excess_psr = 0.513: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_ema120_480`.
+exit=0
+$ LEAN-V backtest fx007_v2_atrgate --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_v2_atrgate [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         426
+  total return   +34.53%
+  sharpe         0.41
+  sortino        0.58
+  max drawdown   16.68%
+  win rate       36.9%
+  profit factor  1.23
+  class metric   excess_psr = 0.952: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_v2_atrgate`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e20_sl25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         818
+  total return   +11.78%
+  sharpe         0.15
+  sortino        0.22
+  max drawdown   17.68%
+  win rate       28.9%
+  profit factor  1.06
+  class metric   excess_psr = 0.670: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl35 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e20_sl35 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         731
+  total return   +6.99%
+  sharpe         0.10
+  sortino        0.14
+  max drawdown   17.20%
+  win rate       36.4%
+  profit factor  1.04
+  class metric   excess_psr = 0.574: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl50 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e20_sl50 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         628
+  total return   +7.75%
+  sharpe         0.10
+  sortino        0.14
+  max drawdown   19.66%
+  win rate       46.7%
+  profit factor  1.04
+  class metric   excess_psr = 0.573: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e25_sl25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         534
+  total return   +7.24%
+  sharpe         0.12
+  sortino        0.17
+  max drawdown   19.66%
+  win rate       27.7%
+  profit factor  1.06
+  class metric   excess_psr = 0.629: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl35 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e25_sl35 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         492
+  total return   +26.74%
+  sharpe         0.32
+  sortino        0.45
+  max drawdown   16.12%
+  win rate       37.0%
+  profit factor  1.16
+  class metric   excess_psr = 0.889: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl50 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e25_sl50 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         440
+  total return   +15.49%
+  sharpe         0.19
+  sortino        0.27
+  max drawdown   26.17%
+  win rate       44.8%
+  profit factor  1.09
+  class metric   excess_psr = 0.729: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl25 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e30_sl25 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         271
+  total return   +12.22%
+  sharpe         0.22
+  sortino        0.32
+  max drawdown   8.63%
+  win rate       27.7%
+  profit factor  1.17
+  class metric   excess_psr = 0.810: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl35 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e30_sl35 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         254
+  total return   +20.34%
+  sharpe         0.32
+  sortino        0.45
+  max drawdown   10.19%
+  win rate       35.0%
+  profit factor  1.23
+  class metric   excess_psr = 0.900: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl50 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx007_wz168_e30_sl50 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         231
+  total return   +34.62%
+  sharpe         0.44
+  sortino        0.63
+  max drawdown   8.96%
+  win rate       46.3%
+  profit factor  1.34
+  class metric   excess_psr = 0.967: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl50`.
+exit=0
+$ LEAN-V backtest fx008_rsi14_dip --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx008_rsi14_dip [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1385
+  total return   -26.73%
+  sharpe         -0.41
+  sortino        -0.58
+  max drawdown   32.55%
+  win rate       43.5%
+  profit factor  0.90
+  class metric   excess_psr = 0.028: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi14_dip`.
+exit=0
+$ LEAN-V backtest fx008_rsi50_stoch_cross --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx008_rsi50_stoch_cross [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         621
+  total return   -1.34%
+  sharpe         -0.05
+  sortino        -0.07
+  max drawdown   4.71%
+  win rate       49.1%
+  profit factor  0.98
+  class metric   excess_psr = 0.379: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi50_stoch_cross`.
+exit=0
+$ LEAN-V backtest fx012_thursday --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx012_thursday [seasonal] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         130
+  total return   +9.46%
+  sharpe         0.23
+  sortino        0.33
+  max drawdown   6.71%
+  win rate       41.5%
+  profit factor  1.24
+  class metric   yearly_hit_p = 0.324: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_thursday`.
+exit=0
+$ LEAN-V backtest fx012_trend_sma1000 --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx012_trend_sma1000 [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         125
+  total return   +17.64%
+  sharpe         0.46
+  sortino        0.65
+  max drawdown   5.14%
+  win rate       44.8%
+  profit factor  1.47
+  class metric   excess_psr = 0.970: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_trend_sma1000`.
+exit=0
+$ LEAN-V backtest fx030_tsmom21d --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx030_tsmom21d [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         1141
+  total return   +13.87%
+  sharpe         0.16
+  sortino        0.21
+  max drawdown   32.58%
+  win rate       31.2%
+  profit factor  1.09
+  class metric   excess_psr = 0.561: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx030_tsmom21d`.
+exit=0
+$ LEAN-V backtest fx037_tue_1000_long --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx037_tue_1000_long [astrological] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         990
+  total return   -5.97%
+  sharpe         -0.23
+  sortino        -0.31
+  max drawdown   11.20%
+  win rate       50.0%
+  profit factor  0.91
+  class metric   phase_placebo_p = 0.960: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx037_tue_1000_long`.
+exit=0
+$ LEAN-V backtest fx045_dbreak_2r --data .leanv/data/algoscan/EURJPY-mid/1h.csv
+fx045_dbreak_2r [technical] on 118611 bars of .leanv/data/algoscan/EURJPY-mid/1h.csv
+  trades         2680
+  total return   +42.41%
+  sharpe         0.33
+  sortino        0.46
+  max drawdown   20.37%
+  win rate       34.8%
+  profit factor  1.06
+  class metric   excess_psr = 0.844: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx045_dbreak_2r`.
+exit=0

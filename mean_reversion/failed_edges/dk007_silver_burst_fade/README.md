@@ -52,6 +52,13 @@ It turns the gold breakout around. On spent gold data, bursts reversed in about 
 ## What would revive it
 A venue with silver round-trip cost well under $5/lot, then a new pre-registration on fresh data. Otherwise closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_burst_stored`](../../../failed_edges/_data/duka_burst_stored/): [reruns](../../../failed_edges/_data/duka_burst_stored/reruns/)
+- [`duka_silver_fade`](../../../failed_edges/_data/duka_silver_fade/): [metrics](../../../failed_edges/_data/duka_silver_fade/metrics/), [models3d](../../../failed_edges/_data/duka_silver_fade/models3d/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_silver_fade.md, ~/duka/prereg_silver.sha256, ~/duka/silver_fade_eval.py, ~/duka/silver_trigger.sh, ~/duka/silver.out, ~/duka/xag_costs/
 - copies: evidence/DK-007/PREREGISTERED_silver_fade.md, evidence/DK-007/prereg_silver.sha256, evidence/DK-007/silver.out, evidence/DK-007/ic_xag_spread.csv, evidence/DK-007/ic_xag_spec.csv

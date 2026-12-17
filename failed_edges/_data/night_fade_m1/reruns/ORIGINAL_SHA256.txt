@@ -1,0 +1,3 @@
+1e1fd5d94168c4aa664247139ac8d7d0c67546dd13c211bbace23dc9c952e7f2  ~/Development/algo-scan/mega_sweep/families.py
+87c6e2c2ca10e4f09e1514bee09b2a2bc0155362083d7326d30dc6acfe7af182  ~/Development/algo-scan/mega_sweep/sweep.py
+e80c563f003005bb3bd5aa583d08350aba164192238ec3d6b2e322acb2554699  ~/Development/algo-scan/protocol_2026-11-08/families.py

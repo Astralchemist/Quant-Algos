@@ -53,7 +53,7 @@ Checks LEAN does not compute (overfitting and significance):
 Vendor-F1-EURAUD is the best risk-adjusted system on MyFxBook: 7.8 years, +11.5 %/yr, 6.0 % max drawdown, PF 1.78 (`README.md` shortlist table).
 
 ## What it is about
-It is a commercial EA (vf1_v4.0, vf1-traders.com) on a real IronFX account (`systems/Vendor-F1-EURAUD/spec.md`). It fades the night session on two AUD crosses with a 4-pip target and 45-pip stop. It is sold to retail traders who want low drawdown.
+It is a commercial EA (vf1_v4.0, <vendor site>) on a real IronFX account (`systems/Vendor-F1-EURAUD/spec.md`). It fades the night session on two AUD crosses with a 4-pip target and 45-pip stop. It is sold to retail traders who want low drawdown.
 
 ## How it was tested
 - Pull #1: 600-trade sample profiled (`systems/Vendor-F1-EURAUD/spec.md`; `PERFORMANCE.md`).
@@ -76,6 +76,14 @@ It is a commercial EA (vf1_v4.0, vf1-traders.com) on a real IronFX account (`sys
 
 ## What would revive it
 Nothing for a follower at retail costs; closed. The vendor's own broker may have lower costs, but that cannot be copied.
+
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../../../failed_edges/_data/mfx/): [reruns](../../../failed_edges/_data/mfx/reruns/)
+- [`mfx_p2_Vendor-F1-EURAUD`](../../../failed_edges/_data/mfx_p2_Vendor-F1-EURAUD/): [metrics](../../../failed_edges/_data/mfx_p2_Vendor-F1-EURAUD/metrics/), [models3d](../../../failed_edges/_data/mfx_p2_Vendor-F1-EURAUD/models3d/)
+- [`mfx_Vendor-F1-EURAUD`](../../../failed_edges/_data/mfx_Vendor-F1-EURAUD/): [metrics](../../../failed_edges/_data/mfx_Vendor-F1-EURAUD/metrics/), [models3d](../../../failed_edges/_data/mfx_Vendor-F1-EURAUD/models3d/)
 
 ## Evidence
 - ~/myfxbook-algos/systems/Vendor-F1-EURAUD/spec.md, observed_stats.json, trades.csv; ~/myfxbook-algos/PERFORMANCE.md; ~/myfxbook-algos/pull2/screen.csv; ~/myfxbook-algos/pull2/Vendor-F1-EURAUD/; ~/myfxbook-algos/pull2/Vendor-F1-EURAUD-update/trades_since_2026-10-29.csv

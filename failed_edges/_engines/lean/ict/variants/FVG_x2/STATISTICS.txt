@@ -1,0 +1,36 @@
+Total Orders 227684
+Average Win 0.02%
+Average Loss -0.01%
+Compounding Annual Return -13.200%
+Drawdown 94.100%
+Expectancy -0.287
+Start Equity 100000
+End Equity 5882.22
+Net Profit -94.118%
+Sharpe Ratio -10.407
+Sortino Ratio -11.299
+Probabilistic Sharpe Ratio 0%
+Loss Rate 69%
+Win Rate 31%
+Profit-Loss Ratio 1.27
+Alpha 0
+Beta 0
+Annual Standard Deviation 0.011
+Annual Variance 0
+Information Ratio -8.347
+Tracking Error 0.011
+Treynor Ratio 0
+Total Fees $7629.03
+Estimated Strategy Capacity $20000000.00
+Lowest Capacity Asset AUDJPY 8G
+Portfolio Turnover 101.16%
+Drawdown Recovery 0
+runtime: Equity $5,882.22
+runtime: Fees -$7,629.03
+runtime: Holdings $2,573.04
+runtime: Net Profit $-94,117.50
+runtime: Probabilistic Sharpe Ratio 0%
+runtime: Return -94.12%
+runtime: Unrealized $-0.73
+runtime: Volume $243,870,539.57
+runtime_s 446

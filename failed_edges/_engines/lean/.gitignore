@@ -1,0 +1,7 @@
+data/
+.numba_cache/
+.cores/
+build/bin/
+build/obj/
+runs_test/
+*.log.gz

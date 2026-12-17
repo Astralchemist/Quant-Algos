@@ -1,0 +1,64 @@
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair AUDCAD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair AUDJPY done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair AUDNZD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair AUDUSD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURCAD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURCHF done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURGBP done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURJPY done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURNZD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair EURUSD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair GBPAUD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair GBPCAD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair GBPCHF done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair GBPJPY done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair GBPUSD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair NZDCAD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair NZDUSD done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair USDCHF done
+~/failed-edges/reruns/timemap/run_grids.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  f["r"] = (f.c - f.o) / pip; f["hour"] = f.index.hour; f["wd"] = f.index.dayofweek
+pair USDJPY done
+~/failed-edges/reruns/timemap/run_grids.py:84: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  J = A.set_index("key").join(R_, rsuffix="_mine", how="inner")
+REPRO part A: 2280 of 2280 stored cells matched; max |diff| {'n_disc': 0.0, 'n_chk': 0.0, 'gross_chk': 0.0, 'net_chk': 1.4210854715202004e-14, 't_chk': 2.842170943040401e-14, 'dir': 0.0}
+PBO part A 2280 cells (monthly, R=10 pips): 0.011
+battery 0.9487051244752644 2.372714362834762e-35 0.0114996114996115 -12.43650800000033
+timemap done
+[heavy.py] slots=1 rc=0 wall=35.8s cmd=~/failed-edges/.venv/bin/python run_grids.py timemap

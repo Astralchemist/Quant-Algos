@@ -1,0 +1,15 @@
+fade: rerun rows 54432; stored grid not kept in results/ (only results/fade.log 'done fade 54432') -> rerun count check only
+~/failed-edges/reruns/scan_1105/run_scan1105.py:86: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  old = pd.read_csv(old_f).set_index("cfg"); j = new.set_index("cfg").join(old, rsuffix="_old", how="inner")
+brk: rerun rows 4050; stored rows 4050, matched 4050; fit_n identical 100.0%; fit_mean corr 0.9931; median |fit_mean diff| 0.0027 ATR units (swap now charged: bug 3 fix)
+brkall: rerun rows 20
+~/failed-edges/reruns/scan_1105/run_scan1105.py:86: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  old = pd.read_csv(old_f).set_index("cfg"); j = new.set_index("cfg").join(old, rsuffix="_old", how="inner")
+mr: rerun rows 240; stored rows 240, matched 240; fit_n identical 0.0%; fit_mean corr 0.9307; median |fit_mean diff| 0.0198 ATR units (swap now charged: bug 3 fix)
+~/failed-edges/reruns/scan_1105/run_scan1105.py:86: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  old = pd.read_csv(old_f).set_index("cfg"); j = new.set_index("cfg").join(old, rsuffix="_old", how="inner")
+season: rerun rows 120; stored rows 120, matched 120; fit_n identical 100.0%; fit_mean corr 0.9988; median |fit_mean diff| 0.0002 ATR units (swap now charged: bug 3 fix)
+selected 02:00 fade (REPORT.md survivor description; best fit t within it): (2, 3, 0.5, 0, 0, 2.5, 1.5, 72) fit t 2.10 val t 0.93 test t 0.93
+02:00 sub-grid 4536 cfgs on 5 FX pairs: PBO 0.000  74s
+battery 0.6364931147608517 8.0524905363755485e-22 0.0003885003885003885 -58.57459348058637
+done 97s

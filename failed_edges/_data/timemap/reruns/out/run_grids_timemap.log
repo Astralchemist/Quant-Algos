@@ -1,0 +1,23 @@
+pair AUDCAD done
+pair AUDJPY done
+pair AUDNZD done
+pair AUDUSD done
+pair EURCAD done
+pair EURCHF done
+pair EURGBP done
+pair EURJPY done
+pair EURNZD done
+pair EURUSD done
+pair GBPAUD done
+pair GBPCAD done
+pair GBPCHF done
+pair GBPJPY done
+pair GBPUSD done
+pair NZDCAD done
+pair NZDUSD done
+pair USDCHF done
+pair USDJPY done
+REPRO part A: 2280 of 2280 stored cells matched; max |diff| {'n_disc': 0.0, 'n_chk': 0.0, 'gross_chk': 0.0, 'net_chk': 1.4210854715202004e-14, 't_chk': 2.842170943040401e-14, 'dir': 0.0}
+PBO part A 2280 cells (monthly, R=10 pips): 0.011
+battery 0.9487051244752644 2.372714362834762e-35 0.0114996114996115 -12.43650800000033
+timemap done

@@ -51,6 +51,13 @@ This is a follow-up to DK-004/DK-005, keeping the Vendor-G1 burst entry. IC gold
 ## What would revive it
 Nothing for the breakout direction; closed. The fade direction was tested on silver in DK-007 and also failed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_burst_stored`](../../../failed_edges/_data/duka_burst_stored/): [reruns](../../../failed_edges/_data/duka_burst_stored/reruns/)
+- [`duka_gold_burst_v2`](../../../failed_edges/_data/duka_gold_burst_v2/): [metrics](../../../failed_edges/_data/duka_gold_burst_v2/metrics/), [models3d](../../../failed_edges/_data/duka_gold_burst_v2/models3d/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_gold_burst_v2.md, ~/duka/prereg_gold_v2.sha256, ~/duka/gold_burst2_eval.py, ~/duka/gold_v2_trigger.sh, ~/duka/gold_v2.out, ~/duka/diag_hold_curve.py
 - copies: evidence/DK-006/PREREGISTERED_gold_burst_v2.md, evidence/DK-006/prereg_gold_v2.sha256, evidence/DK-006/gold_v2.out

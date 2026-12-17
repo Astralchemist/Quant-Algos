@@ -1,0 +1,1 @@
+[heavy.py] slots=1 rc=-6 wall=350.2s cmd=~/failed-edges/.venv/bin/python run_fade.py

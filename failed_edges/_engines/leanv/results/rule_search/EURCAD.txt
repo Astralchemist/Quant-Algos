@@ -1,0 +1,18 @@
+$ LEAN-V config set commission_bps 0.4364; LEAN-V config set slippage_bps 0.1025
+$ an automated rule search --data .leanv/data/algoscan/EURCAD-mid/1h.csv --class technical --templates --translated
+186 candidates scored on the first 74818 of 93522 bars (147 new trials recorded), 108.7 independent;
+the best, with their Deflated Sharpe Ratio over the whole search (survivors need 0.95):
+    evolved-eee833fe6401   score   15.32  Sharpe  0.90  DSR 0.203  trades  336  Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) (tuned) (tuned) × Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) × Weekly z MR long, z<-2.0, stop 5.0 ATR (tuned) (tuned) (tuned) (tuned) (tuned)
+    evolved-ed1e6482600a   score   13.43  Sharpe  1.03  DSR 0.349  trades  199  Weekly z MR long, z<-2.5, stop 2.5 ATR (tuned)
+    evolved-d691da929966   score   13.20  Sharpe  0.85  DSR 0.157  trades  308  Weekly z MR long, z<-2.0, stop 5.0 ATR (tuned) (tuned) × Weekly z MR long, z<-3.0, stop 5.0 ATR
+    evolved-ba85cf476941   score   10.93  Sharpe  0.73  DSR 0.075  trades  272  Weekly z MR long, z<-2.5, stop 2.5 ATR (tuned)
+    evolved-00765e653978   score    8.51  Sharpe  0.70  DSR 0.063  trades  197  Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) (tuned)
+    evolved-acd9904af734   score    8.35  Sharpe  0.30  DSR 0.002  trades  951  Close at a new 168-bar low, fade (long) (tuned)
+    evolved-905db8b1376e   score    7.17  Sharpe  0.72  DSR 0.070  trades  111  Weekly z MR long, z<-3.0, stop 2.5 ATR (tuned)
+    evolved-f7010e2b19c4   score    6.56  Sharpe  0.57  DSR 0.024  trades  165  Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) (tuned)
+    evolved-77aaf88307e6   score    5.83  Sharpe  0.38  DSR 0.004  trades  275  Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) (tuned) (tuned) × Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) × Weekly z MR long, z<-2.0, stop 5.0 ATR (tuned) (tuned) (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR (tuned) × Weekly z MR long, z<-2.5, stop 2.5 ATR × Weekly z MR long, z<-2.5, stop 5.0 ATR (tuned) (tuned) (tuned) (tuned)
+    fx007_wz168_e30_sl35   score    4.63  Sharpe  0.53  DSR 0.016  trades  100  Weekly z MR long, z<-3.0, stop 3.5 ATR
+    evolved-9cd9b5c55de7   score    4.39  Sharpe  0.24  DSR 0.001  trades  583  Short z-band MR long, L48, z<-2.5 (tuned)
+    fx007_v2_atrgate       score    4.02  Sharpe  0.34  DSR 0.003  trades  168  Weekly z MR long, V2 (ATR% >= 0.12, z >= -3.2)
+No survivors: nothing the search found beats what its own size would find by luck.
+exit=0 seconds=15

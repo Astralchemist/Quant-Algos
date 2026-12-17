@@ -68,6 +68,12 @@ Mechanical lift. A trade that eats the touch *is* the quote move, inside the sam
 ## What would revive it
 Nothing; closed. A next-interval test (trade now, quote move later) would be a different hypothesis.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_orderflow_24h`](../../../failed_edges/_data/kalshi_orderflow_24h/): [metrics](../../../failed_edges/_data/kalshi_orderflow_24h/metrics/), [reruns](../../../failed_edges/_data/kalshi_orderflow_24h/reruns/), [models3d](../../../failed_edges/_data/kalshi_orderflow_24h/models3d/)
+
 ## Evidence
 - ~/kalshi/02-analysis/leaks2.py
 - ~/kalshi/03-findings/03-negative-results.md

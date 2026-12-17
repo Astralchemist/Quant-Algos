@@ -73,6 +73,12 @@ Cost floor. The best raw move pays only 0.68 of the worst-case cost, and only 0.
 ## What would revive it
 Nothing at retail cost. Even observed-spread-only mode has 0 PASS (PROTOCOL_REPORT.md: claim 8).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_edge_map`](../../../failed_edges/_data/mega_edge_map/): [metrics](../../../failed_edges/_data/mega_edge_map/metrics/), [reruns](../../../failed_edges/_data/mega_edge_map/reruns/), [models3d](../../../failed_edges/_data/mega_edge_map/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/edge_map.py, mega_sweep/edge_map.out, protocol_2026-11-08/prior/edge_map.out
 - copies under [evidence/](evidence/)

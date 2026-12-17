@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/vendor-F1-research/vf1_post.py", line 128, in <module>
+    main()
+    ~~~~^^
+  File "~/failed-edges/reruns/vendor-F1-research/vf1_post.py", line 117, in main
+    family("vendor-F1-research", r, ["entry", "range", "zone", "dir", "max_spread", "min_range"],
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           dict(entry="1375", range="prev", zone="0.3", dir="fade", max_spread="None", min_range="None"),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           "zone", "entry", {}, "Vendor-F1 prior-range fade")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/failed-edges/reruns/vendor-F1-research/vf1_post.py", line 68, in family
+    T = groups[sel]
+        ~~~~~~^^^^^
+KeyError: ('1375', 'prev', '0.3', 'fade', 'None', 'None')
+[heavy.py] slots=1 rc=1 wall=208.1s cmd=env PYTHONDONTWRITEBYTECODE=1 ~/failed-edges/.venv/bin/python vf1_post.py
+~/failed-edges/metrics/battery.py:253: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  return float(stats.skew(x, bias=False)) if x.size > 2 else np.nan
+~/failed-edges/metrics/battery.py:259: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  return float(stats.kurtosis(x, fisher=True, bias=False)) if x.size > 3 else np.nan
+vendor-F1-research rows 3456
+vf1_momo rows 375
+[heavy.py] slots=1 rc=0 wall=205.3s cmd=env PYTHONDONTWRITEBYTECODE=1 ~/failed-edges/.venv/bin/python vf1_post.py

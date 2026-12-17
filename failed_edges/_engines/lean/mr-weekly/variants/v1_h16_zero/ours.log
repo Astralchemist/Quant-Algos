@@ -1,0 +1,1 @@
+mr {'pairs': 'EURUSD,GBPUSD,USDJPY,USDCHF,AUDUSD,NZDUSD,EURGBP,EURJPY,GBPJPY,AUDJPY,EURCHF,AUDNZD,GBPAUD,NZDCAD,EURNZD,GBPCHF', 't0': '2007-01-01', 'spread_mult': '0', 'comm_mult': '0', 'swap': '0'}: trades 15071 mean R +0.0043 sum R +65.3 win 0.479

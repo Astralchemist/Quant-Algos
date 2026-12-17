@@ -1,0 +1,592 @@
+$ LEAN-V config set commission_bps 2.6127
+commission_bps = 2.6127
+$ LEAN-V config set slippage_bps 0.1793
+slippage_bps = 0.1793
+$ LEAN-V backtest mean_reversion_rsi --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+mean_reversion_rsi [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         784
+  total return   -13.92%
+  sharpe         -0.16
+  sortino        -0.22
+  max drawdown   17.62%
+  win rate       61.5%
+  profit factor  0.92
+  class metric   excess_psr = 0.190: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy mean_reversion_rsi`.
+exit=0
+$ LEAN-V backtest ema_crossover --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+ema_crossover [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2718
+  total return   -92.46%
+  sharpe         -1.68
+  sortino        -2.31
+  max drawdown   92.56%
+  win rate       25.7%
+  profit factor  0.61
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy ema_crossover`.
+exit=0
+$ LEAN-V backtest bbands_breakout --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+bbands_breakout [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2327
+  total return   -93.27%
+  sharpe         -2.42
+  sortino        -3.27
+  max drawdown   93.37%
+  win rate       29.1%
+  profit factor  0.50
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy bbands_breakout`.
+exit=0
+$ LEAN-V backtest macd_momentum --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+macd_momentum [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2666
+  total return   -90.85%
+  sharpe         -2.24
+  sortino        -3.01
+  max drawdown   90.90%
+  win rate       27.5%
+  profit factor  0.54
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy macd_momentum`.
+exit=0
+$ LEAN-V backtest vwap_reversion --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+vwap_reversion [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         8224
+  total return   -95.60%
+  sharpe         -3.59
+  sortino        -5.16
+  max drawdown   95.72%
+  win rate       40.0%
+  profit factor  0.53
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy vwap_reversion`.
+exit=0
+$ LEAN-V backtest fx001_0200_fade --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx001_0200_fade [astrological] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1504
+  total return   -50.90%
+  sharpe         -1.40
+  sortino        -1.82
+  max drawdown   51.06%
+  win rate       38.5%
+  profit factor  0.72
+  class metric   phase_placebo_p = 0.220: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx001_0200_fade`.
+exit=0
+$ LEAN-V backtest fx002_h7_L24_fade --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx002_h7_L24_fade [astrological] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         441
+  total return   -21.01%
+  sharpe         -0.78
+  sortino        -1.01
+  max drawdown   21.73%
+  win rate       56.2%
+  profit factor  0.71
+  class metric   phase_placebo_p = 0.750: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx002_h7_L24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_fade --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk168_fade [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2056
+  total return   -58.56%
+  sharpe         -1.33
+  sortino        -1.77
+  max drawdown   58.83%
+  win rate       35.1%
+  profit factor  0.76
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk168_follow --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk168_follow [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1690
+  total return   -81.31%
+  sharpe         -2.87
+  sortino        -3.66
+  max drawdown   81.38%
+  win rate       26.6%
+  profit factor  0.51
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk168_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk24_fade --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk24_fade [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         5581
+  total return   -93.45%
+  sharpe         -2.50
+  sortino        -3.30
+  max drawdown   93.46%
+  win rate       34.2%
+  profit factor  0.73
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk24_follow --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk24_follow [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         4563
+  total return   -97.96%
+  sharpe         -4.05
+  sortino        -5.23
+  max drawdown   97.96%
+  win rate       28.7%
+  profit factor  0.57
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk24_follow`.
+exit=0
+$ LEAN-V backtest fx003_brk96_fade --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk96_fade [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2727
+  total return   -71.56%
+  sharpe         -1.64
+  sortino        -2.19
+  max drawdown   71.56%
+  win rate       34.6%
+  profit factor  0.75
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_fade`.
+exit=0
+$ LEAN-V backtest fx003_brk96_follow --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_brk96_follow [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2250
+  total return   -87.47%
+  sharpe         -3.09
+  sortino        -3.96
+  max drawdown   87.51%
+  win rate       27.6%
+  profit factor  0.54
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_brk96_follow`.
+exit=0
+$ LEAN-V backtest fx003_dch168_upper --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx003_dch168_upper [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         0
+  total return   +0.00%
+  sharpe         0.00
+  sortino        0.00
+  max drawdown   0.00%
+  win rate       0.0%
+  profit factor  0.00
+  class metric   excess_psr = NaN: not enough data (0 trades)
+Run the full robustness check with `LEAN-V robustness check run --strategy fx003_dch168_upper`.
+exit=0
+$ LEAN-V backtest fx004_bb20 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_bb20 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2942
+  total return   -77.14%
+  sharpe         -1.76
+  sortino        -2.43
+  max drawdown   77.16%
+  win rate       47.6%
+  profit factor  0.71
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_bb20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e15 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z24_e15 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         3737
+  total return   -80.30%
+  sharpe         -1.68
+  sortino        -2.36
+  max drawdown   80.30%
+  win rate       49.2%
+  profit factor  0.74
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e15`.
+exit=0
+$ LEAN-V backtest fx004_z24_e20 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z24_e20 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2590
+  total return   -69.67%
+  sharpe         -1.43
+  sortino        -2.00
+  max drawdown   69.67%
+  win rate       46.7%
+  profit factor  0.74
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e20`.
+exit=0
+$ LEAN-V backtest fx004_z24_e25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z24_e25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1321
+  total return   -50.49%
+  sharpe         -1.08
+  sortino        -1.51
+  max drawdown   51.27%
+  win rate       43.6%
+  profit factor  0.72
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z24_e25`.
+exit=0
+$ LEAN-V backtest fx004_z48_e15 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z48_e15 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2461
+  total return   -61.15%
+  sharpe         -1.02
+  sortino        -1.44
+  max drawdown   61.21%
+  win rate       43.0%
+  profit factor  0.81
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e15`.
+exit=0
+$ LEAN-V backtest fx004_z48_e20 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z48_e20 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1788
+  total return   -62.38%
+  sharpe         -1.17
+  sortino        -1.63
+  max drawdown   62.63%
+  win rate       38.6%
+  profit factor  0.74
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e20`.
+exit=0
+$ LEAN-V backtest fx004_z48_e25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z48_e25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         994
+  total return   -42.14%
+  sharpe         -0.87
+  sortino        -1.20
+  max drawdown   43.94%
+  win rate       36.6%
+  profit factor  0.75
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z48_e25`.
+exit=0
+$ LEAN-V backtest fx004_z96_e15 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z96_e15 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1577
+  total return   -60.81%
+  sharpe         -1.08
+  sortino        -1.50
+  max drawdown   61.63%
+  win rate       33.2%
+  profit factor  0.75
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e15`.
+exit=0
+$ LEAN-V backtest fx004_z96_e20 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z96_e20 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1166
+  total return   -36.71%
+  sharpe         -0.53
+  sortino        -0.75
+  max drawdown   39.31%
+  win rate       32.5%
+  profit factor  0.84
+  class metric   excess_psr = 0.005: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e20`.
+exit=0
+$ LEAN-V backtest fx004_z96_e25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx004_z96_e25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         670
+  total return   -29.00%
+  sharpe         -0.54
+  sortino        -0.75
+  max drawdown   29.75%
+  win rate       29.4%
+  profit factor  0.80
+  class metric   excess_psr = 0.008: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx004_z96_e25`.
+exit=0
+$ LEAN-V backtest fx005_dow_fri_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx005_dow_fri_long [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         989
+  total return   -42.60%
+  sharpe         -0.55
+  sortino        -0.76
+  max drawdown   49.54%
+  win rate       45.9%
+  profit factor  0.79
+  class metric   yearly_hit_p = 0.676: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_fri_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_mon_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx005_dow_mon_long [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         991
+  total return   -39.77%
+  sharpe         -0.56
+  sortino        -0.77
+  max drawdown   44.00%
+  win rate       47.4%
+  profit factor  0.78
+  class metric   yearly_hit_p = 0.084: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_mon_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_thu_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx005_dow_thu_long [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         991
+  total return   -39.49%
+  sharpe         -0.52
+  sortino        -0.73
+  max drawdown   41.24%
+  win rate       44.7%
+  profit factor  0.79
+  class metric   yearly_hit_p = 0.032: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_thu_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_tue_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx005_dow_tue_long [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         992
+  total return   -44.95%
+  sharpe         -0.63
+  sortino        -0.88
+  max drawdown   45.57%
+  win rate       44.2%
+  profit factor  0.76
+  class metric   yearly_hit_p = 0.324: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_tue_long`.
+exit=0
+$ LEAN-V backtest fx005_dow_wed_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx005_dow_wed_long [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         991
+  total return   -47.11%
+  sharpe         -0.58
+  sortino        -0.81
+  max drawdown   49.31%
+  win rate       45.7%
+  profit factor  0.78
+  class metric   yearly_hit_p = 0.500: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx005_dow_wed_long`.
+exit=0
+$ LEAN-V backtest fx006_dbrk20 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx006_dbrk20 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         149
+  total return   -22.01%
+  sharpe         -0.17
+  sortino        -0.24
+  max drawdown   34.05%
+  win rate       48.3%
+  profit factor  0.89
+  class metric   excess_psr = 0.222: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dbrk20`.
+exit=0
+$ LEAN-V backtest fx006_dmom120 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx006_dmom120 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         204
+  total return   -26.93%
+  sharpe         -0.17
+  sortino        -0.23
+  max drawdown   33.55%
+  win rate       48.5%
+  profit factor  0.90
+  class metric   excess_psr = 0.205: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_dmom120`.
+exit=0
+$ LEAN-V backtest fx006_ema120_480 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx006_ema120_480 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         163
+  total return   -24.77%
+  sharpe         -0.16
+  sortino        -0.22
+  max drawdown   28.09%
+  win rate       24.5%
+  profit factor  0.81
+  class metric   excess_psr = 0.177: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx006_ema120_480`.
+exit=0
+$ LEAN-V backtest fx007_v2_atrgate --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_v2_atrgate [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         398
+  total return   +1.39%
+  sharpe         0.04
+  sortino        0.05
+  max drawdown   11.35%
+  win rate       41.7%
+  profit factor  1.02
+  class metric   excess_psr = 0.553: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_v2_atrgate`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e20_sl25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         763
+  total return   -15.80%
+  sharpe         -0.18
+  sortino        -0.26
+  max drawdown   20.05%
+  win rate       33.3%
+  profit factor  0.93
+  class metric   excess_psr = 0.180: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl35 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e20_sl35 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         681
+  total return   -8.04%
+  sharpe         -0.07
+  sortino        -0.10
+  max drawdown   17.00%
+  win rate       42.1%
+  profit factor  0.97
+  class metric   excess_psr = 0.345: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e20_sl50 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e20_sl50 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         590
+  total return   +0.99%
+  sharpe         0.03
+  sortino        0.05
+  max drawdown   14.18%
+  win rate       53.2%
+  profit factor  1.01
+  class metric   excess_psr = 0.538: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e20_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e25_sl25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         455
+  total return   -9.38%
+  sharpe         -0.12
+  sortino        -0.17
+  max drawdown   14.73%
+  win rate       32.3%
+  profit factor  0.93
+  class metric   excess_psr = 0.247: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl35 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e25_sl35 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         424
+  total return   -2.48%
+  sharpe         -0.01
+  sortino        -0.02
+  max drawdown   11.21%
+  win rate       41.3%
+  profit factor  0.99
+  class metric   excess_psr = 0.448: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e25_sl50 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e25_sl50 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         378
+  total return   -2.33%
+  sharpe         -0.01
+  sortino        -0.01
+  max drawdown   13.42%
+  win rate       51.1%
+  profit factor  0.99
+  class metric   excess_psr = 0.458: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e25_sl50`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl25 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e30_sl25 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         194
+  total return   +5.02%
+  sharpe         0.12
+  sortino        0.18
+  max drawdown   7.82%
+  win rate       32.5%
+  profit factor  1.10
+  class metric   excess_psr = 0.692: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl25`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl35 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e30_sl35 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         181
+  total return   +21.52%
+  sharpe         0.37
+  sortino        0.56
+  max drawdown   11.86%
+  win rate       42.5%
+  profit factor  1.35
+  class metric   excess_psr = 0.956: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl35`.
+exit=0
+$ LEAN-V backtest fx007_wz168_e30_sl50 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx007_wz168_e30_sl50 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         170
+  total return   +23.18%
+  sharpe         0.37
+  sortino        0.55
+  max drawdown   10.74%
+  win rate       52.9%
+  profit factor  1.35
+  class metric   excess_psr = 0.952: PASS
+Run the full robustness check with `LEAN-V robustness check run --strategy fx007_wz168_e30_sl50`.
+exit=0
+$ LEAN-V backtest fx008_rsi14_dip --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx008_rsi14_dip [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1103
+  total return   -46.06%
+  sharpe         -0.96
+  sortino        -1.31
+  max drawdown   46.53%
+  win rate       47.5%
+  profit factor  0.74
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi14_dip`.
+exit=0
+$ LEAN-V backtest fx008_rsi50_stoch_cross --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx008_rsi50_stoch_cross [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         770
+  total return   -39.71%
+  sharpe         -1.82
+  sortino        -2.22
+  max drawdown   39.71%
+  win rate       47.4%
+  profit factor  0.55
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx008_rsi50_stoch_cross`.
+exit=0
+$ LEAN-V backtest fx012_thursday --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx012_thursday [seasonal] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         106
+  total return   -0.25%
+  sharpe         0.00
+  sortino        0.00
+  max drawdown   6.23%
+  win rate       42.5%
+  profit factor  1.00
+  class metric   yearly_hit_p = 0.324: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_thursday`.
+exit=0
+$ LEAN-V backtest fx012_trend_sma1000 --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx012_trend_sma1000 [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         75
+  total return   -7.23%
+  sharpe         -0.24
+  sortino        -0.33
+  max drawdown   8.59%
+  win rate       37.3%
+  profit factor  0.72
+  class metric   excess_psr = 0.104: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx012_trend_sma1000`.
+exit=0
+$ LEAN-V backtest fx030_tsmom21d --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx030_tsmom21d [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         1307
+  total return   -71.62%
+  sharpe         -0.81
+  sortino        -1.12
+  max drawdown   71.91%
+  win rate       20.6%
+  profit factor  0.57
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx030_tsmom21d`.
+exit=0
+$ LEAN-V backtest fx037_tue_1000_long --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx037_tue_1000_long [astrological] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         990
+  total return   -38.08%
+  sharpe         -2.15
+  sortino        -2.89
+  max drawdown   38.35%
+  win rate       33.3%
+  profit factor  0.41
+  class metric   phase_placebo_p = 1.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx037_tue_1000_long`.
+exit=0
+$ LEAN-V backtest fx045_dbreak_2r --data .leanv/data/algoscan/NZDCAD-mid/1h.csv
+fx045_dbreak_2r [technical] on 118516 bars of .leanv/data/algoscan/NZDCAD-mid/1h.csv
+  trades         2725
+  total return   -88.74%
+  sharpe         -1.73
+  sortino        -2.36
+  max drawdown   88.77%
+  win rate       31.1%
+  profit factor  0.73
+  class metric   excess_psr = 0.000: no edge
+Run the full robustness check with `LEAN-V robustness check run --strategy fx045_dbreak_2r`.
+exit=0

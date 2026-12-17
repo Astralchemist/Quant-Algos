@@ -1,0 +1,6 @@
+prepped in 8s
+fade 7200 + grid 1458 configs, x2 null = 2916 runs
+  0/2916  10s
+  2000/2916  34s
+done in 39s
+[heavy.py] slots=2 rc=0 wall=42.3s cmd=python3 families.py grid

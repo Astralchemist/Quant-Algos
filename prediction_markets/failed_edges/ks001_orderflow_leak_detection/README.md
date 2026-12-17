@@ -69,6 +69,12 @@ There is no pull of depth before moves. In September the gap was smaller than it
 ## What would revive it
 A push feed with sub-second resolution showing depth falling before moves, beyond its interval, on a pre-registered capture. Without that: closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_orderflow_24h`](../../../failed_edges/_data/kalshi_orderflow_24h/): [metrics](../../../failed_edges/_data/kalshi_orderflow_24h/metrics/), [reruns](../../../failed_edges/_data/kalshi_orderflow_24h/reruns/), [models3d](../../../failed_edges/_data/kalshi_orderflow_24h/models3d/)
+
 ## Evidence
 - ~/kalshi/02-analysis/leaks2.py (test code)
 - ~/kalshi/03-findings/03-negative-results.md

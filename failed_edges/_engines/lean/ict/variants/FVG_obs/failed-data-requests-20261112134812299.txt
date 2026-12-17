@@ -1,0 +1,8 @@
+forex/oanda/daily/usdcad.zip
+forex/oanda/daily/audusd.zip
+forex/oanda/daily/usdjpy.zip
+forex/oanda/daily/nzdusd.zip
+forex/oanda/daily/eurusd.zip
+forex/oanda/daily/usdchf.zip
+forex/oanda/daily/gbpusd.zip
+equity/usa/hour/spy.zip

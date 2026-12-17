@@ -1,0 +1,35 @@
+{
+"title": "Pre-registered portfolio: check CAGR % > 0 in 33% of cells (min -12.2, max 7.75)",
+"subtitle": "pre-registered portfolio (portfolio.py), check 2017-25",
+"x": [
+"20",
+"50"
+],
+"y": [
+"gross",
+"data",
+"prior"
+],
+"Z": [
+[
+7.097215381953164,
+7.7522297704994285
+],
+[
+-9.359939627953526,
+-12.214805957321126
+],
+[
+-7.141235645399904,
+-7.141235645399904
+]
+],
+"xlabel": "K configs",
+"ylabel": "cost mode",
+"zlabel": "CHECK CAGR %",
+"mark": [
+"20",
+"data"
+],
+"note": ""
+}

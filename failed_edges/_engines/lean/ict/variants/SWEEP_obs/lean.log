@@ -1,0 +1,124 @@
+20261112 13:54:09.968 TRACE:: Using ~/failed-edges/lean/ict/variants/SWEEP_obs/config.json as configuration file
+20261112 13:54:10.083 TRACE:: Composer(): Loading Assemblies from ~/lean-engine/Lean/Launcher/bin/Release/
+20261112 13:54:13.019 TRACE:: Python for .NET Assembly: Python.Runtime, Version=2.0.69.0, Culture=neutral, PublicKeyToken=5000fea6cba702dd
+20261112 13:54:14.623 TRACE:: Engine.Main(): LEAN ALGORITHMIC TRADING ENGINE v2.5.0.0 Mode: RELEASE (64bit) Host: the research server
+20261112 13:54:14.626 TRACE:: Engine.Main(): Started 13:54
+20261112 13:54:14.653 TRACE:: JobQueue.NextJob(): Selected ~/failed-edges/lean/build/bin/FailedEdges.dll
+20261112 13:54:14.692 TRACE:: AlgorithmManager.CreateTokenBucket(): Initializing LeakyBucket: Capacity: 120 RefillAmount: 18 TimeInterval: 1440
+20261112 13:54:14.710 TRACE:: Engine.Run(): Resource limits '0' CPUs. 2147483647 MB RAM.
+20261112 13:54:14.712 TRACE:: TextSubscriptionDataSourceReader.SetCacheSize(): Setting cache size to 71582788 items
+20261112 13:54:15.543 TRACE:: Loader.TryCreateILAlgorithm(): Loading debug information with algorithm
+20261112 13:54:15.798 TRACE:: Loader.TryCreateILAlgorithm(): Loaded Ict
+20261112 13:54:15.800 TRACE:: LocalObjectStore.Initialize(): Storage Root: ~/failed-edges/lean/ict/variants/SWEEP_obs/storage. StorageFileCount 10000. StorageLimit 10240MB. StoragePermissions Read=True Write=True Delete=True
+20261112 13:54:15.815 TRACE:: HistoryProviderManager.Initialize(): history providers [SubscriptionDataReaderHistoryProvider]
+20261112 13:54:15.819 TRACE:: BaseSetupHandler.Setup(LocalPlatform): UID: 0, PID: 0, Version: 2.5.0.0, Source: WebIDE
+20261112 13:54:16.000 TRACE:: Extensions.IsDirectoryEmpty(): directory '~/failed-edges/lean/data/obs/equity/usa/map_files' not found or empty
+20261112 13:54:16.000 ERROR:: LocalDiskMapFileProvider.GetMapFileResolver(usa): The specified directory does not exist: ~/failed-edges/lean/data/obs/equity/usa/map_files
+20261112 13:54:16.031 TRACE:: WeightedWorkScheduler(): will use 1 workers and MaxWorkWeight is 400
+20261112 13:54:16.066 TRACE:: Cash.EnsureCurrencyDataFeed(): Adding USDCAD oanda for cash CAD currency feed
+20261112 13:54:22.932 TRACE:: BaseSetupHandler.SetupCurrencyConversions():
+Account Type: Margin
+
+Symbol      Quantity    Conversion = Value in USD
+USD: $      100000.00 @       1.00 = $100000
+CAD: $           0.00 @       0.00 = $0
+AUD: $           0.00 @       0.00 = $0
+JPY: ¥           0.00 @       0.00 = $0
+NZD: $           0.00 @       0.00 = $0
+EUR: €           0.00 @       0.00 = $0
+CHF: Fr           0.00 @       0.00 = $0
+GBP: ₤           0.00 @       0.00 = $0
+-------------------------------------------------
+CashBook Total Value:                $100000
+
+20261112 13:54:22.933 TRACE:: Total margin information: TotalMarginUsed: 0.00, MarginRemaining: 100000.00
+20261112 13:54:22.934 TRACE:: SetUp Backtesting: User: 0 ProjectId: 0 AlgoId: FailedEdges.Ict
+20261112 13:54:22.934 TRACE:: Dates: Start: 01/01/2006 End: 12/31/2025 Cash: ¤100,000.00 MaximumRuntime: 100.00:00:00 MaxOrders: 2147483647
+20261112 13:54:22.939 TRACE:: BacktestingResultHandler(): Sample Period Set: 2629.80
+20261112 13:54:22.940 TRACE:: JOB HANDLERS:
+         DataFeed:             QuantConnect.Lean.Engine.DataFeeds.FileSystemDataFeed
+         Setup:                QuantConnect.Lean.Engine.Setup.BacktestingSetupHandler
+         RealTime:             QuantConnect.Lean.Engine.RealTime.BacktestingRealTimeHandler
+         Results:              QuantConnect.Lean.Engine.Results.BacktestingResultHandler
+         Transactions:         QuantConnect.Lean.Engine.TransactionHandlers.BacktestingTransactionHandler
+         Object Store:         QuantConnect.Lean.Engine.Storage.LocalObjectStore
+         History Provider:     QuantConnect.Lean.Engine.HistoricalData.HistoryProviderManager
+         Brokerage:            QuantConnect.Brokerages.Backtesting.BacktestingBrokerage
+         Data Provider:        QuantConnect.Lean.Engine.DataFeeds.DefaultDataProvider
+
+20261112 13:54:22.957 TRACE:: Event Name "Daily Sampling", scheduled to run.
+20261112 13:54:22.958 TRACE:: AlgorithmManager.Run(): Begin DataStream - Start: 01/01/2006 00:00:00 Stop: 12/31/2025 23:59:59 Time: 01/01/2006 00:00:00 Warmup: False
+20261112 13:54:23.221 TRACE:: Debug: 2006-01-01 00:00:00 Launching analysis for FailedEdges.Ict with LEAN Engine v2.5.0.0
+20261112 13:54:45.670 TRACE:: UniverseSelection.AddPendingInternalDataFeeds(): Adding internal benchmark data feed SPY,#0,SPY,Hour,TradeBar,Trade,Adjusted,OpenInterest,Internal
+20261112 13:54:45.691 TRACE:: Extensions.IsDirectoryEmpty(): directory '~/failed-edges/lean/data/obs/equity/usa/factor_files' not found or empty
+20261112 13:54:46.166 TRACE:: Log: 2006-01-01 00:00:00 Ict cell=SWEEP rr=2 hold=48 min-risk=0.25 gap=0.25 fade=False
+20261112 13:54:46.168 TRACE:: Log: 2006-01-01 00:00:00 FE params: pairs=AUDCAD|AUDJPY|AUDNZD|AUDUSD|EURCAD|EURCHF|EURGBP|EURJPY|EURNZD|EURUSD|GBPAUD|GBPCAD|GBPCHF|GBPJPY|GBPUSD|NZDCAD|NZDUSD|USDCHF|USDJPY risk=0.0001 slip=0 swap=off comm=3.5 stopfill=lean sweep=True trade-start=2007-01-01 trade-end=2026-01-01
+20261112 13:54:47.449 ERROR:: 2007-01-01 10:00:00 Warning: To meet brokerage precision requirements, order StopPrice was rounded to 1.21864 from 1.218645
+20261112 13:55:34.338 TRACE:: Isolator.ExecuteWithTimeLimit(): Used: 415, Sample: 870, App: 1117, CurrentTimeStepElapsed: 00:00.000. CPU: 37%
+20261112 13:56:23.769 TRACE:: Isolator.ExecuteWithTimeLimit(): Used: 801, Sample: 1302, App: 1617, CurrentTimeStepElapsed: 00:00.000. CPU: 98%
+20261112 13:57:24.513 TRACE:: Isolator.ExecuteWithTimeLimit(): Used: 1060, Sample: 1417, App: 1737, CurrentTimeStepElapsed: 00:00.000. CPU: 95%
+20261112 13:57:39.324 TRACE:: Synchronizer.GetEnumerator(): Exited thread.
+20261112 13:57:39.326 TRACE:: AlgorithmManager.Run(): Firing On End Of Algorithm...
+20261112 13:57:39.335 TRACE:: Engine.Run(): Exiting Algorithm Manager
+20261112 13:57:39.338 TRACE:: OrderRequestProcessingPool.Dispose(): completed
+20261112 13:57:39.342 TRACE:: StopSafely(): Waiting for 'Isolator Thread' thread to stop...
+20261112 13:57:39.350 TRACE:: FileSystemDataFeed.Exit(): Start. Setting cancellation token...
+20261112 13:57:39.352 TRACE:: FileSystemDataFeed.Exit(): Exit Finished.
+20261112 13:57:39.352 TRACE:: DataMonitor.Exit(): start...
+20261112 13:57:39.354 TRACE:: StopSafely(): Waiting for '' thread to stop...
+20261112 13:57:39.356 TRACE:: DataMonitor.GenerateReport():
+DATA USAGE:: Total data requests 29
+DATA USAGE:: Succeeded data requests 21
+DATA USAGE:: Failed data requests 8
+DATA USAGE:: Failed data requests percentage 28%
+DATA USAGE:: Total universe data requests 0
+DATA USAGE:: Succeeded universe data requests 0
+DATA USAGE:: Failed universe data requests 0
+DATA USAGE:: Failed universe data requests percentage 0%
+20261112 13:57:39.356 TRACE:: DataMonitor.Exit(): end
+20261112 13:57:39.356 TRACE:: BacktestingResultHandler.Exit(): starting...
+20261112 13:57:39.357 TRACE:: BacktestingResultHandler.Exit(): Saving logs...
+20261112 13:57:39.361 TRACE:: StopSafely(): Waiting for 'Result Thread' thread to stop...
+20261112 13:58:48.836 TRACE:: Log: 2026-01-01 00:00:00 FE end: open trades not logged 2, skipped entries 0
+20261112 13:58:48.838 TRACE:: Debug: 2026-01-01 00:00:00 Algorithm Id:(FailedEdges.Ict) completed in 196.40 seconds at 12k data points per second. Processing total of 2,372,425 data points.
+20261112 13:58:48.838 TRACE:: Debug: 2026-01-01 00:00:00 Your log was successfully created and can be retrieved from: ~/failed-edges/lean/ict/variants/SWEEP_obs/FailedEdges.Ict-log.txt
+20261112 13:58:48.838 TRACE:: BacktestingResultHandler.Run(): Ending Thread...
+20261112 14:00:17.521 ERROR:: BacktestingResultHandler.StoreResult():  System.OutOfMemoryException: Exception of type 'System.OutOfMemoryException' was thrown.
+   at System.GC.AllocateNewArray(IntPtr typeHandlePtr, Int32 length, GC_ALLOC_FLAGS flags, ObjectHandleOnStack ret)
+   at System.GC.AllocateNewArray(IntPtr typeHandlePtr, Int32 length, GC_ALLOC_FLAGS flags, ObjectHandleOnStack ret)
+   at System.GC.<AllocateUninitializedArray>g__AllocateNewArrayWorker|77_0[T](Int32 length, Boolean pinned)
+   at System.Text.StringBuilder.AppendWithExpansion(Char& value, Int32 valueCount)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalWriter.SerializeObject(JsonWriter writer, Object value, JsonObjectContract contract, JsonProperty member, JsonContainerContract collectionContract, JsonProperty containerProperty)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalWriter.SerializeDictionary(JsonWriter writer, IDictionary values, JsonDictionaryContract contract, JsonProperty member, JsonContainerContract collectionContract, JsonProperty containerProperty)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalWriter.SerializeObject(JsonWriter writer, Object value, JsonObjectContract contract, JsonProperty member, JsonContainerContract collectionContract, JsonProperty containerProperty)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalWriter.Serialize(JsonWriter jsonWriter, Object value, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.SerializeInternal(JsonWriter jsonWriter, Object value, Type objectType)
+   at Newtonsoft.Json.JsonConvert.SerializeObjectInternal(Object value, Type type, JsonSerializer jsonSerializer)
+   at Newtonsoft.Json.JsonConvert.SerializeObject(Object value, Type type, Formatting formatting, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.SerializeObject(Object value, Formatting formatting, JsonSerializerSettings settings)
+   at QuantConnect.Lean.Engine.Results.BaseResultsHandler.SaveResults(String name, Result result) in Engine/Results/BaseResultsHandler.cs:line 669
+   at QuantConnect.Lean.Engine.Results.BacktestingResultHandler.StoreResult(Packet packet) in Engine/Results/BacktestingResultHandler.cs:line 363
+20261112 14:00:19.885 ERROR:: BacktestingResultHandler.SendFinalResult():  System.OutOfMemoryException: Exception of type 'System.OutOfMemoryException' was thrown.
+   at System.GC.AllocateNewArray(IntPtr typeHandlePtr, Int32 length, GC_ALLOC_FLAGS flags, ObjectHandleOnStack ret)
+   at System.GC.AllocateNewArray(IntPtr typeHandlePtr, Int32 length, GC_ALLOC_FLAGS flags, ObjectHandleOnStack ret)
+   at System.GC.<AllocateUninitializedArray>g__AllocateNewArrayWorker|77_0[T](Int32 length, Boolean pinned)
+   at System.Buffers.SharedArrayPool`1.Rent(Int32 minimumLength)
+   at System.Text.ValueStringBuilder.Grow(Int32 additionalCapacityBeyondPos)
+   at System.Text.ValueStringBuilder.AppendSlow(String s)
+   at System.String.Join(String separator, IEnumerable`1 values)
+   at QuantConnect.Extensions.GetHash(IDictionary`2 orders) in Common/Extensions.cs:line 639
+   at QuantConnect.Messaging.Messaging.Send(Packet packet) in Messaging/Messaging.cs:line 99
+   at QuantConnect.Lean.Engine.Results.BacktestingResultHandler.SendFinalResult() in Engine/Results/BacktestingResultHandler.cs:line 455
+20261112 14:00:19.886 TRACE:: Engine.Run(): Disconnecting from brokerage...
+20261112 14:00:19.886 TRACE:: Engine.Run(): Disposing of setup handler...
+20261112 14:00:19.887 TRACE:: Engine.Main(): Analysis Completed and Results Posted.
+Engine.Main(): Analysis Complete.
+20261112 14:00:19.888 TRACE:: Engine.Main(): Packet removed from queue: FailedEdges.Ict
+20261112 14:00:19.888 TRACE:: LeanEngineSystemHandlers.Dispose(): start...
+20261112 14:00:19.890 TRACE:: LeanEngineSystemHandlers.Dispose(): Disposed of system handlers.
+20261112 14:00:19.891 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): start...
+20261112 14:00:19.891 TRACE:: LocalObjectStore.Dispose(): start...
+20261112 14:00:19.891 TRACE:: LocalObjectStore.Dispose(): end
+20261112 14:00:19.891 TRACE:: LeanEngineAlgorithmHandlers.Dispose(): Disposed of algorithm handlers.
+20261112 14:00:19.892 TRACE:: StopSafely(): Waiting for 'CpuPerformance' thread to stop...
+20261112 14:00:19.893 TRACE:: Program.Main(): Exiting Lean...

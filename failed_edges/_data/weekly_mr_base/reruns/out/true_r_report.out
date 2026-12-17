@@ -1,0 +1,32 @@
+
+=== 3 pairs BASE costs, 2011-2026 ===
+trades 2297  per month 12.8  win 0.51  mean R +0.062  t 2.99  avg win +0.89  avg loss -0.79
+monthly R: mean +0.79  sd 3.90  ratio 0.20  neg months 44%   positive years 11/15
+year R: 2011:+17 2012:+7 2013:-7 2014:+20 2015:+29 2016:+25 2017:-19 2018:+5 2019:+9 2020:-7 2021:+27 2022:+11 2023:+21 2024:-5 2025:+10
+risk 0.2%: yearly ~+1.9% (simple)  maxDD 6.2%  worst day 1.1%  99th pct day 0.58%  days >=3%: 0  days >=5%: 0
+risk 0.5%: yearly ~+4.7% (simple)  maxDD 15.6%  worst day 2.7%  99th pct day 1.45%  days >=3%: 0  days >=5%: 0
+risk 1.0%: yearly ~+9.5% (simple)  maxDD 31.1%  worst day 5.5%  99th pct day 2.89%  days >=3%: 38  days >=5%: 3
+risk 2.0%: yearly ~+19.0% (simple)  maxDD 62.3%  worst day 11.0%  99th pct day 5.78%  days >=3%: 241  days >=5%: 63
+
+prop challenge (10% target, 10% max loss, 5% daily on MTM equity), start every week 2011-2026
+  risk 0.5%  30d: pass   0.0%  fail   0.0%  unfinished 100.0%  median days to pass nan
+  risk 0.5%  60d: pass   0.0%  fail   0.0%  unfinished 100.0%  median days to pass nan
+  risk 0.5% 365d: pass  34.3%  fail   1.7%  unfinished  64.0%  median days to pass 266.0
+  risk 1.0%  30d: pass   0.9%  fail   1.8%  unfinished  97.3%  median days to pass 28.0
+  risk 1.0%  60d: pass   8.8%  fail   4.8%  unfinished  86.4%  median days to pass 47.5
+  risk 1.0% 365d: pass  62.4%  fail  31.7%  unfinished   5.9%  median days to pass 133.0
+  risk 2.0%  30d: pass  19.3%  fail  31.1%  unfinished  49.6%  median days to pass 20.0
+  risk 2.0%  60d: pass  35.6%  fail  46.4%  unfinished  18.1%  median days to pass 29.0
+  risk 2.0% 365d: pass  44.2%  fail  55.8%  unfinished   0.0%  median days to pass 34.0
+  risk 3.0%  30d: pass  30.2%  fail  55.9%  unfinished  13.8%  median days to pass 14.0
+  risk 3.0%  60d: pass  35.3%  fail  63.6%  unfinished   1.0%  median days to pass 15.0
+  risk 3.0% 365d: pass  36.5%  fail  63.5%  unfinished   0.0%  median days to pass 16.0
+
+=== 3 pairs STRESS 2x cost, 0.5 slip, 2x swap, 2011-2026 ===
+trades 2306  per month 12.8  win 0.49  mean R +0.013  t 0.65  avg win +0.87  avg loss -0.80
+monthly R: mean +0.17  sd 3.91  ratio 0.04  neg months 48%   positive years 9/15
+year R: 2011:+13 2012:-2 2013:-13 2014:+10 2015:+22 2016:+19 2017:-27 2018:-0 2019:+1 2020:-15 2021:+19 2022:+5 2023:+11 2024:-15 2025:+2
+risk 0.2%: yearly ~+0.4% (simple)  maxDD 10.0%  worst day 1.1%  99th pct day 0.59%  days >=3%: 0  days >=5%: 0
+risk 0.5%: yearly ~+1.0% (simple)  maxDD 25.1%  worst day 2.8%  99th pct day 1.49%  days >=3%: 0  days >=5%: 0
+risk 1.0%: yearly ~+2.0% (simple)  maxDD 50.1%  worst day 5.6%  99th pct day 2.97%  days >=3%: 38  days >=5%: 3
+risk 2.0%: yearly ~+4.1% (simple)  maxDD 100.3%  worst day 11.3%  99th pct day 5.94%  days >=3%: 266  days >=5%: 73

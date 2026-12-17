@@ -66,6 +66,12 @@ Same design as FX-035, with Nasdaq as the signal (prereg).
 ## What would revive it
 Intraday lead-lag with synchronous equity data; "Not tested" (PROTOCOL_REPORT.md: lead-lag section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`leadlag`](../../../failed_edges/_data/leadlag/): [metrics](../../../failed_edges/_data/leadlag/metrics/), [reruns](../../../failed_edges/_data/leadlag/reruns/), [models3d](../../../failed_edges/_data/leadlag/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_leadlag.md, leadlag_clean.out
 - copies under [evidence/](evidence/)

@@ -1,0 +1,6 @@
+2006-01-01 00:00:00 Launching analysis for FailedEdges.MrWeekly with LEAN Engine v2.5.0.0
+2006-01-01 00:00:00 MrWeekly L=120 zth=2.5 exitz=0.1 stop=3.5 hold=72 atrpct=0 zmax=0 follow=False
+2006-01-01 00:00:00 FE params: pairs=GBPCAD|EURCAD|AUDCAD risk=0.002 slip=0 swap=source comm=3.5 stopfill=lean sweep=True trade-start=2007-01-01 trade-end=2026-01-01
+2007-01-15 01:00:00 Warning: To meet brokerage precision requirements, order StopPrice was rounded to 2.31438 from 2.31437625
+2026-01-01 00:00:00 FE end: open trades not logged 1, skipped entries 0
+2026-01-01 00:00:00 Algorithm Id:(FailedEdges.MrWeekly) completed in 28.37 seconds at 34k data points per second. Processing total of 975,888 data points.

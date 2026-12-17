@@ -1,0 +1,26 @@
+$ LEAN-V robustness check run --data .leanv/data/algoscan/EURUSD-mid/1h.csv --strategy fx007_wz168_e25_sl35   (after rule search added 152 trials, one with 0 trades)
+200 trials recorded on this data (snapshot 2a701b35ca2556e2)
+
+fx007_wz168_e25_sl35  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.417 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               19.001 vs   6.721  pass
+  observations ≥ MinTRL                            118609.000 vs 244373.436  not enough data
+  class metric                                         0.129 vs   0.950  FAIL
+  random entries do worse                              0.795 vs   0.050  FAIL
+  trials 200 (119.4 independent)  MinBTL 6.7 of 19.0 years  PSR 0.126  haircut Sharpe -0.00
+  plan: 10276 bars (601 days at this data's rate, 167 of warm-up), 0.5 MB stored per symbol, 0.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.42, degradation -0.68, P(OOS loss) 0.88, dominance none
+  at its position size on 100000 capital: Sharpe -0.26  CAR -0.0%  drawdown 1.2%  win rate 37%  orders 704  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 88% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.06 against -0.02), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.19 out of sample and -0.11 after publication (McLean & Pontiff)
+
+exit=0 seconds=38

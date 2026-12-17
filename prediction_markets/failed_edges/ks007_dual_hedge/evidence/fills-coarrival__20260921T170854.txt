@@ -1,0 +1,23 @@
+====================================================================================
+LEG CO-ARRIVAL — can a complete set actually fill?
+====================================================================================
+event                     legs  trades  legs/60s win  all-6 wins  >=4 legs
+KXHIGHMIA-26SEP22            6     153          1.60        2.5%      5.0%
+KXHIGHMIA-26SEP21            6    1200          1.55        0.0%      1.9%
+KXHIGHLAX-26SEP22            6     187          1.33        0.0%      2.0%
+KXHIGHLAX-26SEP21            6    1099          1.54        0.0%      2.5%
+KXHIGHTATL-26SEP22           6     158          1.58        5.6%      5.6%
+KXHIGHTATL-26SEP21           6     971          1.44        0.5%      1.1%
+KXHIGHNY-26SEP22             6     208          1.45        0.0%      3.3%
+KXHIGHNY-26SEP21             6    1126          1.46        0.0%      0.0%
+
+====================================================================================
+DUAL HEDGE: rest 6 maker bids, TAKE the legs that don't fill
+====================================================================================
+ maker legs filled  legs to take  completion cost   net @6c margin   viable
+                 6             0          0.0000$         +0.0600$      YES
+                 5             1          0.0209$         +0.0391$      YES
+                 4             2          0.0418$         +0.0181$      YES
+                 3             3          0.0628$         -0.0028$       no
+                 2             4          0.0837$         -0.0237$       no
+Shell cwd was reset to /Users/bob

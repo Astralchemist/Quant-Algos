@@ -1,0 +1,1 @@
+mr {'pairs': 'GBPCAD,EURCAD,AUDCAD', 't0': '2007-01-01', 'cfg': '(168, 3.0, 0.1, 3.5, 36)'}: trades 1205 mean R +0.0753 sum R +90.8 win 0.520

@@ -71,6 +71,13 @@ Full history parsed and scored by `screen_pull2.py`; profit-based checks could n
 ## What would revive it
 A verified record with profit visible and an average trade of 10+ pips net. Otherwise closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../_data/mfx/): [reruns](../_data/mfx/reruns/)
+- [`mfx_p2_Vendor-F3`](../_data/mfx_p2_Vendor-F3/): [metrics](../_data/mfx_p2_Vendor-F3/metrics/), [models3d](../_data/mfx_p2_Vendor-F3/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/pull2/Vendor-F3/, ~/myfxbook-algos/pull2/screen.csv, ~/myfxbook-algos/pull2/SCREEN_RESULT_2026-11-08.md
 - copies: see evidence/MB-003/

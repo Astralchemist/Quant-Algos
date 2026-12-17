@@ -1,0 +1,1 @@
+80bf017c0b0b08b90725fd52d8af15c96b511e0957e594fa5d44ec4f8450fcf2  ~/Development/algo-scan/atlas/atlas.py

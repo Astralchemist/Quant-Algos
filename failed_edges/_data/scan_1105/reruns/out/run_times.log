@@ -1,0 +1,4 @@
+== 2026-11-12T12:43:11Z /usr/bin/python3 scan.py fade,brk,brkall,mr,season 2006 2025
+rc=0 wall=685s
+== 2026-11-12T13:28:29Z .venv/bin/python run_scan1105.py
+rc=0 wall=99s

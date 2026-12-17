@@ -1,0 +1,39 @@
+{
+"title": "No plateau: net Sharpe > 0 on 0% of cells",
+"subtitle": "z-score + partial TP/trailing (sweep2.py); other params at the selected config; 2007-2025; EXPLORATORY",
+"x": [
+"0.0",
+"0.5",
+"1.0"
+],
+"y": [
+"0.0",
+"0.5",
+"1.0"
+],
+"Z": [
+[
+-0.45533975718590564,
+-0.6979316724772487,
+-0.5563769407662875
+],
+[
+-0.5061914482760749,
+-0.6578577741306028,
+-0.5280892878664919
+],
+[
+-0.33251977434283103,
+-0.6017184336132214,
+-0.43199559464316867
+]
+],
+"xlabel": "ptp",
+"ylabel": "trail",
+"zlabel": "net Sharpe (ann., prior cost)",
+"mark": [
+"0.0",
+"1.0"
+],
+"note": "No plateau around the selected cell; net Sharpe > 0 on 0% of cells"
+}

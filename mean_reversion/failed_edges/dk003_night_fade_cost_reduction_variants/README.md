@@ -55,6 +55,13 @@ After DK-002, the base rule's spread-adjusted profit was known to be eaten by co
 ## What would revive it
 Nothing at retail FX costs; closed. Only a venue with commission below about $3/lot and the same night spreads could reopen it, tested on new data.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_night_fade`](../../../failed_edges/_data/duka_night_fade/): [reruns](../../../failed_edges/_data/duka_night_fade/reruns/), [models3d](../../../failed_edges/_data/duka_night_fade/models3d/)
+- [`duka_night_fade_cost`](../../../failed_edges/_data/duka_night_fade_cost/): [metrics](../../../failed_edges/_data/duka_night_fade_cost/metrics/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_cost_variants.md, ~/duka/prereg_cost.sha256, ~/duka/cost_eval.py, ~/duka/cost_holdout.out, ~/duka/DATA_VALIDATION.md §2
 - copies: evidence/DK-003/PREREGISTERED_cost_variants.md, evidence/DK-003/prereg_cost.sha256, evidence/DK-003/cost_holdout.out

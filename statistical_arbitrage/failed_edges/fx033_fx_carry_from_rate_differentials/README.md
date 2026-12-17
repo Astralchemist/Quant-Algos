@@ -68,6 +68,12 @@ No premium in this sample. High-yield currencies fell by about the rate gap: +1.
 ## What would revive it
 Not stated in the files. A longer or different-currency sample would be needed (inference).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`fx_carry`](../../../failed_edges/_data/fx_carry/): [metrics](../../../failed_edges/_data/fx_carry/metrics/), [reruns](../../../failed_edges/_data/fx_carry/reruns/), [models3d](../../../failed_edges/_data/fx_carry/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_fxcarry_indextrend.md, fxcarry_indextrend.sha256, fxcarry_indextrend.py, fxcarry_indextrend.out; data_fred/fred.sha256
 - copies under [evidence/](evidence/)

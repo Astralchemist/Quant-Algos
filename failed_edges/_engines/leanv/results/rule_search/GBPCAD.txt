@@ -1,0 +1,18 @@
+$ LEAN-V config set commission_bps 0.4014; LEAN-V config set slippage_bps 0.0875
+$ an automated rule search --data .leanv/data/algoscan/GBPCAD-mid/1h.csv --class technical --templates --translated
+183 candidates scored on the first 90975 of 113719 bars (144 new trials recorded), 115.2 independent;
+the best, with their Deflated Sharpe Ratio over the whole search (survivors need 0.95):
+    evolved-681de5f07ed8   score   30.91  Sharpe  0.44  DSR 0.026  trades 9963  VWAP Reversion (tuned) (tuned) (tuned) (tuned) (tuned)
+    evolved-e3710733553b   score   20.59  Sharpe  0.39  DSR 0.016  trades 4252  Short z-band MR long, L24, z<-1.5 (tuned) × RSI Mean Reversion × VWAP Reversion × Weekly z MR long, z<-3.0, stop 2.5 ATR × Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.0, stop 3.5 ATR × VWAP Reversion (tuned)
+    evolved-2040bd1cc88f   score   14.27  Sharpe  0.48  DSR 0.033  trades 1061  Weekly z MR long, z<-2.0, stop 2.5 ATR (tuned) × RSI Mean Reversion × VWAP Reversion × Weekly z MR long, z<-3.0, stop 2.5 ATR × Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.0, stop 3.5 ATR × VWAP Reversion (tuned)
+    evolved-aba5416041fc   score   12.69  Sharpe  0.40  DSR 0.019  trades 1992  VWAP Reversion × Weekly z MR long, z<-3.0, stop 2.5 ATR × Short z-band MR long, L96, z<-2.5 (tuned) × Short z-band MR long, L24, z<-2.5 (tuned)
+    evolved-df37c27a365f   score   12.23  Sharpe  0.40  DSR 0.021  trades 1264  RSI Mean Reversion × VWAP Reversion × Weekly z MR long, z<-3.0, stop 2.5 ATR × Short z-band MR long, L96, z<-2.5 (tuned) × Weekly z MR long, z<-2.0, stop 3.5 ATR × VWAP Reversion (tuned)
+    evolved-806750c2eb1c   score    8.68  Sharpe  0.26  DSR 0.004  trades 1484  Short z-band MR long, L24, z<-2.5 (tuned) (tuned)
+    evolved-7260ceb5ec20   score    8.48  Sharpe  0.23  DSR 0.003  trades 2749  Short z-band MR long, L24, z<-1.5 (tuned)
+    evolved-b312edfacba2   score    6.49  Sharpe  0.22  DSR 0.003  trades 1446  Short z-band MR long, L24, z<-2.5 × Weekly z MR long, z<-2.0, stop 2.5 ATR (tuned) (tuned)
+    evolved-b179b632333b   score    5.97  Sharpe  0.32  DSR 0.009  trades  640  Weekly z MR long, z<-2.0, stop 2.5 ATR (tuned) (tuned)
+    evolved-8b2846a91bf7   score    5.93  Sharpe  0.36  DSR 0.013  trades  578  RSI Mean Reversion × VWAP Reversion × Weekly z MR long, z<-3.0, stop 2.5 ATR × Short z-band MR long, L96, z<-2.5 (tuned)
+    evolved-e26a829b4105   score    5.53  Sharpe  0.26  DSR 0.004  trades  747  RSI Mean Reversion × Weekly z MR long, z<-2.0, stop 3.5 ATR × Short z-band MR long, L24, z<-1.5 (tuned)
+    fx004_bb20             score    4.60  Sharpe  0.13  DSR 0.001  trades 2489  Bollinger(20,2) lower-band reversion long
+No survivors: nothing the search found beats what its own size would find by luck.
+exit=0 seconds=18

@@ -1,0 +1,1 @@
+brk {'pairs': 'GBPCAD,EURAUD,USDCAD,EURCAD,AUDCAD', 'cfg': '(7, 12, 0.25, 0, 1.0, 2.5, 24)', 'spread_mult': '0', 'comm_mult': '0', 'swap': '0'}: trades 931 mean R +0.0179 sum R +16.7 win 0.720

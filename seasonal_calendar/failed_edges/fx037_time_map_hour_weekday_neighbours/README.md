@@ -76,6 +76,12 @@ A wide search of "edges in weird places" (prereg: "Idea"). Hour-of-day bias and 
 ## What would revive it
 Nothing for C. For A, a much larger sample would be needed; not available (inference).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`timemap`](../../../failed_edges/_data/timemap/): [metrics](../../../failed_edges/_data/timemap/metrics/), [reruns](../../../failed_edges/_data/timemap/reruns/), [models3d](../../../failed_edges/_data/timemap/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_timemap.md, timemap.sha256, timemap.py, timemap.out (`timemap_cells.csv` 651 KB, not copied)
 - copies under [evidence/](evidence/)

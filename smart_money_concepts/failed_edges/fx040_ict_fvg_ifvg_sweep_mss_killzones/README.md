@@ -83,6 +83,12 @@ H1, 19 pairs (`protocol_2026-11-08/ict.out`: lines 4-9; M5 lines 14-19):
 ## What would revive it
 "a different, pre-specified ICT definition beating its twin on unseen data" (PROTOCOL_REPORT.md: ICT section). Tuning these on 2007-25 would be overfitting.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`ict`](../../../failed_edges/_data/ict/): [metrics](../../../failed_edges/_data/ict/metrics/), [reruns](../../../failed_edges/_data/ict/reruns/), [models3d](../../../failed_edges/_data/ict/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_ict.md, ict.sha256, ict.py, ict.out
 - copies under [evidence/](evidence/)

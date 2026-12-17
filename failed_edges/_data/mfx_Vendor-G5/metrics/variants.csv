@@ -1,0 +1,13 @@
+variant,source,r_def,extra_cost_pips,n_trades,expectancy_R,gross_expectancy_R,win_rate_pct,profit_factor,sum_R,cagr_pct,sharpe_ann_monthly,gross_sharpe_ann_monthly,sortino_ann_monthly,max_dd_R,max_dd_pct,nw_t_monthly,psr_vs0_monthly,dsr,pct_positive_years,first_half_mean_R,second_half_mean_R,breakeven_cost_multiplier,null_twin_delta_mean_R
+acct_c0,existing (vendor trades as traded),profit,0.0,22,8.07600488013981,,72.72727272727273,,177.6721073630758,,,,,0.0,0.0,,,,100.0,3.4812295973884657,10.701590755997719,,
+acct_c0.5,new (EXPLORATORY),profit,0.5,22,8.069113331354897,,72.72727272727273,4294.192982456141,177.52049328980772,,,,,-0.020674646354731152,0.0,,,,100.0,3.4743380486035544,10.694699207212807,,
+acct_c1,new (EXPLORATORY),profit,1.0,22,8.062221782569987,,72.72727272727273,2145.7631578947367,177.3688792165397,,,,,-0.041349292709462304,0.0,,,,100.0,3.467446499818643,10.687807658427898,,
+acct_c1.5,new (EXPLORATORY),profit,1.5,22,8.055330233785076,,72.72727272727273,1429.6198830409355,177.21726514327167,,,,,-0.062023939064204114,0.0,,,,100.0,3.460554951033732,10.680916109642984,,
+acct_c2,new (EXPLORATORY),profit,2.0,22,8.048438685000166,,72.72727272727273,1071.548245614035,177.06565107000364,,,,,-0.08269858541893527,0.0,,,,100.0,3.4536634022488215,10.674024560858077,,
+acct_c3,new (EXPLORATORY),profit,3.0,22,8.034655587430343,,63.63636363636363,650.7786666666666,176.76242292346754,,,,,-0.12404787812839757,0.0,,,,100.0,3.439880304678999,10.660241463288253,,
+lot_c0,new (EXPLORATORY),profit/lots,0.0,22,,,,,,,,,,,0.0,,,,0.0,,,,
+lot_c0.5,new (EXPLORATORY),profit/lots,0.5,22,,,,,,,,,,,0.0,,,,0.0,,,,
+lot_c1,new (EXPLORATORY),profit/lots,1.0,22,,,,,,,,,,,0.0,,,,0.0,,,,
+lot_c1.5,new (EXPLORATORY),profit/lots,1.5,22,,,,,,,,,,,0.0,,,,0.0,,,,
+lot_c2,new (EXPLORATORY),profit/lots,2.0,22,,,,,,,,,,,0.0,,,,0.0,,,,
+lot_c3,new (EXPLORATORY),profit/lots,3.0,22,,,,,,,,,,,0.0,,,,0.0,,,,

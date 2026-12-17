@@ -46,6 +46,13 @@ Bollinger-band or RSI-style "oversold, buy it" mean reversion on hourly charts. 
 ## What would revive it
 Nothing; closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`scan_1105`](../../../failed_edges/_data/scan_1105/): [reruns](../../../failed_edges/_data/scan_1105/reruns/)
+- [`scan_1105_mr`](../../../failed_edges/_data/scan_1105_mr/): [metrics](../../../failed_edges/_data/scan_1105_mr/metrics/), [reruns](../../../failed_edges/_data/scan_1105_mr/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/`code/scan.py`, `results/scan_mr.csv`, `results/rest.log`
 - copies under [evidence/](evidence/)

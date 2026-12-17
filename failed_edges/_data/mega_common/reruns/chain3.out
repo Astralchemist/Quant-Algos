@@ -1,0 +1,13 @@
+[heavy.py] slots=1 rc=1 wall=49.1s cmd=~/failed-edges/.venv/bin/python edge_dump.py
+[heavy.py] slots=1 rc=0 wall=16.9s cmd=~/failed-edges/.venv/bin/python search_r1.py
+[heavy.py] slots=1 rc=0 wall=88.8s cmd=bash -c python3 portfolio.py > portfolio_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=241.2s cmd=bash -c python3 pockets.py > pockets_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=15.9s cmd=bash -c python3 mega_combo.py > mega_combo_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=20.5s cmd=bash -c python3 exits_regime.py > exits_regime_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=178.1s cmd=bash -c python3 grid_costs.py > grid_costs_rerun.out 2>&1
+[heavy.py] slots=1 rc=1 wall=2.2s cmd=~/failed-edges/.venv/bin/python misc_analysis.py portfolio
+[heavy.py] slots=1 rc=1 wall=1.7s cmd=~/failed-edges/.venv/bin/python misc_analysis.py pockets
+[heavy.py] slots=1 rc=0 wall=17.1s cmd=~/failed-edges/.venv/bin/python misc_analysis.py combo
+[heavy.py] slots=1 rc=0 wall=48.5s cmd=~/failed-edges/.venv/bin/python misc_analysis.py exits
+[heavy.py] slots=1 rc=0 wall=1.8s cmd=~/failed-edges/.venv/bin/python misc_analysis.py gridcosts
+CHAIN3_DONE Thu Nov 12 13:10:44 UTC 2026

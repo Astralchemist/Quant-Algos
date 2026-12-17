@@ -1,0 +1,1 @@
+[heavy.py] slots=1 rc=0 wall=35.8s cmd=~/failed-edges/.venv/bin/python run_grids.py timemap

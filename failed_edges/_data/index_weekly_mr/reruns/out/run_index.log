@@ -1,0 +1,4 @@
+REPRO vs results/index_scan.csv (180 cfgs): max|fit t diff| 3.55e-15 val 1.78e-15 test 1.47e-01; best fit t mine -1.44 stored -1.44
+selected (best stored fit t) {'L': 40, 'zth': 2.5, 'stop': 3.5, 'hold': 30} -1.4416645168850764
+battery -0.520499240526405 8.585632230230394e-169 0.0 -53.64601201035741
+done 15s

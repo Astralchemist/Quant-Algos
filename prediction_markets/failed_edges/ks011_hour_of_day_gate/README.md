@@ -69,6 +69,12 @@ Selection on a short window. The gate was the worst bucket seen so far. Later ho
 ## What would revive it
 An hour effect registered before a multi-day capture, holding in most days with event-clustered intervals. Study 2 reports hour splits but does not judge them (`06-prereg/PREREGISTERED_yes_side.md: "Reported but not judged"`).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`kalshi_orderflow_24h`](../../../failed_edges/_data/kalshi_orderflow_24h/): [metrics](../../../failed_edges/_data/kalshi_orderflow_24h/metrics/), [reruns](../../../failed_edges/_data/kalshi_orderflow_24h/reruns/), [models3d](../../../failed_edges/_data/kalshi_orderflow_24h/models3d/)
+
 ## Evidence
 - ~/kalshi/06-prereg/PREREGISTERED_yes_side.md (lines 8-14)
 - ~/kalshi/data/final/leaks2.txt

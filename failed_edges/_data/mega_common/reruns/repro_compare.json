@@ -1,0 +1,44 @@
+{
+ "sweep_raw.npz vs mega_sweep": {
+  "rows": 122472,
+  "max_abs_dMO_R_all": 0.0,
+  "max_abs_dNM_all": 0,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ },
+ "sweep_raw.npz vs protocol_prior": {
+  "rows": 122472,
+  "max_abs_dMO_R_all": 0.0,
+  "max_abs_dNM_all": 0,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ },
+ "sweep2_raw.npz vs mega_sweep": {
+  "rows": 186624,
+  "max_abs_dMO_R_all": 0.0,
+  "max_abs_dNM_all": 0,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ },
+ "sweep2_raw.npz vs protocol_prior": {
+  "rows": 186624,
+  "max_abs_dMO_R_all": 0.0,
+  "max_abs_dNM_all": 0,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ },
+ "grid_raw.npz vs mega_sweep": {
+  "rows": 2916,
+  "max_abs_dMO_R_all": 0.0,
+  "max_abs_dNM_all": 0,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ },
+ "grid_raw.npz vs protocol_prior": {
+  "rows": 2916,
+  "max_abs_dMO_R_all": 41.57944583892822,
+  "max_abs_dNM_all": 60,
+  "max_abs_dMO_R_real": 0.0,
+  "max_abs_dNM_real": 0
+ }
+}

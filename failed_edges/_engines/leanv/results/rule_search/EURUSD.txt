@@ -1,0 +1,18 @@
+$ LEAN-V config set commission_bps 0.466; LEAN-V config set slippage_bps 0.1271
+$ an automated rule search --data .leanv/data/algoscan/EURUSD-mid/1h.csv --class technical --templates --translated
+191 candidates scored on the first 94887 of 118609 bars (152 new trials recorded), 110.7 independent;
+the best, with their Deflated Sharpe Ratio over the whole search (survivors need 0.95):
+    evolved-086a8f036798   score    2.40  Sharpe  0.32  DSR 0.002  trades  120  Daily breakout long: new 20-day closing high × Trend long: EMA(120) crosses above EMA(480) (5d/20d) (tuned) (tuned) (tuned) (tuned) (tuned) × Daily breakout long: new 20-day closing high (tuned) × Trend long: EMA(120) crosses above EMA(480) (5d/20d) (tuned) (tuned) (tuned) (tuned) × Daily breakout long: new 20-day closing high × Trend long: EMA(120) crosses above EMA(480) (5d/20d) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned) (tuned)
+    evolved-194d7fa4cceb   score    1.17  Sharpe  0.08  DSR 0.000  trades  428  Weekly z MR long, z<-2.0, stop 5.0 ATR (tuned) (tuned)
+    evolved-bd0d10c2c725   score    0.91  Sharpe  0.04  DSR 0.000  trades 1771  Prior-day break continuation long (2R) (tuned) × Trend long: EMA(120) crosses above EMA(480) (5d/20d)
+    evolved-37fb385d5dd7   score    0.62  Sharpe  0.07  DSR 0.000  trades  168  Daily momentum long: 5-day change > 1.5 D1 ATR (tuned) × Trend long: EMA(120) crosses above EMA(480) (5d/20d) (tuned)
+    evolved-1dfe6ea81e2d   score    0.00  Sharpe -0.07  DSR 0.000  trades    0  Trend long: EMA(120) crosses above EMA(480) (5d/20d) (tuned) (tuned) × Close at a new 24-bar low, fade (long)
+    fx003_brk24_fade       score   -0.00  Sharpe -1.01  DSR 0.000  trades 4012  Close at a new 24-bar low, fade (long)
+    evolved-ceb3d858bd02   score   -0.00  Sharpe -1.26  DSR 0.000  trades 2051  Close at a new 96-bar low, fade (long) (tuned)
+    evolved-721a0cad2fec   score   -0.00  Sharpe -1.22  DSR 0.000  trades 5469  Prior-day break continuation long (2R) (tuned) × Weekly z MR long, z<-2.0, stop 5.0 ATR
+    evolved-665283694bbd   score   -0.39  Sharpe -0.74  DSR 0.000  trades 2393  Bollinger Band Breakout (tuned) (tuned) (tuned)
+    fx012_trend_sma1000    score   -1.09  Sharpe -0.16  DSR 0.000  trades   58  Weekly z MR long + trend filter (close > SMA 1000)
+    fx007_v2_atrgate       score   -1.16  Sharpe -0.11  DSR 0.000  trades  217  Weekly z MR long, V2 (ATR% >= 0.12, z >= -3.2)
+    macd_momentum          score   -3.15  Sharpe -0.13  DSR 0.000  trades 1946  MACD Momentum
+No survivors: nothing the search found beats what its own size would find by luck.
+exit=0 seconds=20

@@ -77,6 +77,12 @@ An open-ended "run simulations until something works" search. It is how many ret
 ## What would revive it
 Nothing for this candidate. Round 2 (FX-032) required beating the own twin and found nothing.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_grid_search_r1`](../../../failed_edges/_data/mega_grid_search_r1/): [metrics](../../../failed_edges/_data/mega_grid_search_r1/metrics/), [reruns](../../../failed_edges/_data/mega_grid_search_r1/reruns/), [models3d](../../../failed_edges/_data/mega_grid_search_r1/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_search.md, search.sha256, search.py, holdout_2026.py, search.log, search/CANDIDATE.json, search/HOLDOUT_RESULT.txt
 - copies under [evidence/](evidence/)

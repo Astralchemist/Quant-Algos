@@ -68,6 +68,12 @@ CAD is a "commodity currency". Traders watch oil for CAD direction. It is an inf
 ## What would revive it
 Intraday lead-lag (minutes to hours) with synchronous oil data. It was "Not tested" for lack of data (PROTOCOL_REPORT.md: lead-lag section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`leadlag`](../../../failed_edges/_data/leadlag/): [metrics](../../../failed_edges/_data/leadlag/metrics/), [reruns](../../../failed_edges/_data/leadlag/reruns/), [models3d](../../../failed_edges/_data/leadlag/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_leadlag.md, leadlag.sha256, leadlag.py, leadlag_clean.out, leadlag.out
 - copies under [evidence/](evidence/)

@@ -1,0 +1,36 @@
+Total Orders 31077
+Average Win 0.12%
+Average Loss -0.11%
+Compounding Annual Return -11.512%
+Drawdown 91.700%
+Expectancy -0.086
+Start Equity 100000
+End Equity 8648.59
+Net Profit -91.351%
+Sharpe Ratio -1.6
+Sortino Ratio -2.056
+Probabilistic Sharpe Ratio 0%
+Loss Rate 57%
+Win Rate 43%
+Profit-Loss Ratio 1.12
+Alpha 0
+Beta 0
+Annual Standard Deviation 0.064
+Annual Variance 0.004
+Information Ratio -1.24
+Tracking Error 0.064
+Treynor Ratio 0
+Total Fees $11370.79
+Estimated Strategy Capacity $6100000.00
+Lowest Capacity Asset NZDUSD 8G
+Portfolio Turnover 116.29%
+Drawdown Recovery 42
+runtime: Equity $8,648.59
+runtime: Fees -$11,370.79
+runtime: Holdings $22,933.05
+runtime: Net Profit $-67,491.87
+runtime: Probabilistic Sharpe Ratio 0%
+runtime: Return -91.35%
+runtime: Unrealized $-0.69
+runtime: Volume $358,604,468.12
+runtime_s 83

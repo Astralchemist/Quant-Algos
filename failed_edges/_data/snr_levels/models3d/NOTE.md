@@ -1,0 +1,1 @@
+Grid-level surfaces from stored results/snr_scan.csv. No cost or year surface: the scan stored only split means in ATR units (pre swap-fix); re-running snr.py was skipped as low value (ledger verdict: best fit t 1.00).

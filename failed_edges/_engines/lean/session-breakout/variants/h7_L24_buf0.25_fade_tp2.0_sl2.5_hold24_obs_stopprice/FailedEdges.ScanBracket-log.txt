@@ -1,0 +1,6 @@
+2006-01-01 00:00:00 Launching analysis for FailedEdges.ScanBracket with LEAN Engine v2.5.0.0
+2006-01-01 00:00:00 ScanBracket fam=brk hour=7 L=24 th=0.5 mx=2 buf=0.25 dir=0 tp=2 sl=2.5 hold=24 session=all
+2006-01-01 00:00:00 FE params: pairs=GBPCAD|EURAUD|USDCAD|EURCAD|AUDCAD risk=0.002 slip=0 swap=source comm=3.5 stopfill=price sweep=True trade-start=2007-01-01 trade-end=2026-01-01
+2007-02-15 07:00:00 Warning: To meet brokerage precision requirements, order StopPrice was rounded to 1.15967 from 1.15967160714286
+2026-01-01 00:00:00 FE end: open trades not logged 0, skipped entries 0
+2026-01-01 00:00:00 Algorithm Id:(FailedEdges.ScanBracket) completed in 32.70 seconds at 32k data points per second. Processing total of 1,047,533 data points.

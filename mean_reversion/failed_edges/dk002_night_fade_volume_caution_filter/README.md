@@ -81,6 +81,13 @@ High volume at 22:00-23:00 hints at news or a trend that keeps going. A fade los
 ## What would revive it
 Nothing on this rule; closed. A volume filter would need a base rule with a real net edge first. Then a new pre-registration on fresh data.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`duka_night_fade`](../../../failed_edges/_data/duka_night_fade/): [reruns](../../../failed_edges/_data/duka_night_fade/reruns/), [models3d](../../../failed_edges/_data/duka_night_fade/models3d/)
+- [`duka_night_fade_caution`](../../../failed_edges/_data/duka_night_fade_caution/): [metrics](../../../failed_edges/_data/duka_night_fade_caution/metrics/), [models3d](../../../failed_edges/_data/duka_night_fade_caution/models3d/)
+
 ## Evidence
 - ~/duka/PREREGISTERED_caution_filter.md, ~/duka/PREREGISTERED_addendum_1.md, ~/duka/PREREGISTERED_addendum_2.md, ~/duka/prereg.sha256
 - ~/duka/holdout.out, ~/duka/holdout_spread.out, ~/duka/holdout_eval.py, ~/duka/criterion6_eval.py, ~/duka/perm.py, ~/duka/caution.py

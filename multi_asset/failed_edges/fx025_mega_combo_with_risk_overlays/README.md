@@ -68,6 +68,14 @@ Portfolio "risk overlays" are standard in CTA and retail portfolio advice. The h
 ## What would revive it
 Components with positive out-of-sample net means; closed for these.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_combo`](../../../failed_edges/_data/mega_combo/): [metrics](../../../failed_edges/_data/mega_combo/metrics/), [reruns](../../../failed_edges/_data/mega_combo/reruns/), [models3d](../../../failed_edges/_data/mega_combo/models3d/)
+- [`mega_combo_exits`](../../../failed_edges/_data/mega_combo_exits/): [models3d](../../../failed_edges/_data/mega_combo_exits/models3d/)
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/score_any.out, mega_combo.py, combo_base.csv, combo_stress.csv
 - copies under [evidence/](evidence/)

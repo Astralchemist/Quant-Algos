@@ -61,14 +61,14 @@ for fam, cfg in FAM.items():
     lines += ["", "Interpreter: `~/failed-edges/.venv/bin/python` (Python 3.14.4, numpy 2.5.4, pandas 3.1.1, numba 0.68.1),",
               "launched as `PYTHONWARNINGS=ignore tools/heavy.py --log <log> -- .venv/bin/python <script>` from this directory (nice 10, 1 slot).", ""]
     lines += ["| Script | Log/output | What | Wall time |", "|---|---|---|---|"]
-    for Vendor-F1, log, what in cfg["runs"]:
+    for vf1, log, what in cfg["runs"]:
         wall = "n/a"
         if log:
             lp = (R / fam / log)
             if lp.exists():
                 m = re.findall(r"wall=([\d.]+)s", lp.read_text(errors="ignore"))
                 wall = f"{float(m[-1]):.0f} s" if m else "n/a"
-        lines.append(f"| `{Vendor-F1}` | `{log}` | {what} | {wall} |")
+        lines.append(f"| `{vf1}` | `{log}` | {what} | {wall} |")
     lines += ["", "All variants other than the pre-registered rule(s) are EXPLORATORY (seen data)."]
     name = "RUN.md" if not (R / fam).is_symlink() else "RUN_index_trend.md"
     (R / fam / name).write_text("\n".join(lines) + "\n")

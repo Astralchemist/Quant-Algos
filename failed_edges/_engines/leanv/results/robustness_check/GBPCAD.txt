@@ -1,0 +1,1098 @@
+$ LEAN-V config set commission_bps 0.4014
+commission_bps = 0.4014
+$ LEAN-V config set slippage_bps 0.0875
+slippage_bps = 0.0875
+$ LEAN-V robustness check run --data .leanv/data/algoscan/GBPCAD-mid/1h.csv --templates --translated
+48 trials recorded on this data (snapshot b7c04a4f826e9314)
+
+fx001_0200_fade  [Astrological]  FAIL
+  rules: Enter when cycle_phase(epoch "2007-01-01T23:00Z", periodDays 1) < 0.04 and momp(period 3) < -0.073. Exit only at a 0.22% stop or a 0.37% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.155 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 69356.040  pass
+  class metric                                         0.880 vs   0.050  FAIL
+  random entries do worse                              0.860 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.018  haircut Sharpe -0.07
+  plan: 48601 bars (2960 days at this data's rate, 3 of warm-up), 2.3 MB stored per symbol, 3.1 MB to backtest
+  CSCV over 20 configurations: PBO 0.15, degradation -1.25, P(OOS loss) 0.70, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.48  CAR -0.1%  drawdown 1.2%  win rate 37%  orders 1678  capacity 0.000e0
+  ! the in-sample best loses out of sample in 70% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.06 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.35 out of sample and -0.20 after publication (McLean & Pontiff)
+
+fx002_h7_L24_fade  [Astrological]  FAIL
+  rules: Enter when cycle_phase(epoch "2007-01-01T04:00Z", periodDays 1) < 0.04 and price ≤ min(period 24). Exit only at a 0.37% stop or a 0.29% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.270 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 496826.578  not enough data
+  class metric                                         0.710 vs   0.050  FAIL
+  random entries do worse                              0.700 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.216  haircut Sharpe -0.00
+  plan: 48621 bars (2961 days at this data's rate, 23 of warm-up), 2.3 MB stored per symbol, 3.1 MB to backtest
+  CSCV over 17 configurations: PBO 0.27, degradation -0.82, P(OOS loss) 0.81, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.18  CAR -0.0%  drawdown 0.4%  win rate 54%  orders 480  capacity 0.000e0
+  ! the in-sample best loses out of sample in 81% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 13% one time in 20, against 8% as they happened
+  ! trails holding on the Martin ratio (-0.08 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.13 out of sample and -0.08 after publication (McLean & Pontiff)
+
+fx003_brk168_fade  [Technical]  FAIL
+  rules: Enter when price ≤ min(period 168). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.492 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 2558324.348  not enough data
+  class metric                                         0.414 vs   0.950  FAIL
+  random entries do worse                              0.180 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.364  haircut Sharpe 0.00
+  plan: 6165 bars (375 days at this data's rate, 167 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.49, degradation -1.21, P(OOS loss) 0.56, dominance none
+  at its position size on 100000 capital: Sharpe -0.08  CAR -0.0%  drawdown 0.5%  win rate 34%  orders 3480  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 56% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 23% one time in 20, against 11% as they happened
+  ! trails holding on the Martin ratio (-0.05 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.06 out of sample and -0.03 after publication (McLean & Pontiff)
+
+fx003_brk168_follow  [Technical]  FAIL
+  rules: Enter when price ≥ max(period 168). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.282 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 25578.397  pass
+  class metric                                         0.000 vs   0.950  FAIL
+  random entries do worse                              0.990 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.000  haircut Sharpe -0.54
+  plan: 6165 bars (375 days at this data's rate, 167 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.28, degradation -1.03, P(OOS loss) 0.98, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.80  CAR -0.1%  drawdown 2.4%  win rate 31%  orders 2660  capacity 0.000e0
+  ! the in-sample best loses out of sample in 98% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! trails holding on the Martin ratio (-0.07 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.59 out of sample and -0.33 after publication (McLean & Pontiff)
+
+fx003_brk24_fade  [Technical]  FAIL
+  rules: Enter when price ≤ min(period 24). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.480 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1233569.254  not enough data
+  class metric                                         0.397 vs   0.950  FAIL
+  random entries do worse                              0.030 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.309  haircut Sharpe -0.00
+  plan: 6021 bars (367 days at this data's rate, 23 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.48, degradation -0.84, P(OOS loss) 0.73, dominance none
+  at its position size on 100000 capital: Sharpe -0.12  CAR -0.0%  drawdown 1.3%  win rate 35%  orders 9280  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 73% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.05 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.08 out of sample and -0.05 after publication (McLean & Pontiff)
+
+fx003_brk24_follow  [Technical]  FAIL
+  rules: Enter when price ≥ max(period 24). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.500 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 17541.204  pass
+  class metric                                         0.000 vs   0.950  FAIL
+  random entries do worse                              0.990 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.000  haircut Sharpe -0.75
+  plan: 6021 bars (367 days at this data's rate, 23 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.50, degradation -1.09, P(OOS loss) 1.00, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.96  CAR -0.2%  drawdown 4.8%  win rate 32%  orders 7319  capacity 0.000e0
+  ! the in-sample best loses out of sample in 100% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 82% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.71 out of sample and -0.40 after publication (McLean & Pontiff)
+
+fx003_brk96_fade  [Technical]  FAIL
+  rules: Enter when price ≤ min(period 96). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.001 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.464 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 54760187.436  not enough data
+  class metric                                         0.595 vs   0.950  FAIL
+  random entries do worse                              0.070 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.530  haircut Sharpe -0.00
+  plan: 5359400 bars (326413 days at this data's rate, 95 of warm-up), 257.3 MB stored per symbol, 300.1 MB to backtest
+  CSCV over 13 configurations: PBO 0.46, degradation -1.20, P(OOS loss) 0.44, dominance none
+  at its position size on 100000 capital: Sharpe 0.02  CAR +0.0%  drawdown 0.7%  win rate 35%  orders 4646  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 24% one time in 20, against 13% as they happened
+  ! the best 20% of trades bring 17591% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.41); below its 200-bar average it is -1.19
+  ! the edge comes only from bars high volatility (Sharpe 0.45); low volatility it is -0.67
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.16, against 0.05 before)
+  ! a published idea: expect a Sharpe near 0.01 out of sample and 0.01 after publication (McLean & Pontiff)
+
+fx003_brk96_follow  [Technical]  FAIL
+  rules: Enter when price ≥ max(period 96). Exit only at a 0.22% stop or a 0.44% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.290 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 15361.909  pass
+  class metric                                         0.000 vs   0.950  FAIL
+  random entries do worse                              1.000 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.000  haircut Sharpe -0.83
+  plan: 6093 bars (371 days at this data's rate, 95 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.29, degradation -1.01, P(OOS loss) 1.00, dominance none
+  at its position size on 100000 capital: Sharpe -1.03  CAR -0.2%  drawdown 3.4%  win rate 30%  orders 3646  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 100% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 38% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.08 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.76 out of sample and -0.43 after publication (McLean & Pontiff)
+
+fx004_bb20  [Technical]  FAIL
+  rules: Enter when price crosses below bbands_lower(period 20, stdDev 2). Exit when price crosses above bbands_middle(period 20, stdDev 2), at a 0.29% stop.
+  deflated Sharpe ratio                                0.004 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.444 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 810141.293  not enough data
+  class metric                                         0.781 vs   0.950  FAIL
+  random entries do worse                              0.015 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.731  haircut Sharpe 0.00
+  plan: 509438 bars (31027 days at this data's rate, 19 of warm-up), 24.5 MB stored per symbol, 32.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.44, degradation -1.03, P(OOS loss) 0.32, dominance none
+  at its position size on 100000 capital: Sharpe 0.14  CAR +0.0%  drawdown 0.7%  win rate 53%  orders 6110  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 22% one time in 20, against 13% as they happened
+  ! the best 20% of trades bring 2470% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.06); below its 200-bar average it is -2.58
+  ! the edge comes only from bars high volatility (Sharpe 0.90); low volatility it is -1.17
+  ! a published idea: expect a Sharpe near 0.10 out of sample and 0.06 after publication (McLean & Pontiff)
+
+fx004_z24_e15  [Technical]  FAIL
+  rules: Enter when zscore(period 24) crosses below -1.5. Exit when zscore(period 24) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.008 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.897 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 407009.980  not enough data
+  class metric                                         0.853 vs   0.950  FAIL
+  random entries do worse                              0.005 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.808  haircut Sharpe 0.00
+  plan: 278495 bars (16962 days at this data's rate, 23 of warm-up), 13.4 MB stored per symbol, 15.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.90, degradation -1.21, P(OOS loss) 0.36, dominance none
+  at its position size on 100000 capital: Sharpe 0.20  CAR +0.0%  drawdown 0.8%  win rate 54%  orders 6774  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! the best 20% of trades bring 1818% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.31); below its 200-bar average it is -2.76
+  ! the edge comes only from bars high volatility (Sharpe 0.97); low volatility it is -1.19
+  ! a published idea: expect a Sharpe near 0.15 out of sample and 0.08 after publication (McLean & Pontiff)
+
+fx004_z24_e20  [Technical]  FAIL
+  rules: Enter when zscore(period 24) crosses below -2. Exit when zscore(period 24) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.001 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.738 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 4447058.551  not enough data
+  class metric                                         0.664 vs   0.950  FAIL
+  random entries do worse                              0.025 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.604  haircut Sharpe -0.00
+  plan: 1719300 bars (104713 days at this data's rate, 23 of warm-up), 82.5 MB stored per symbol, 96.3 MB to backtest
+  CSCV over 21 configurations: PBO 0.74, degradation -0.96, P(OOS loss) 0.51, dominance none
+  at its position size on 100000 capital: Sharpe 0.06  CAR +0.0%  drawdown 0.9%  win rate 51%  orders 5000  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 51% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! small price noise flips the Sharpe ratio's sign
+  ! at twice the costs the average trade loses money
+  ! the best 20% of trades bring 5397% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.18); below its 200-bar average it is -2.73
+  ! the edge comes only from bars high volatility (Sharpe 0.83); low volatility it is -1.36
+  ! a published idea: expect a Sharpe near 0.04 out of sample and 0.03 after publication (McLean & Pontiff)
+
+fx004_z24_e25  [Technical]  FAIL
+  rules: Enter when zscore(period 24) crosses below -2.5. Exit when zscore(period 24) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.007 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.952 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 446874.568  not enough data
+  class metric                                         0.839 vs   0.950  FAIL
+  random entries do worse                              0.020 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.797  haircut Sharpe 0.00
+  plan: 313981 bars (19123 days at this data's rate, 23 of warm-up), 15.1 MB stored per symbol, 17.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.95, degradation -1.14, P(OOS loss) 0.35, dominance none
+  at its position size on 100000 capital: Sharpe 0.19  CAR +0.0%  drawdown 0.5%  win rate 51%  orders 3144  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 17% one time in 20, against 9% as they happened
+  ! the best 20% of trades bring 1381% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.52); below its 200-bar average it is -1.86
+  ! the edge comes only from bars high volatility (Sharpe 0.87); low volatility it is -1.11
+  ! a published idea: expect a Sharpe near 0.14 out of sample and 0.08 after publication (McLean & Pontiff)
+
+fx004_z48_e15  [Technical]  FAIL
+  rules: Enter when zscore(period 48) crosses below -1.5. Exit when zscore(period 48) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.484 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 44381840.338  not enough data
+  class metric                                         0.528 vs   0.950  FAIL
+  random entries do worse                              0.140 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.467  haircut Sharpe 0.00
+  plan: 64604583 bars (3934721 days at this data's rate, 47 of warm-up), 3101.0 MB stored per symbol, 3617.9 MB to backtest
+  CSCV over 21 configurations: PBO 0.48, degradation -0.81, P(OOS loss) 0.54, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.02  CAR -0.0%  drawdown 0.9%  win rate 46%  orders 4402  capacity 0.000e0
+  ! the in-sample best loses out of sample in 54% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! small price noise flips the Sharpe ratio's sign
+  ! reshuffled, the same trades draw down 26% one time in 20, against 16% as they happened
+  ! a published idea: expect a Sharpe near -0.01 out of sample and -0.01 after publication (McLean & Pontiff)
+
+fx004_z48_e20  [Technical]  FAIL
+  rules: Enter when zscore(period 48) crosses below -2. Exit when zscore(period 48) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.002 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.357 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1731971.251  not enough data
+  class metric                                         0.722 vs   0.950  FAIL
+  random entries do worse                              0.065 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.663  haircut Sharpe -0.00
+  plan: 886079 bars (53966 days at this data's rate, 47 of warm-up), 42.5 MB stored per symbol, 49.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.36, degradation -1.41, P(OOS loss) 0.34, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.09  CAR +0.0%  drawdown 0.7%  win rate 44%  orders 3172  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 21% one time in 20, against 13% as they happened
+  ! the best 20% of trades bring 2801% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.14); below its 200-bar average it is -2.04
+  ! the edge comes only from bars high volatility (Sharpe 0.73); low volatility it is -1.09
+  ! a published idea: expect a Sharpe near 0.07 out of sample and 0.04 after publication (McLean & Pontiff)
+
+fx004_z48_e25  [Technical]  FAIL
+  rules: Enter when zscore(period 48) crosses below -2.5. Exit when zscore(period 48) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.278 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1105149.476  not enough data
+  class metric                                         0.330 vs   0.950  FAIL
+  random entries do worse                              0.385 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.299  haircut Sharpe -0.00
+  plan: 6045 bars (368 days at this data's rate, 47 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 21 configurations: PBO 0.28, degradation -1.34, P(OOS loss) 0.50, dominance none
+  at its position size on 100000 capital: Sharpe -0.12  CAR -0.0%  drawdown 0.9%  win rate 40%  orders 1964  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 50% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.05 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.09 out of sample and -0.05 after publication (McLean & Pontiff)
+
+fx004_z96_e15  [Technical]  FAIL
+  rules: Enter when zscore(period 96) crosses below -1.5. Exit when zscore(period 96) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.385 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 352390.901  not enough data
+  class metric                                         0.195 vs   0.950  FAIL
+  random entries do worse                              0.455 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.175  haircut Sharpe -0.00
+  plan: 6093 bars (371 days at this data's rate, 95 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 21 configurations: PBO 0.38, degradation -1.04, P(OOS loss) 0.79, dominance none
+  at its position size on 100000 capital: Sharpe -0.22  CAR -0.0%  drawdown 1.2%  win rate 37%  orders 2816  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 79% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 31% one time in 20, against 21% as they happened
+  ! trails holding on the Martin ratio (-0.08 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.16 out of sample and -0.09 after publication (McLean & Pontiff)
+
+fx004_z96_e20  [Technical]  FAIL
+  rules: Enter when zscore(period 96) crosses below -2. Exit when zscore(period 96) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.001 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.119 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 57441327.182  not enough data
+  class metric                                         0.580 vs   0.950  FAIL
+  random entries do worse                              0.175 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.529  haircut Sharpe -0.00
+  plan: 7476178 bars (455334 days at this data's rate, 95 of warm-up), 358.9 MB stored per symbol, 418.7 MB to backtest
+  CSCV over 21 configurations: PBO 0.12, degradation -0.83, P(OOS loss) 0.28, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.01  CAR +0.0%  drawdown 0.9%  win rate 34%  orders 2168  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! small price noise flips the Sharpe ratio's sign
+  ! at twice the costs the average trade loses money
+  ! the best 20% of trades bring 15835% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 4.45); below its 200-bar average it is -1.65
+  ! the edge comes only from bars high volatility (Sharpe 0.30); low volatility it is -0.55
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.20, against 0.05 before)
+  ! a published idea: expect a Sharpe near 0.01 out of sample and 0.01 after publication (McLean & Pontiff)
+
+fx004_z96_e25  [Technical]  FAIL
+  rules: Enter when zscore(period 96) crosses below -2.5. Exit when zscore(period 96) > 0, at a 0.29% stop.
+  deflated Sharpe ratio                                0.003 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.468 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1030323.068  not enough data
+  class metric                                         0.755 vs   0.950  FAIL
+  random entries do worse                              0.095 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.708  haircut Sharpe 0.00
+  plan: 642138 bars (39109 days at this data's rate, 95 of warm-up), 30.8 MB stored per symbol, 36.0 MB to backtest
+  CSCV over 21 configurations: PBO 0.47, degradation -0.99, P(OOS loss) 0.30, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.12  CAR +0.0%  drawdown 0.5%  win rate 33%  orders 1310  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! reshuffled, the same trades draw down 16% one time in 20, against 9% as they happened
+  ! the best 20% of trades bring 1494% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.07); below its 200-bar average it is -0.81
+  ! the edge comes only from bars high volatility (Sharpe 0.26); low volatility it is -0.14
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.18, against 0.18 before)
+  ! a published idea: expect a Sharpe near 0.09 out of sample and 0.05 after publication (McLean & Pontiff)
+
+fx005_dow_fri_long  [Seasonal]  FAIL
+  rules: Enter when day_of_week ≥ 4 and day_of_week ≤ 4. Exit when day_of_week > 4 or day_of_week < 4.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 71924.081  pass
+  class metric                                         0.968 vs   0.050  FAIL
+  random entries do worse                              0.980 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.019  haircut Sharpe -0.06
+  plan: 59971 bars (3653 days at this data's rate, 0 of warm-up), 2.9 MB stored per symbol, 3.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.00, degradation -0.97, P(OOS loss) 0.99, dominance 1st order
+  at its position size on 100000 capital: Sharpe -0.47  CAR -0.1%  drawdown 2.5%  win rate 49%  orders 1960  capacity 0.000e0
+  ! the in-sample best loses out of sample in 99% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! 12% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.35 out of sample and -0.20 after publication (McLean & Pontiff)
+
+fx005_dow_mon_long  [Seasonal]  FAIL
+  rules: Enter when day_of_week ≥ 0 and day_of_week ≤ 0. Exit when day_of_week > 0 or day_of_week < 0.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 891544.471  not enough data
+  class metric                                         0.324 vs   0.050  FAIL
+  random entries do worse                              0.485 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.278  haircut Sharpe -0.00
+  plan: 59971 bars (3653 days at this data's rate, 0 of warm-up), 2.9 MB stored per symbol, 3.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.00, degradation -0.97, P(OOS loss) 0.71, dominance 1st order
+  at its position size on 100000 capital: Sharpe -0.14  CAR -0.0%  drawdown 1.3%  win rate 50%  orders 1962  capacity 0.000e0
+  ! the in-sample best loses out of sample in 71% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! a published idea: expect a Sharpe near -0.10 out of sample and -0.06 after publication (McLean & Pontiff)
+
+fx005_dow_thu_long  [Seasonal]  FAIL
+  rules: Enter when day_of_week ≥ 3 and day_of_week ≤ 3. Exit when day_of_week > 3 or day_of_week < 3.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 6286207.539  not enough data
+  class metric                                         0.324 vs   0.050  FAIL
+  random entries do worse                              0.310 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.412  haircut Sharpe 0.00
+  plan: 59971 bars (3653 days at this data's rate, 0 of warm-up), 2.9 MB stored per symbol, 3.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.00, degradation -0.98, P(OOS loss) 0.68, dominance 1st order
+  at its position size on 100000 capital: Sharpe -0.05  CAR -0.0%  drawdown 0.6%  win rate 49%  orders 1962  capacity 0.000e0
+  ! the in-sample best loses out of sample in 68% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 28% one time in 20, against 12% as they happened
+  ! trails holding on the Martin ratio (-0.05 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.04 out of sample and -0.02 after publication (McLean & Pontiff)
+
+fx005_dow_tue_long  [Seasonal]  FAIL
+  rules: Enter when day_of_week ≥ 1 and day_of_week ≤ 1. Exit when day_of_week > 1 or day_of_week < 1.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 3712821.304  not enough data
+  class metric                                         0.500 vs   0.050  FAIL
+  random entries do worse                              0.360 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.387  haircut Sharpe 0.00
+  plan: 59971 bars (3653 days at this data's rate, 0 of warm-up), 2.9 MB stored per symbol, 3.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.00, degradation -0.98, P(OOS loss) 0.62, dominance 1st order
+  at its position size on 100000 capital: Sharpe -0.07  CAR -0.0%  drawdown 1.0%  win rate 49%  orders 1964  capacity 0.000e0
+  ! the in-sample best loses out of sample in 62% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! a published idea: expect a Sharpe near -0.05 out of sample and -0.03 after publication (McLean & Pontiff)
+
+fx005_dow_wed_long  [Seasonal]  FAIL
+  rules: Enter when day_of_week ≥ 2 and day_of_week ≤ 2. Exit when day_of_week > 2 or day_of_week < 2.
+  deflated Sharpe ratio                                0.001 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 13431992.799  not enough data
+  class metric                                         0.676 vs   0.050  FAIL
+  random entries do worse                              0.180 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.560  haircut Sharpe -0.00
+  plan: 59971 bars (3653 days at this data's rate, 0 of warm-up), 2.9 MB stored per symbol, 3.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.00, degradation -0.98, P(OOS loss) 0.42, dominance 1st order
+  at its position size on 100000 capital: Sharpe 0.03  CAR +0.0%  drawdown 0.6%  win rate 49%  orders 1963  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! neighbouring parameters keep only -1325% of the Sharpe ratio
+  ! walk-forward keeps under half of the in-sample return
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 24% one time in 20, against 11% as they happened
+  ! the best 20% of trades bring 6548% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.27); below its 200-bar average it is -3.25
+  ! the edge comes only from bars high volatility (Sharpe 0.06); low volatility it is -0.01
+  ! a published idea: expect a Sharpe near 0.03 out of sample and 0.01 after publication (McLean & Pontiff)
+
+fx006_dbrk20  [Technical]  FAIL
+  rules: Enter when price ≥ max(period 480). Exit only at a 2.415% stop or a 2.415% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.508 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1655034.539  not enough data
+  class metric                                         0.439 vs   0.950  FAIL
+  random entries do worse                              0.545 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.333  haircut Sharpe 0.00
+  plan: 31214 bars (1901 days at this data's rate, 479 of warm-up), 1.5 MB stored per symbol, 1.7 MB to backtest
+  CSCV over 13 configurations: PBO 0.51, degradation -0.91, P(OOS loss) 0.74, dominance none
+  at its position size on 100000 capital: Sharpe -0.10  CAR -0.0%  drawdown 1.1%  win rate 48%  orders 223  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 74% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 38% one time in 20, against 18% as they happened
+  ! trails holding on the Martin ratio (-0.07 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.07 out of sample and -0.04 after publication (McLean & Pontiff)
+
+fx006_dmom120  [Technical]  FAIL
+  rules: Enter when momp(period 120) crosses above 1.208. Exit only at a 2.415% stop or a 2.415% target.
+  deflated Sharpe ratio                                0.001 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.159 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 3527787.564  not enough data
+  class metric                                         0.731 vs   0.950  FAIL
+  random entries do worse                              0.110 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.616  haircut Sharpe -0.00
+  plan: 810374 bars (49356 days at this data's rate, 120 of warm-up), 38.9 MB stored per symbol, 45.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.16, degradation -1.02, P(OOS loss) 0.26, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.06  CAR +0.0%  drawdown 1.4%  win rate 52%  orders 311  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! reshuffled, the same trades draw down 38% one time in 20, against 25% as they happened
+  ! the best 20% of trades bring 852% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 5.74); below its 200-bar average it is -6.93
+  ! a published idea: expect a Sharpe near 0.05 out of sample and 0.03 after publication (McLean & Pontiff)
+
+fx006_ema120_480  [Technical]  FAIL
+  rules: Enter when ema(period 120) crosses above ema(period 480). Exit when ema(period 120) crosses below ema(period 480).
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.651 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 97876.022  pass
+  class metric                                         0.082 vs   0.950  FAIL
+  random entries do worse                              0.985 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.038  haircut Sharpe -0.01
+  plan: 21031 bars (1281 days at this data's rate, 479 of warm-up), 1.0 MB stored per symbol, 1.3 MB to backtest
+  CSCV over 17 configurations: PBO 0.65, degradation -0.87, P(OOS loss) 0.96, dominance none
+  at its position size on 100000 capital: Sharpe -0.41  CAR -0.1%  drawdown 2.8%  win rate 23%  orders 332  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 96% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 31% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.30 out of sample and -0.17 after publication (McLean & Pontiff)
+
+fx007_v2_atrgate  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5 and natr(period 14) ≥ 0.12 and zscore(period 168) ≥ -3.2. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.007 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.381 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 471184.525  not enough data
+  class metric                                         0.836 vs   0.950  FAIL
+  random entries do worse                              0.085 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.790  haircut Sharpe 0.00
+  plan: 320015 bars (19490 days at this data's rate, 167 of warm-up), 15.4 MB stored per symbol, 20.5 MB to backtest
+  CSCV over 37 configurations: PBO 0.38, degradation -0.75, P(OOS loss) 0.21, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.18  CAR +0.0%  drawdown 0.8%  win rate 42%  orders 680  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! the best 20% of trades bring 668% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 1.67); below its 200-bar average it is -0.20
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.11, against 0.24 before)
+  ! a published idea: expect a Sharpe near 0.14 out of sample and 0.08 after publication (McLean & Pontiff)
+
+fx007_wz168_e20_sl25  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2. Exit when zscore(period 168) > -0.1, at a 0.37% stop.
+  deflated Sharpe ratio                                0.014 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.770 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 253296.825  not enough data
+  class metric                                         0.911 vs   0.950  FAIL
+  random entries do worse                              0.030 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.865  haircut Sharpe 0.00
+  plan: 170180 bars (10365 days at this data's rate, 167 of warm-up), 8.2 MB stored per symbol, 9.5 MB to backtest
+  CSCV over 21 configurations: PBO 0.77, degradation -0.92, P(OOS loss) 0.29, dominance none
+  at its position size on 100000 capital: Sharpe 0.25  CAR +0.1%  drawdown 0.7%  win rate 36%  orders 1402  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! the best 20% of trades bring 751% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 2.55); below its 200-bar average it is -0.30
+  ! the edge comes only from bars high volatility (Sharpe 0.52); low volatility it is -0.25
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.22, against 0.33 before)
+  ! a published idea: expect a Sharpe near 0.19 out of sample and 0.11 after publication (McLean & Pontiff)
+
+fx007_wz168_e20_sl35  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.007 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.861 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 460232.150  not enough data
+  class metric                                         0.848 vs   0.950  FAIL
+  random entries do worse                              0.070 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.793  haircut Sharpe 0.00
+  plan: 292091 bars (17790 days at this data's rate, 167 of warm-up), 14.0 MB stored per symbol, 16.4 MB to backtest
+  CSCV over 21 configurations: PBO 0.86, degradation -0.84, P(OOS loss) 0.30, dominance none
+  at its position size on 100000 capital: Sharpe 0.18  CAR +0.0%  drawdown 0.7%  win rate 44%  orders 1242  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! reshuffled, the same trades draw down 20% one time in 20, against 13% as they happened
+  ! the best 20% of trades bring 891% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 2.61); below its 200-bar average it is -0.41
+  ! the edge comes only from bars high volatility (Sharpe 0.46); low volatility it is -0.34
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.32, against 0.28 before)
+  ! a published idea: expect a Sharpe near 0.14 out of sample and 0.08 after publication (McLean & Pontiff)
+
+fx007_wz168_e20_sl50  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2. Exit when zscore(period 168) > -0.1, at a 0.74% stop.
+  deflated Sharpe ratio                                0.003 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.754 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1051404.823  not enough data
+  class metric                                         0.770 vs   0.950  FAIL
+  random entries do worse                              0.135 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.706  haircut Sharpe 0.00
+  plan: 564698 bars (34393 days at this data's rate, 167 of warm-up), 27.1 MB stored per symbol, 31.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.75, degradation -0.84, P(OOS loss) 0.33, dominance none
+  at its position size on 100000 capital: Sharpe 0.12  CAR +0.0%  drawdown 0.8%  win rate 54%  orders 1070  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 23% one time in 20, against 15% as they happened
+  ! the best 20% of trades bring 1113% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 2.63); below its 200-bar average it is -0.49
+  ! the edge comes only from bars high volatility (Sharpe 0.29); low volatility it is -0.20
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.35, against 0.20 before)
+  ! a published idea: expect a Sharpe near 0.09 out of sample and 0.05 after publication (McLean & Pontiff)
+
+fx007_wz168_e25_sl25  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5. Exit when zscore(period 168) > -0.1, at a 0.37% stop.
+  deflated Sharpe ratio                                0.002 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.627 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 3040247.998  not enough data
+  class metric                                         0.677 vs   0.950  FAIL
+  random entries do worse                              0.240 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.625  haircut Sharpe -0.00
+  plan: 1448359 bars (88212 days at this data's rate, 167 of warm-up), 69.5 MB stored per symbol, 81.1 MB to backtest
+  CSCV over 21 configurations: PBO 0.63, degradation -1.04, P(OOS loss) 0.42, dominance none
+  at its position size on 100000 capital: Sharpe 0.07  CAR +0.0%  drawdown 0.9%  win rate 34%  orders 896  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! the best 20% of trades bring 2045% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 1.69); below its 200-bar average it is -0.32
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.39, against 0.16 before)
+  ! a published idea: expect a Sharpe near 0.05 out of sample and 0.03 after publication (McLean & Pontiff)
+
+fx007_wz168_e25_sl35  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.003 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.488 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1111232.024  not enough data
+  class metric                                         0.755 vs   0.950  FAIL
+  random entries do worse                              0.190 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.701  haircut Sharpe 0.00
+  plan: 644038 bars (39225 days at this data's rate, 167 of warm-up), 30.9 MB stored per symbol, 36.1 MB to backtest
+  CSCV over 21 configurations: PBO 0.49, degradation -1.08, P(OOS loss) 0.31, dominance none
+  at its position size on 100000 capital: Sharpe 0.12  CAR +0.0%  drawdown 0.9%  win rate 42%  orders 826  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! the best 20% of trades bring 1125% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 1.81); below its 200-bar average it is -0.30
+  ! the edge comes only from bars high volatility (Sharpe 0.19); low volatility it is -0.01
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.55, against 0.24 before)
+  ! a published idea: expect a Sharpe near 0.09 out of sample and 0.05 after publication (McLean & Pontiff)
+
+fx007_wz168_e25_sl50  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5. Exit when zscore(period 168) > -0.1, at a 0.74% stop.
+  deflated Sharpe ratio                                0.003 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.444 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1050462.024  not enough data
+  class metric                                         0.757 vs   0.950  FAIL
+  random entries do worse                              0.150 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.706  haircut Sharpe 0.00
+  plan: 631671 bars (38472 days at this data's rate, 167 of warm-up), 30.3 MB stored per symbol, 35.4 MB to backtest
+  CSCV over 21 configurations: PBO 0.44, degradation -0.96, P(OOS loss) 0.24, dominance none
+  at its position size on 100000 capital: Sharpe 0.12  CAR +0.0%  drawdown 0.7%  win rate 53%  orders 720  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! reshuffled, the same trades draw down 20% one time in 20, against 12% as they happened
+  ! the best 20% of trades bring 927% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 1.86); below its 200-bar average it is -0.29
+  ! the edge comes only from bars high volatility (Sharpe 0.20); low volatility it is -0.01
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.07, against 0.16 before)
+  ! a published idea: expect a Sharpe near 0.09 out of sample and 0.05 after publication (McLean & Pontiff)
+
+fx007_wz168_e30_sl25  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -3. Exit when zscore(period 168) > -0.1, at a 0.37% stop.
+  deflated Sharpe ratio                                0.026 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.266 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 169369.610  not enough data
+  class metric                                         0.946 vs   0.950  FAIL
+  random entries do worse                              0.015 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.911  haircut Sharpe 0.00
+  plan: 119737 bars (7293 days at this data's rate, 167 of warm-up), 5.7 MB stored per symbol, 6.7 MB to backtest
+  CSCV over 21 configurations: PBO 0.27, degradation -0.61, P(OOS loss) 0.09, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.31  CAR +0.0%  drawdown 0.6%  win rate 36%  orders 458  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the best 20% of trades bring 372% of the return: a few lucky trades are not an edge
+  ! a published idea: expect a Sharpe near 0.23 out of sample and 0.13 after publication (McLean & Pontiff)
+
+fx007_wz168_e30_sl35  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -3. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.009 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.762 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 381794.852  not enough data
+  class metric                                         0.861 vs   0.950  FAIL
+  random entries do worse                              0.130 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.815  haircut Sharpe 0.00
+  plan: 260110 bars (15842 days at this data's rate, 167 of warm-up), 12.5 MB stored per symbol, 14.6 MB to backtest
+  CSCV over 21 configurations: PBO 0.76, degradation -0.98, P(OOS loss) 0.34, dominance none
+  at its position size on 100000 capital: Sharpe 0.20  CAR +0.0%  drawdown 0.5%  win rate 43%  orders 416  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the best 20% of trades bring 486% of the return: a few lucky trades are not an edge
+  ! a published idea: expect a Sharpe near 0.15 out of sample and 0.09 after publication (McLean & Pontiff)
+
+fx007_wz168_e30_sl50  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -3. Exit when zscore(period 168) > -0.1, at a 0.74% stop.
+  deflated Sharpe ratio                                0.002 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.655 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1925281.822  not enough data
+  class metric                                         0.707 vs   0.950  FAIL
+  random entries do worse                              0.195 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.655  haircut Sharpe -0.00
+  plan: 1033884 bars (62968 days at this data's rate, 167 of warm-up), 49.6 MB stored per symbol, 57.9 MB to backtest
+  CSCV over 21 configurations: PBO 0.65, degradation -0.95, P(OOS loss) 0.42, dominance none
+  at its position size on 100000 capital: Sharpe 0.09  CAR +0.0%  drawdown 0.6%  win rate 53%  orders 390  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! the best 20% of trades bring 918% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 1.20); below its 200-bar average it is -0.13
+  ! the edge comes only from bars high volatility (Sharpe 0.15); low volatility it is -0.01
+  ! a published idea: expect a Sharpe near 0.07 out of sample and 0.04 after publication (McLean & Pontiff)
+
+fx008_rsi14_dip  [Technical]  FAIL
+  rules: Enter when rsi(period 14) crosses below 30. Exit when rsi(period 14) crosses above 50, at a 0.37% stop.
+  deflated Sharpe ratio                                0.002 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.694 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1594532.524  not enough data
+  class metric                                         0.717 vs   0.950  FAIL
+  random entries do worse                              0.110 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.670  haircut Sharpe -0.00
+  plan: 932207 bars (56776 days at this data's rate, 14 of warm-up), 44.7 MB stored per symbol, 52.2 MB to backtest
+  CSCV over 21 configurations: PBO 0.69, degradation -0.95, P(OOS loss) 0.49, dominance none
+  at its position size on 100000 capital: Sharpe 0.10  CAR +0.0%  drawdown 0.7%  win rate 53%  orders 2430  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! small price noise flips the Sharpe ratio's sign
+  ! at twice the costs the average trade loses money
+  ! reshuffled, the same trades draw down 19% one time in 20, against 13% as they happened
+  ! the best 20% of trades bring 2168% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.29); below its 200-bar average it is -1.38
+  ! the edge comes only from bars high volatility (Sharpe 0.64); low volatility it is -1.00
+  ! a published idea: expect a Sharpe near 0.07 out of sample and 0.04 after publication (McLean & Pontiff)
+
+fx008_rsi50_stoch_cross  [Technical]  FAIL
+  rules: Enter when rsi(period 14) > 50 and sto_k(dPeriod 3, kPeriod 3, period 14) crosses above 20. Exit only at a 0.22% stop or a 0.22% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.520 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 1222936.059  not enough data
+  class metric                                         0.329 vs   0.950  FAIL
+  random entries do worse                              0.325 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.308  haircut Sharpe -0.00
+  plan: 6015 bars (366 days at this data's rate, 17 of warm-up), 0.3 MB stored per symbol, 0.4 MB to backtest
+  CSCV over 25 configurations: PBO 0.52, degradation -0.98, P(OOS loss) 0.83, dominance none
+  at its position size on 100000 capital: Sharpe -0.12  CAR -0.0%  drawdown 0.5%  win rate 50%  orders 1568  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 83% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.05 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.09 out of sample and -0.05 after publication (McLean & Pontiff)
+
+fx012_thursday  [Seasonal]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5 and day_of_week ≥ 3 and day_of_week ≤ 3. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.266 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 530289.405  not enough data
+  class metric                                         0.952 vs   0.050  FAIL
+  random entries do worse                              0.745 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.223  haircut Sharpe -0.00
+  plan: 63345 bars (3858 days at this data's rate, 167 of warm-up), 3.0 MB stored per symbol, 4.1 MB to backtest
+  CSCV over 29 configurations: PBO 0.27, degradation -0.90, P(OOS loss) 0.73, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.18  CAR -0.0%  drawdown 0.5%  win rate 38%  orders 200  capacity 0.000e0
+  ! the in-sample best loses out of sample in 73% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! trails holding on the Martin ratio (-0.06 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.13 out of sample and -0.07 after publication (McLean & Pontiff)
+
+fx012_trend_sma1000  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5 and price > sma(period 1000). Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.690 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 908269.210  not enough data
+  class metric                                         0.292 vs   0.950  FAIL
+  random entries do worse                              0.680 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.280  haircut Sharpe -0.00
+  plan: 43644 bars (2658 days at this data's rate, 999 of warm-up), 2.1 MB stored per symbol, 2.8 MB to backtest
+  CSCV over 23 configurations: PBO 0.69, degradation -0.97, P(OOS loss) 0.76, dominance none
+  at its position size on 100000 capital: Sharpe -0.13  CAR -0.0%  drawdown 0.3%  win rate 40%  orders 160  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 76% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 11% one time in 20, against 6% as they happened
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.71, against 0.01 before)
+  ! trails holding on the Martin ratio (-0.07 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.10 out of sample and -0.06 after publication (McLean & Pontiff)
+
+fx030_tsmom21d  [Technical]  FAIL
+  rules: Enter when momp(period 504) > 0. Exit when momp(period 504) < 0.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.417 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 68556.213  pass
+  class metric                                         0.024 vs   0.950  FAIL
+  random entries do worse                              0.995 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.017  haircut Sharpe -0.08
+  plan: 6502 bars (396 days at this data's rate, 504 of warm-up), 0.3 MB stored per symbol, 0.4 MB to backtest
+  CSCV over 17 configurations: PBO 0.42, degradation -0.98, P(OOS loss) 0.97, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.49  CAR -0.2%  drawdown 3.1%  win rate 28%  orders 2335  capacity 0.000e0
+  ! the in-sample best loses out of sample in 97% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 42% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.36 out of sample and -0.20 after publication (McLean & Pontiff)
+
+fx037_tue_1000_long  [Astrological]  FAIL
+  rules: Enter when day_of_week ≥ 1 and day_of_week ≤ 1 and cycle_phase(epoch "2007-01-01T07:00Z", periodDays 1) < 0.04. Exit when cycle_phase(epoch "2007-01-01T07:00Z", periodDays 1) > 0.02.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.278 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 547695.508  not enough data
+  class metric                                         0.180 vs   0.050  FAIL
+  random entries do worse                              0.080 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.227  haircut Sharpe -0.00
+  plan: 48598 bars (2960 days at this data's rate, 0 of warm-up), 2.3 MB stored per symbol, 3.1 MB to backtest
+  CSCV over 17 configurations: PBO 0.28, degradation -1.11, P(OOS loss) 0.87, dominance none
+  at its position size on 100000 capital: Sharpe -0.17  CAR -0.0%  drawdown 0.3%  win rate 47%  orders 1820  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 87% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! reshuffled, the same trades draw down 9% one time in 20, against 5% as they happened
+  ! trails holding on the Martin ratio (-0.06 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.13 out of sample and -0.07 after publication (McLean & Pontiff)
+
+fx045_dbreak_2r  [Technical]  FAIL
+  rules: Enter when price ≥ max(period 24). Exit only at a 0.37% stop or a 0.74% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.044 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 52315.491  pass
+  class metric                                         0.012 vs   0.950  FAIL
+  random entries do worse                              0.970 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.008  haircut Sharpe -0.17
+  plan: 6021 bars (367 days at this data's rate, 23 of warm-up), 0.3 MB stored per symbol, 0.3 MB to backtest
+  CSCV over 13 configurations: PBO 0.04, degradation -0.92, P(OOS loss) 0.83, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.56  CAR -0.2%  drawdown 3.9%  win rate 32%  orders 4379  capacity 0.000e0
+  ! the in-sample best loses out of sample in 83% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 46% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+  ! a published idea: expect a Sharpe near -0.41 out of sample and -0.23 after publication (McLean & Pontiff)
+
+mean_reversion_rsi  [Technical]  FAIL
+  rules: Enter when rsi(period 14) crosses below 30. Exit when rsi(period 14) crosses above 50, at a 3% stop or a 6% target.
+  deflated Sharpe ratio                                0.009 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.187 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 362989.984  not enough data
+  class metric                                         0.860 vs   0.950  FAIL
+  random entries do worse                              0.060 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.821  haircut Sharpe 0.00
+  plan: 264264 bars (16095 days at this data's rate, 14 of warm-up), 12.7 MB stored per symbol, 14.8 MB to backtest
+  CSCV over 25 configurations: PBO 0.19, degradation -0.95, P(OOS loss) 0.03, dominance 2nd order
+  at its position size on 100000 capital: Sharpe 0.21  CAR +0.0%  drawdown 0.6%  win rate 64%  orders 1746  capacity 0.000e0
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! reshuffled, the same trades draw down 20% one time in 20, against 12% as they happened
+  ! the best 20% of trades bring 624% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.41); below its 200-bar average it is -1.15
+  ! the edge comes only from bars high volatility (Sharpe 0.60); low volatility it is -0.66
+
+ema_crossover  [Technical]  FAIL
+  rules: Enter when ema(period 9) crosses above ema(period 21). Exit when ema(period 9) crosses below ema(period 21), at a 4% stop or a 8% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.222 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 23879.540  pass
+  class metric                                         0.000 vs   0.950  FAIL
+  random entries do worse                              1.000 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.000  haircut Sharpe -0.57
+  plan: 6018 bars (367 days at this data's rate, 20 of warm-up), 0.3 MB stored per symbol, 0.4 MB to backtest
+  CSCV over 25 configurations: PBO 0.22, degradation -0.94, P(OOS loss) 1.00, dominance 2nd order
+  at its position size on 100000 capital: Sharpe -0.83  CAR -0.3%  drawdown 5.6%  win rate 27%  orders 5095  capacity 0.000e0
+  ! the in-sample best loses out of sample in 100% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 95% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.11 against -0.04), which counts every drawdown, not only the worst
+
+bbands_breakout  [Technical]  FAIL
+  rules: Enter when price crosses above bbands_upper(period 20, stdDev 2). Exit when price crosses below bbands_middle(period 20, stdDev 2), at a 3% stop or a 10% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.480 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 32491.594  pass
+  class metric                                         0.001 vs   0.950  FAIL
+  random entries do worse                              0.990 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.001  haircut Sharpe -0.41
+  plan: 6017 bars (366 days at this data's rate, 19 of warm-up), 0.3 MB stored per symbol, 0.4 MB to backtest
+  CSCV over 25 configurations: PBO 0.48, degradation -1.12, P(OOS loss) 1.00, dominance none
+  at its position size on 100000 capital: Sharpe -0.71  CAR -0.2%  drawdown 2.9%  win rate 35%  orders 4791  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! the in-sample best loses out of sample in 100% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! 60% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.10 against -0.04), which counts every drawdown, not only the worst
+
+macd_momentum  [Technical]  FAIL
+  rules: Enter when macd_histogram(fast 12, signal 9, slow 26) crosses above 0 and ema(period 50) < price. Exit when macd_histogram(fast 12, signal 9, slow 26) crosses below 0, at a 3% stop or a 8% target.
+  deflated Sharpe ratio                                0.000 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.000 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 27785.729  pass
+  class metric                                         0.000 vs   0.950  FAIL
+  random entries do worse                              0.990 vs   0.050  FAIL
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.000  haircut Sharpe -0.48
+  plan: 6047 bars (368 days at this data's rate, 49 of warm-up), 0.3 MB stored per symbol, 0.4 MB to backtest
+  CSCV over 45 configurations: PBO 0.00, degradation -0.98, P(OOS loss) 0.65, dominance 1st order
+  at its position size on 100000 capital: Sharpe -0.76  CAR -0.2%  drawdown 3.3%  win rate 32%  orders 4954  capacity 0.000e0
+  ! the in-sample best loses out of sample in 65% of splits
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! walk-forward keeps under half of the in-sample return
+  ! 45% of the trades resampled with replacement lose more than half
+  ! trails holding on the Martin ratio (-0.09 against -0.04), which counts every drawdown, not only the worst
+
+vwap_reversion  [Technical]  FAIL
+  rules: Enter when price < vwap and rsi(period 14) < 40. Exit when price ≥ vwap, at a 2% stop or a 4% target.
+  deflated Sharpe ratio                                0.028 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.893 vs   0.500  FAIL
+  years of data ≥ MinBTL for the trials               18.962 vs   4.705  pass
+  observations ≥ MinTRL                            113719.000 vs 163716.974  not enough data
+  class metric                                         0.931 vs   0.950  FAIL
+  random entries do worse                              0.005 vs   0.050  pass
+  trials 48 (38.0 independent)  MinBTL 4.7 of 19.0 years  PSR 0.915  haircut Sharpe 0.00
+  plan: 140553 bars (8560 days at this data's rate, 14 of warm-up), 6.7 MB stored per symbol, 9.0 MB to backtest
+  CSCV over 17 configurations: PBO 0.89, degradation -1.00, P(OOS loss) 0.24, dominance none
+  at its position size on 100000 capital: Sharpe 0.31  CAR +0.0%  drawdown 0.4%  win rate 58%  orders 16692  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! the edge vanishes when signals are a bar late: check for look-ahead
+  ! at twice the costs the average trade loses money
+  ! the best 20% of trades bring 1362% of the return: a few lucky trades are not an edge
+  ! the edge comes only from bars above its 200-bar average (Sharpe 3.58); below its 200-bar average it is -1.29
+  ! the edge comes only from bars high volatility (Sharpe 0.99); low volatility it is -1.17
+  ! the last 22744 bars, held out, show no edge (Sharpe -0.31, against 0.43 before)
+
+exit=0 seconds=235

@@ -1,0 +1,12 @@
+{
+ "level": "config summaries only (no monthly/trade series stored)",
+ "n_configs": 1000000,
+ "t_max": 11.205729205376812,
+ "t_diff_max": 12.18400866818237,
+ "t_diff_median": 0.062222748040840145,
+ "share_meanR_pos": 0.118832,
+ "share_both_halves_pos": 0.056742,
+ "n_t_gt_5_33": 634,
+ "n_tdiff_gt_5_33": 2090,
+ "bar": "5.33 (NO_CANDIDATE.json)"
+}

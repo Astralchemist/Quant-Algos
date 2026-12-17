@@ -1,0 +1,51 @@
+pair EURUSD 12s
+pair GBPUSD 13s
+pair USDJPY 13s
+pair USDCHF 14s
+pair AUDUSD 15s
+pair NZDUSD 16s
+pair EURGBP 17s
+pair EURJPY 18s
+pair GBPJPY 19s
+pair AUDJPY 20s
+pair EURCHF 21s
+pair AUDNZD 22s
+pair GBPAUD 23s
+pair NZDCAD 24s
+pair EURNZD 25s
+pair GBPCHF 26s
+pair GBPCAD 27s
+pair EURCAD 28s
+pair AUDCAD 28s
+repro {'disc_edge_cost': 0.0, 'chk_edge_cost': 0.0, 'disc_t': 0.0, 'per_year': 0.0, 'null_edge_cost_note': 'null uses a different RNG draw order here (new cells interleaved) - not compared', 'n_cells_matched': 306, 'n_cells_stored': 306}
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/mega_common/edge_dump.py", line 140, in <module>
+    f"'{sel.signal}': net > 0 only below ~{float(np.nanmax(V[V.signal == sel.signal].net_cu_cost_x0)):.2f}x worst-case cost",
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/failed-edges/.venv/lib/python3.14/site-packages/pandas/core/generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'net_cu_cost_x0'
+[heavy.py] slots=1 rc=1 wall=49.1s cmd=~/failed-edges/.venv/bin/python edge_dump.py
+pair EURUSD 12s
+pair GBPUSD 13s
+pair USDJPY 14s
+pair USDCHF 14s
+pair AUDUSD 15s
+pair NZDUSD 16s
+pair EURGBP 17s
+pair EURJPY 18s
+pair GBPJPY 19s
+pair AUDJPY 20s
+pair EURCHF 21s
+pair AUDNZD 22s
+pair GBPAUD 22s
+pair NZDCAD 23s
+pair EURNZD 24s
+pair GBPCHF 25s
+pair GBPCAD 26s
+pair EURCAD 27s
+pair AUDCAD 27s
+repro {'disc_edge_cost': 0.0, 'chk_edge_cost': 0.0, 'disc_t': 0.0, 'per_year': 0.0, 'null_edge_cost_note': 'null uses a different RNG draw order here (new cells interleaved) - not compared', 'n_cells_matched': 306, 'n_cells_stored': 306}
+done 44.10841155052185
+[heavy.py] slots=1 rc=0 wall=47.1s cmd=env SURR=1 ~/failed-edges/.venv/bin/python edge_dump.py

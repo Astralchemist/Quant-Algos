@@ -1,0 +1,95 @@
+{
+ "net": {
+  "label": "maker on every trade, 300 s markout, 24h seen data",
+  "risk_pct_per_trade": 0.0001,
+  "notes": [
+   "24 h of data: Sharpe/PSR/DSR/PBO from monthly returns are not meaningful (1 month); see variants.csv t-stats"
+  ],
+  "n_trades": 22605,
+  "period_start": "2026-11-05",
+  "period_end": "2026-11-06",
+  "years": 0.0027382937617518445,
+  "exposure_pct": 91.51642095030897,
+  "avg_holding_hours": 0.08333333333333333,
+  "turnover_trades_per_year": 8255140.597310596,
+  "win_rate_pct": 53.48374253483743,
+  "avg_win_R": 4.8562861869313485,
+  "avg_loss_R": -5.571231573941987,
+  "payoff_ratio": 0.8716719315070992,
+  "expectancy_R": 0.0057951780579517005,
+  "expectancy_pct_equity": 5.7951780579517007e-05,
+  "profit_factor": 1.0022362008483907,
+  "sum_R": 130.99999999999818,
+  "total_return_pct": 0.21110837742162047,
+  "cagr_pct": 116.00599727960059,
+  "max_dd_R": -5371.0,
+  "max_dd_pct": -15.259999999999996,
+  "max_dd_duration_days": 1.0,
+  "ulcer_index_pct": 10.790449480906712,
+  "time_under_water_pct": 50.0,
+  "daily_var95_pct": 13.6685,
+  "daily_cvar95_pct": 15.259999999999998,
+  "worst_day_pct": -15.259999999999998,
+  "omega0_daily": 1.0858453473132357,
+  "tail_ratio_daily": null,
+  "skew_trade_R": 0.9367399524026047,
+  "excess_kurtosis_trade_R": 18.270536415893325,
+  "skew_monthly": null,
+  "excess_kurtosis_monthly": null,
+  "n_months": 1,
+  "ann_vol_pct_from_monthly": null,
+  "sharpe_ann_monthly": null,
+  "sortino_ann_monthly": null,
+  "calmar": 7.601965745714327,
+  "worst_month_pct": 1.3099999999999752,
+  "pct_positive_months": 100.0,
+  "pct_positive_years": 100.0,
+  "yearly_return_pct": {
+   "2026": 1.3099999999999752
+  },
+  "yearly_R": {
+   "2026": 130.99999999999773
+  },
+  "nw_t_monthly": null,
+  "nw_lag_months": 3,
+  "mean_monthly_R": 130.99999999999773,
+  "boot95_mean_monthly_R": [
+   null,
+   null
+  ],
+  "boot_block_months": 6,
+  "boot95_mean_trade_R": [
+   -0.3609483521344835,
+   0.3902477328024773
+  ],
+  "boot_block_trades": 20,
+  "psr_vs0_monthly": null,
+  "gross_expectancy_R": 0.0057951780579517005,
+  "gross_sum_R": 130.99999999999818,
+  "gross_sharpe_ann_monthly": null,
+  "gross_win_rate_pct": 53.48374253483743,
+  "gross_profit_factor": 1.0022362008483907,
+  "cost_breakdown_per_trade_R": {
+   "mean_gross_R": 0.0057951780579517005,
+   "mean_comm_R": 0.0,
+   "mean_total_cost_R": 0.0,
+   "mean_net_R": 0.0057951780579517005
+  },
+  "breakeven_cost_multiplier": null,
+  "split_time": "2026-11-05",
+  "first_half_mean_R": -0.2700264812975837,
+  "second_half_mean_R": 0.10641188190545181,
+  "first_half_n": 6042,
+  "second_half_n": 16563,
+  "first_half_sharpe_monthly": null,
+  "second_half_sharpe_monthly": null
+ },
+ "provenance": {
+  "reproduction": "leaks2_repro.out vs ~/kalshi/data/final/leaks2.txt (MARKOUT table)",
+  "per-trade t": 0.08832701656262439,
+  "hourly NW t (lag 2)": 0.02229765740794004,
+  "hours": 24,
+  "R": "1 cent per contract",
+  "maker fee": "0 (source); hypothetical 0.0175 p(1-p) in the cost surface"
+ }
+}

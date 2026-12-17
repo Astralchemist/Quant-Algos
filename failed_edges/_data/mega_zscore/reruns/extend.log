@@ -1,0 +1,26 @@
+selected {'L': 336.0, 'ez': 3.0, 'xz': 0.0, 'sl': 2.0, 'hold': 168.0, 'be': 1.0, 'tp': 2.0, 'gate': 1.0, 'dir': 1.0}
+prepped 19 pairs 18s
+cost grid done 19s
+OFAT 99 done 23s
+  LHS 0/10000 23s
+  LHS 500/10000 40s
+  LHS 1000/10000 58s
+  LHS 1500/10000 75s
+  LHS 2000/10000 93s
+  LHS 2500/10000 110s
+  LHS 3000/10000 127s
+  LHS 3500/10000 145s
+  LHS 4000/10000 162s
+  LHS 4500/10000 179s
+  LHS 5000/10000 195s
+  LHS 5500/10000 214s
+  LHS 6000/10000 231s
+  LHS 6500/10000 249s
+  LHS 7000/10000 267s
+  LHS 7500/10000 285s
+  LHS 8000/10000 304s
+  LHS 8500/10000 322s
+  LHS 9000/10000 339s
+  LHS 9500/10000 357s
+done 10161 new variants in 375s
+[heavy.py] slots=1 rc=0 wall=377.9s cmd=~/failed-edges/.venv/bin/python extend_variants.py mega_zscore 10000

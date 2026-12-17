@@ -1,0 +1,5 @@
+[mega_grid] configs real 1458 null 1458; frozen-rule survivors real 0 null 0; best disc t real -2.83 null -2.18
+selected {'rsi_i': 2.0, 'step': 1.0, 'legs': 8.0, 'tpb': 0.3, 'stop': 8.0, 'gate': 0.0, 'hold': 240.0} disc t -2.8322815747708914
+PBO prior 0.000 data 0.000 (12870 combos)  13s
+done mega_grid in 52s; net sharpe -1.2721800636246376, dsr 1.5395931649086697e-147, pbo 0.0
+[heavy.py] slots=1 rc=0 wall=54.5s cmd=~/failed-edges/.venv/bin/python grid_analysis.py mega_grid

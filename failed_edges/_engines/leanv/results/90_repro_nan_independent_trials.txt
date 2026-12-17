@@ -1,0 +1,27 @@
+$ LEAN-V robustness check run --data .leanv/data/algoscan/EURUSD-mid/1h.csv --strategy fx007_wz168_e25_sl35 --strategy fx004_z24_e15
+2 trials recorded on this data (snapshot 2a701b35ca2556e2)
+fx007_wz168_e25_sl35  [Technical]  FAIL
+  probabilistic Sharpe ratio (one trial recorded)      0.126 vs   0.950  FAIL
+  trials 2 (1.8 independent)  MinBTL 0.0 of 19.0 years  PSR 0.126  haircut Sharpe -0.18
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+fx004_z24_e15  [Technical]  FAIL
+  probabilistic Sharpe ratio (one trial recorded)      0.461 vs   0.950  FAIL
+  trials 2 (1.8 independent)  MinBTL 0.0 of 19.0 years  PSR 0.461  haircut Sharpe -0.00
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio
+  ! small price noise flips the Sharpe ratio's sign
+
+$ LEAN-V robustness check run --data .leanv/data/algoscan/EURUSD-mid/1h.csv --strategy fx003_dch168_upper   (adds a zero-trade trial)
+3 trials recorded on this data (snapshot 2a701b35ca2556e2)
+fx003_dch168_upper  [Technical]  FAIL
+  probabilistic Sharpe ratio (one trial recorded)        NaN vs   0.950  not enough data
+  trials 3 (NaN independent)  MinBTL 0.0 of 19.0 years  PSR NaN  haircut Sharpe NaN
+
+$ LEAN-V robustness check run --data .leanv/data/algoscan/EURUSD-mid/1h.csv --strategy fx007_wz168_e25_sl35  (same strategy, now 3 trials incl. zero-trade)
+3 trials recorded on this data (snapshot 2a701b35ca2556e2)
+fx007_wz168_e25_sl35  [Technical]  FAIL
+  probabilistic Sharpe ratio (one trial recorded)      0.126 vs   0.950  FAIL
+  trials 3 (NaN independent)  MinBTL 0.0 of 19.0 years  PSR 0.126  haircut Sharpe -0.26
+  ! the bootstrap interval for the Sharpe ratio includes zero
+  ! the Harvey–Liu haircut leaves no Sharpe ratio

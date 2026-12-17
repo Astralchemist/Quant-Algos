@@ -1,0 +1,2 @@
+[heavy.py] slots=1 rc=0 wall=15.9s cmd=bash -c python3 mega_combo.py > mega_combo_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=20.5s cmd=bash -c python3 exits_regime.py > exits_regime_rerun.out 2>&1

@@ -1,0 +1,45 @@
+{
+"title": "EURCAD tick grid: No plateau around the selected cell; test return > 0 on 22% of cells",
+"subtitle": "other params at the best-fit config; stored CSV",
+"x": [
+"30",
+"60",
+"90"
+],
+"y": [
+"3",
+"5",
+"8",
+"12"
+],
+"Z": [
+[
+-9.0,
+-8.66383042596506,
+-7.249974657812205
+],
+[
+3.530390509099991,
+-5.536920063460466,
+-8.660593252327956
+],
+[
+null,
+19.151285050651175,
+-7.006359158492404
+],
+[
+null,
+null,
+-3.692140686455413
+]
+],
+"xlabel": "lookback",
+"ylabel": "min_move",
+"zlabel": "test_ann_ret_pct",
+"mark": [
+"30",
+"3"
+],
+"note": ""
+}

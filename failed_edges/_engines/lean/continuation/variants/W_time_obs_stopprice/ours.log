@@ -1,0 +1,39 @@
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+~/failed-edges/lean/tools/oursim.py:203: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  day = ti.values.astype("datetime64[D]").astype(np.int64); dow = ti.dayofweek.values.astype(np.int64)
+cont {'pairs': 'AUDCAD,AUDJPY,AUDNZD,AUDUSD,EURCAD,EURCHF,EURGBP,EURJPY,EURNZD,EURUSD,GBPAUD,GBPCAD,GBPCHF,GBPJPY,GBPUSD,NZDCAD,NZDUSD,USDCHF,USDJPY', 'tf': 'W', 'ex': 'time'}: trades 12286 mean R -0.0890 sum R -1093.5 win 0.426

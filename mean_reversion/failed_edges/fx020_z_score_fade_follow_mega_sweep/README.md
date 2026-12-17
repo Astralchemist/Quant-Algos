@@ -82,6 +82,14 @@ A brute-force parameter search over the most common retail indicator idea: buy s
 ## What would revive it
 Nothing from more parameters. "Change the kind of edge, not the parameters" (mega_sweep/CONCLUSIONS.md: line 4).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mega_common`](../../../failed_edges/_data/mega_common/): [reruns](../../../failed_edges/_data/mega_common/reruns/)
+- [`mega_zscore`](../../../failed_edges/_data/mega_zscore/): [reruns](../../../failed_edges/_data/mega_zscore/reruns/), [models3d](../../../failed_edges/_data/mega_zscore/models3d/)
+- [`mega_zscore_sweep2`](../../../failed_edges/_data/mega_zscore_sweep2/): [metrics](../../../failed_edges/_data/mega_zscore_sweep2/metrics/), [reruns](../../../failed_edges/_data/mega_zscore_sweep2/reruns/), [models3d](../../../failed_edges/_data/mega_zscore_sweep2/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/mega_sweep/ (CONCLUSIONS.md, sweep.py, sweep2.py, score.out, score_any.out, sweep.log, sweep2.log)
 - ~/Development/algo-scan/protocol_2026-11-08/ (audit.out, breakeven2.out, PROTOCOL_REPORT.md)

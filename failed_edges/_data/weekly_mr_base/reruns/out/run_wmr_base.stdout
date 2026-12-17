@@ -1,0 +1,1 @@
+[heavy.py] slots=1 rc=0 wall=146.1s cmd=~/failed-edges/.venv/bin/python run_wmr.py

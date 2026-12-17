@@ -1,0 +1,39 @@
+{
+"title": "EURUSD ICM grid: No plateau around the selected cell; test return > 0 on 33% of cells",
+"subtitle": "other params at the best-fit config; stored CSV",
+"x": [
+"3",
+"5",
+"7"
+],
+"y": [
+"30",
+"60",
+"250"
+],
+"Z": [
+[
+-6.042293068148535,
+-1.6345152735486468,
+1.7407559536042116
+],
+[
+-6.042293068148535,
+-1.6345152735486468,
+1.7407559536042116
+],
+[
+-6.042293068148535,
+-1.6345152735486468,
+1.7407559536042116
+]
+],
+"xlabel": "tp",
+"ylabel": "sl",
+"zlabel": "test_ann",
+"mark": [
+"3",
+"30"
+],
+"note": ""
+}

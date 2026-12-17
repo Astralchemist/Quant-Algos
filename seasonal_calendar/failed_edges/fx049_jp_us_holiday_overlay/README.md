@@ -44,6 +44,12 @@ Not testable. The subsets are small (53-304 days), so only an edge of 5.6-12.3x 
 ## What would revive it
 Lower-noise minute data for the fix window (as FX-048), plus many more years of events (inference).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`gotobi`](../../../failed_edges/_data/gotobi/): [metrics](../../../failed_edges/_data/gotobi/metrics/), [reruns](../../../failed_edges/_data/gotobi/reruns/), [models3d](../../../failed_edges/_data/gotobi/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/gotobi_2026-11-09/overlay_calendar.py, overlay_calendar.out
 - copies under [evidence/](evidence/)

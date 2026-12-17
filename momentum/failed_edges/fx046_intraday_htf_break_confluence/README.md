@@ -75,6 +75,12 @@ Top-down "HTF bias, LTF entry" is standard ICT/SMC and retail day-trading method
 ## What would revive it
 A venue with crypto fees well under 0.05% per side, shown on the unused 2026 crypto holdout (inference).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`intraday_confluence`](../../../failed_edges/_data/intraday_confluence/): [metrics](../../../failed_edges/_data/intraday_confluence/metrics/), [reruns](../../../failed_edges/_data/intraday_confluence/reruns/), [models3d](../../../failed_edges/_data/intraday_confluence/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_intraday.md, intraday.sha256, intraday.py, m15_build.py, intraday.out
 - copies under [evidence/](evidence/)

@@ -1,0 +1,1 @@
+No 3D surface: configs are stored as opaque tuples in one 'cfg' column of gold_grid.csv with fit/test summary stats only; see metrics/vf1_gold_grid_Vendor-G2/metrics.md for the fit-vs-test overfitting check.

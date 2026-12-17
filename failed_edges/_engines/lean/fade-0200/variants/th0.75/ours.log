@@ -1,0 +1,1 @@
+fade {'pairs': 'GBPCAD,EURAUD,USDCAD,EURCAD,AUDCAD', 'cfg': '(2, 3, 0.75, 2, 0, 2.5, 1.5, 72)'}: trades 2516 mean R +0.0480 sum R +120.9 win 0.405

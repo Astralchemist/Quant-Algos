@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "~/failed-edges/reruns/duka_night_fade/nf_post.py", line 168, in <module>
+    main()
+    ~~~~^^
+  File "~/failed-edges/reruns/duka_night_fade/nf_post.py", line 59, in main
+    n_trades=int(tot), expectancy_R=pooled[i].sum() / tot, gross_expectancy_R=pooled_g[i].sum() / tot,
+                                                                              ~~~~~~~~^^^
+IndexError: index 3 is out of bounds for axis 0 with size 3
+[heavy.py] slots=1 rc=1 wall=4.7s cmd=env PYTHONDONTWRITEBYTECODE=1 ~/failed-edges/.venv/bin/python nf_post.py
+rows 3107 PBO 0.0 n_trials 3152
+[heavy.py] slots=1 rc=0 wall=17.0s cmd=env PYTHONDONTWRITEBYTECODE=1 ~/failed-edges/.venv/bin/python nf_post.py

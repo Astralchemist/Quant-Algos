@@ -1,0 +1,19 @@
+fx007_wz168_e25_sl35  [Technical]  FAIL
+  rules: Enter when zscore(period 168) crosses below -2.5. Exit when zscore(period 168) > -0.1, at a 0.51% stop.
+  deflated Sharpe ratio                                0.310 vs   0.950  FAIL
+  no backtest overfitting (PBO, or no OOS losses)      0.282 vs   0.500  pass
+  years of data ≥ MinBTL for the trials               14.995 vs   4.690  pass
+  observations ≥ MinTRL                            93522.000 vs 39535.041  pass
+  class metric                                         0.988 vs   0.950  pass
+  random entries do worse                              0.015 vs   0.050  pass
+  trials 48 (37.7 independent)  MinBTL 4.7 of 15.0 years  PSR 0.994  haircut Sharpe 0.23
+  plan: 49339 bars (2889 days at this data's rate, 167 of warm-up), 2.4 MB stored per symbol, 2.8 MB to backtest
+  CSCV over 21 configurations: PBO 0.28, degradation -1.09, P(OOS loss) 0.00, dominance none
+  at its position size on 100000 capital: Sharpe 0.65  CAR +0.1%  drawdown 0.2%  win rate 52%  orders 546  capacity 0.000e0
+  ! picking the best configuration does not beat picking one at random (no SD2)
+  ! more in-sample performance predicts less out of sample
+  ! no recorded trial beats buy-and-hold after data snooping (Reality Check)
+  ! reshuffled, the same trades draw down 9% one time in 20, against 4% as they happened
+  ! the best 20% of trades bring 208% of the return: a few lucky trades are not an edge
+  ! a published idea: expect a Sharpe near 0.48 out of sample and 0.27 after publication (McLean & Pontiff)
+

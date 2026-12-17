@@ -74,6 +74,13 @@ Full history parsed and scored by `screen_pull2.py` against the hard checks in `
 ## What would revive it
 A longer record with the worst loss under 3x average, and a reconstruction that passes a held-back test. Otherwise closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../../../failed_edges/_data/mfx/): [reruns](../../../failed_edges/_data/mfx/reruns/)
+- [`mfx_p2_Vendor-T1`](../../../failed_edges/_data/mfx_p2_Vendor-T1/): [metrics](../../../failed_edges/_data/mfx_p2_Vendor-T1/metrics/), [models3d](../../../failed_edges/_data/mfx_p2_Vendor-T1/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/pull2/Vendor-T1/, ~/myfxbook-algos/pull2/screen.csv, ~/myfxbook-algos/pull2/SCREEN_RESULT_2026-11-08.md
 - copies: see evidence/MB-003/ (screen.csv, SCREEN_RESULT_2026-11-08.md)

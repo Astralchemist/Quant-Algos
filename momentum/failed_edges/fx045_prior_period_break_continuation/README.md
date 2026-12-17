@@ -76,6 +76,12 @@ The breakout of yesterday's or last week's high or low, a common retail day- and
 ## What would revive it
 For FX, nothing. The crypto and gold weekly result needs unseen data: gold 2026 and crypto after 2026-11-07 (PROTOCOL_REPORT.md: continuation section).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`continuation`](../../../failed_edges/_data/continuation/): [metrics](../../../failed_edges/_data/continuation/metrics/), [reruns](../../../failed_edges/_data/continuation/reruns/), [models3d](../../../failed_edges/_data/continuation/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_continuation.md, continuation.sha256, continuation.py, continuation.out
 - copies under [evidence/](evidence/)

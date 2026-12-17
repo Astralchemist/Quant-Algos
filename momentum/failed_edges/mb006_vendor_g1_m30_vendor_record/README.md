@@ -73,6 +73,13 @@ Full history parsed and scored by `screen_pull2.py` against `PULL_BRIEF.md` §2.
 ## What would revive it
 A verified record with steady profit across thirds and a worst loss under 3x average. Otherwise closed.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx`](../../../failed_edges/_data/mfx/): [reruns](../../../failed_edges/_data/mfx/reruns/)
+- [`mfx_p2_Vendor-G1-M30`](../../../failed_edges/_data/mfx_p2_Vendor-G1-M30/): [metrics](../../../failed_edges/_data/mfx_p2_Vendor-G1-M30/metrics/), [models3d](../../../failed_edges/_data/mfx_p2_Vendor-G1-M30/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/pull2/Vendor-G1-M30/, ~/myfxbook-algos/pull2/screen.csv, ~/myfxbook-algos/pull2/SCREEN_RESULT_2026-11-08.md
 - copies: see evidence/MB-003/

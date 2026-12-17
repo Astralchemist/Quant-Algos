@@ -67,6 +67,12 @@ The result (+1.11%/yr) is below the timing-null median (+1.69%/yr). "The small p
 ## What would revive it
 Not stated. Futures data with roll and financing would be a fairer test (inference).
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`index_trend`](../../../failed_edges/_data/index_trend/): [metrics](../../../failed_edges/_data/index_trend/metrics/), [reruns](../../../failed_edges/_data/index_trend/reruns/), [models3d](../../../failed_edges/_data/index_trend/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_fxcarry_indextrend.md, fxcarry_indextrend.out
 - copies under [evidence/](evidence/)

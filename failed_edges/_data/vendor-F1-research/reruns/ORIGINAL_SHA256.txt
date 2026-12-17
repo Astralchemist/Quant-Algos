@@ -1,0 +1,2 @@
+025f964eac071cf96a9a79798984b7afb49db7ecdced69782a08a00ad4f6910f  ~/vendor-F1-research/research.py
+61399c21d7fc3b08b75a5aa764d4ac36d41103c1b00e6d12a74a85d12659602b  ~/vendor-F1-research/research_momo.py

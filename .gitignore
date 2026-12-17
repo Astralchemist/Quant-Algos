@@ -90,3 +90,8 @@ Thumbs.db
 # failed-edges raw result files cited by the profiles
 !failed_edges/*/evidence/*
 !*/failed_edges/*/evidence/*
+# failed-edges result data: trade lists, variant tables, rerun and engine outputs (results only, no market data)
+!failed_edges/_data/**
+!failed_edges/_engines/**
+!failed_edges/*/evidence/**
+!*/failed_edges/*/evidence/**

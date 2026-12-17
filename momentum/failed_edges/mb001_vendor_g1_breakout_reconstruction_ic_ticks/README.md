@@ -49,6 +49,13 @@ Vendor-G1 is a MyFxBook vendor account, 2.4 years old, XAUUSD only, max hold 9 s
 ## What would revive it
 Nothing; closed by the pre-registered holdouts DK-004 to DK-006.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`mfx_Vendor-G1`](../../../failed_edges/_data/mfx_Vendor-G1/): [metrics](../../../failed_edges/_data/mfx_Vendor-G1/metrics/), [models3d](../../../failed_edges/_data/mfx_Vendor-G1/models3d/)
+- [`vf1_gold_grid_Vendor-G1`](../../../failed_edges/_data/vf1_gold_grid_Vendor-G1/): [metrics](../../../failed_edges/_data/vf1_gold_grid_Vendor-G1/metrics/), [models3d](../../../failed_edges/_data/vf1_gold_grid_Vendor-G1/models3d/)
+
 ## Evidence
 - ~/myfxbook-algos/sim_gold.py, ~/myfxbook-algos/systems/Vendor-G1/gold_grid.csv (copy of ~/vendor-F1-research/gold_grid.csv), ~/myfxbook-algos/systems/Vendor-G1/spec.md, ~/myfxbook-algos/RUNS.md row 7
 - copies: evidence/MB-001/gold_grid.csv, evidence/MB-001/spec.md

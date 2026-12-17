@@ -1,0 +1,21 @@
+DISCOVERY xsec: 11-06 06:09 -> 11-08 13:14 UTC
+snapshots 59,382 (skipped incomplete 0), events 21, buckets/event [(6, 59382)]
+sum of mids: median 1.020  5%-95% [0.975, 1.045]
+
+== BUY-ALL: snapshots with every leg quoted: 59,382 of 59,382
+   gross edge per $1 set: median -5.00c, best 4.00c
+   gross > 0             :    840 snapshots (1.41%), 17 events, edge median 1.00c max 4.00c
+   net of taker fees > 0 :      7 snapshots (0.01%), 3 events, edge median 0.03c max 0.46c
+   persistence (x30s): median 1.0 snapshots, max 4 (~2 min), runs 4
+   by city: {'KXHIGHNY': 4, 'KXHIGHCHI': 2, 'KXHIGHTDAL': 1}
+   top 5 by edge:
+     11-06 20:09:05 KXHIGHCHI-26NOV06      net 0.46c  gross 2.00c  legs 6  OI 33310
+     11-06 20:07:29 KXHIGHCHI-26NOV06      net 0.13c  gross 1.00c  legs 6  OI 26061
+     11-07 17:50:57 KXHIGHTDAL-26NOV07     net 0.03c  gross 4.00c  legs 6  OI 13182
+     11-06 11:37:14 KXHIGHNY-26NOV06       net 0.03c  gross 2.00c  legs 6  OI 98721
+     11-06 11:37:45 KXHIGHNY-26NOV06       net 0.03c  gross 2.00c  legs 6  OI 98723
+
+== SELL-ALL: snapshots with every leg quoted: 7,420 of 59,382
+   gross edge per $1 set: median -4.00c, best 3.00c
+   gross > 0             :    404 snapshots (5.44%), 8 events, edge median 1.00c max 3.00c
+   net of taker fees > 0 :      0 snapshots (0.00%), 0 events

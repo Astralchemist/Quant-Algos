@@ -1,0 +1,2 @@
+gridcosts {'n': 8748, 'max_abs_d_mean': 0.0, 'max_abs_c_mean': 0.0}
+[heavy.py] slots=1 rc=0 wall=1.8s cmd=~/failed-edges/.venv/bin/python misc_analysis.py gridcosts

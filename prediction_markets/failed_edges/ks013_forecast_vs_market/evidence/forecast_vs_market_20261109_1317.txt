@@ -1,0 +1,19 @@
+=== PRE-REGISTERED forecast_vs_market | 2026-11-09 13:17 UTC
+events 2985, decisions 5953, trades 18234
+
+DISCOVERY n= 7580 mean P&L -3.24c/contract  95%[-4.12, -2.37]  (fees rounded up: -3.73c)
+HOLDOUT   n=10654 mean P&L -2.62c/contract  95%[-3.38, -1.86]  (fees rounded up: -3.11c)
+NULL (shuffled-date forecast, 200 draws) holdout mean P&L: median -2.12c, 95th pct -1.84c
+
+P1 holdout mean>0, CI lo>0, n>=300: FAIL
+P2 discovery mean>0: FAIL
+P3 holdout > null 95th pct: FAIL
+VERDICT: REJECTED
+
+---- reported, not judged ----
+log loss (discovery, n=1112): model 1.892 vs market 1.403  (lower is better)
+log loss (holdout, n=1233): model 1.878 vs market 1.337  (lower is better)
+holdout by lead: T1: n=4936 -2.36c  T2: n=5718 -2.85c
+holdout by side: no: n=6198 -3.07c  yes: n=4456 -1.99c
+holdout by city: KXHIGHAUS: n=1375 -1.93c  KXHIGHCHI: n=1415 -2.94c  KXHIGHLAX: n=1281 -2.95c  KXHIGHMIA: n=1220 -1.87c  KXHIGHNY: n=1360 -2.55c  KXHIGHTATL: n=1392 -2.61c  KXHIGHTBOS: n=1241 -2.73c  KXHIGHTDAL: n=1370 -3.34c
+holdout by price: 0.15-0.50: n=1792 -3.16c  0.50-0.85: n=4596 -2.71c  <0.15: n=3893 -2.35c  >0.85: n=373 -1.82c

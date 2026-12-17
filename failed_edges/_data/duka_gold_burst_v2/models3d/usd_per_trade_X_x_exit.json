@@ -1,0 +1,33 @@
+{
+"title": "Every prereg cell loses $37-$53 per trade: no plateau, no cell near zero",
+"subtitle": "copied from ~/duka/gold_v2.out (Octa 2016-07..2022), tick data deleted",
+"x": [
+"E4",
+"E5",
+"E6",
+"E7"
+],
+"y": [
+"2.0",
+"3.0"
+],
+"Z": [
+[
+-39.87,
+-39.61,
+-44.5,
+-38.23
+],
+[
+-52.83,
+-52.85,
+-37.45,
+-44.32
+]
+],
+"xlabel": "exit (E4-E7)",
+"ylabel": "burst X ($/oz)",
+"zlabel": "net $/lot per trade",
+"mark": null,
+"note": ""
+}

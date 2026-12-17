@@ -72,6 +72,12 @@ Cost floor. The reversal is real but worth +0.2 to +0.6 pips, against ~1.1 pips 
 ## What would revive it
 "an all-in cost below ~0.4 pip, e.g. commission-free raw spread or rebates" (PROTOCOL_REPORT.md: part D). Passive entry was tried in FX-039.
 
+## Data
+
+Result files for this edge (trade lists, variant tables, daily returns, rerun outputs, 3D model data). Results only: raw market data is not in the repo.
+
+- [`timemap`](../../../failed_edges/_data/timemap/): [metrics](../../../failed_edges/_data/timemap/metrics/), [reruns](../../../failed_edges/_data/timemap/reruns/), [models3d](../../../failed_edges/_data/timemap/models3d/)
+
 ## Evidence
 - ~/Development/algo-scan/protocol_2026-11-08/PREREGISTERED_timemap.md, timemap.out
 - copies under [evidence/](evidence/)

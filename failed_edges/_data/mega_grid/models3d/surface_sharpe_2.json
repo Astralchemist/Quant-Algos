@@ -1,0 +1,39 @@
+{
+"title": "No plateau: net Sharpe > 0 on 0% of cells",
+"subtitle": "grid basket (families.py grid, fixed); other params at the selected config; 2007-2025; EXPLORATORY",
+"x": [
+"0.3",
+"0.5",
+"1.0"
+],
+"y": [
+"3.0",
+"5.0",
+"8.0"
+],
+"Z": [
+[
+-1.9675257866913853,
+-2.1342093608486485,
+-2.1476448372765167
+],
+[
+-1.6216666646712505,
+-1.7726334371404462,
+-1.776893780394912
+],
+[
+-1.290949412440999,
+-1.366866206413707,
+-1.4645499367531527
+]
+],
+"xlabel": "tpb",
+"ylabel": "stop",
+"zlabel": "net Sharpe (ann., prior cost)",
+"mark": [
+"0.3",
+"8.0"
+],
+"note": "No plateau around the selected cell; net Sharpe > 0 on 0% of cells"
+}

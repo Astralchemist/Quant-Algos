@@ -1,0 +1,2 @@
+[heavy.py] slots=1 rc=0 wall=15.6s cmd=bash -c python3 score.py > out/prior/score_rerun.out 2>&1
+[heavy.py] slots=1 rc=0 wall=19.7s cmd=bash -c python3 score_any.py > out/prior/score_any_rerun.out 2>&1

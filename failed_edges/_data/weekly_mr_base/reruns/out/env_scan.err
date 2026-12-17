@@ -1,0 +1,2 @@
+~/failed-edges/reruns/weekly_mr_base/env_scan.py:50: Pandas4Warning: Timestamp.dayofweek is deprecated and will be removed in a future version. Use Timestamp.day_of_week instead.
+  hour=pd.Timestamp(d["t"][k]).hour, dow=pd.Timestamp(d["t"][k]).dayofweek,

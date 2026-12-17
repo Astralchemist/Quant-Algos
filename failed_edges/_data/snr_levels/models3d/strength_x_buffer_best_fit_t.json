@@ -1,0 +1,36 @@
+{
+"title": "Best fit t only 1.00 anywhere on the grid (never near a multiple-testing bar)",
+"subtitle": "",
+"x": [
+"2",
+"3",
+"5"
+],
+"y": [
+"0.3",
+"0.5",
+"1.0"
+],
+"Z": [
+[
+1.001473973683734,
+0.45618747500368895,
+-0.34262620869761107
+],
+[
+1.001473973683734,
+0.45618747500368895,
+-0.34262620869761107
+],
+[
+1.001473973683734,
+0.45618747500368895,
+-0.34262620869761107
+]
+],
+"xlabel": "level strength (touches)",
+"ylabel": "stop buffer (ATR)",
+"zlabel": "best fit t",
+"mark": null,
+"note": ""
+}
